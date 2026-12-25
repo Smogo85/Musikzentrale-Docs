@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; img-src 'self' data:; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<title>Musikzentrale for Bose SoundTouch – User guide and feedback</title>
+<meta name="description" content="Explore Musikzentrale for Bose SoundTouch. See how to save radio presets, play podcasts and group speakers on your home network in this independent guide.">
+<meta name="theme-color" content="#faf9f6">
+<link rel="canonical" href="https://smogo85.github.io/Musikzentrale-Docs/en.html">
+<link rel="alternate" hreflang="de" href="https://smogo85.github.io/Musikzentrale-Docs/">
+<link rel="alternate" hreflang="en" href="https://smogo85.github.io/Musikzentrale-Docs/en.html">
+<link rel="alternate" hreflang="x-default" href="https://smogo85.github.io/Musikzentrale-Docs/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Musikzentrale for Bose SoundTouch – User guide and feedback">
+<meta property="og:description" content="Explore Musikzentrale for Bose SoundTouch. See how to save radio presets, play podcasts and group speakers on your home network in this independent guide.">
+<meta property="og:image" content="https://smogo85.github.io/Musikzentrale-Docs/musikzentrale.png">
+<meta property="og:image:alt" content="Musikzentrale with demo data">
+<meta property="og:url" content="https://smogo85.github.io/Musikzentrale-Docs/en.html">
+<style>*{box-sizing:border-box}
+:root{--ink:#19162b;--violet:#5d36de;--fog:#f8f7f3;--line:#dedce7;--mute:#5a5868;color:var(--ink);background:var(--fog);font-family:"Segoe UI",Arial,sans-serif;scroll-padding-top:20px}
+body,h1,h2,p,fieldset{margin:0}
+body{overflow-wrap:break-word}
+.wrap{width:min(1180px,88%);margin:auto}
+a{color:inherit;text-decoration:none}
+a:focus-visible,summary:focus-visible,input:focus-visible+label{outline:3px solid #ef6730;outline-offset:4px}
+a:hover{color:var(--violet)}
+svg{width:1.2em;height:1.2em;vertical-align:middle;flex-shrink:0}
+.sr,.skip:not(:focus),input{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden;padding:0}
+.skip:focus{position:absolute;z-index:5;top:8px;left:8px;background:white;padding:10px}
+header{border-bottom:1px solid #20143415}
+.bar,.brand,nav,.tools,.lang,.git,.cap,.actions,.btn,.more,footer,footer>a{display:flex;align-items:center}
+.bar,footer{justify-content:space-between}
+.bar{min-height:84px;font-size:15px;font-weight:600;gap:12px}
+.brand{font:bold 23px Arial,sans-serif;letter-spacing:-1.1px;gap:10px}
+.brand svg{color:var(--violet);width:34px;height:34px}
+nav{gap:36px}
+.tools{gap:28px}
+.git,footer a:not(.brand){gap:5px}
+.lang{border:1px solid #dcdbe2;border-radius:50px;padding:3px;gap:1px;font-size:13px;font-weight:700}
+.lang a{padding:7px 10px;border-radius:30px}
+.lang [aria-current]{background:var(--ink);color:white}
+main{overflow:clip}
+.hero{display:grid;grid-template-columns:53% 47%;align-items:center;padding:clamp(34px,4.6vw,76px) 0}
+.pitch{position:relative;z-index:2}
+.cap{font:bold 13px Arial,sans-serif;text-transform:uppercase;letter-spacing:1.9px;color:var(--violet);gap:12px}
+.cap i{width:10px;height:10px;border-radius:50%;background:#21d8b7;box-shadow:0 0 0 5px #21d8b721;margin-left:5px}
+h1,h2{font-family:Arial,sans-serif;letter-spacing:-.068em;line-height:1.025;text-wrap:balance}
+h1{font-size:clamp(44px,6.6vw,88px);margin:24px 0}
+em{font-style:normal;color:var(--violet)}
+p{font-size:clamp(17px,1.45vw,20px);line-height:1.55;color:var(--mute)}
+.pitch p{max-width:470px;width:92%}
+.actions{gap:clamp(18px,2.1vw,32px);margin:34px 0 22px;flex-wrap:wrap}
+.btn,.more{font-size:16px;font-weight:650;gap:10px;justify-content:center;min-height:48px}
+.btn{background:var(--violet);padding:16px 23px;color:white;border-radius:36px;box-shadow:0 6px 12px #5037b41a}
+.btn:hover{background:#4520b8;color:white}
+.more svg{transition:transform .18s}
+.more:hover svg{transform:translate(3px)}
+small{display:block;color:#656271;font-size:13px;line-height:1.55}
+.scene{position:relative;aspect-ratio:1/1;width:100%;isolation:isolate}
+.orb{position:absolute;width:93%;aspect-ratio:1;right:-3%;top:3%;border-radius:50%;background:radial-gradient(ellipse at 70% 12%,#ffd1b6,transparent 58%),linear-gradient(125deg,#dfd8ff 12%,#c2aaff 56%,#97ede0)}
+.waves{position:absolute;color:#8165ea;left:-32%;top:6%;width:180%;height:auto;opacity:.38;mask-image:linear-gradient(90deg,transparent 1%,black 32%)}
+.record{position:absolute;right:-4%;top:13%;width:76%;border-radius:50%;aspect-ratio:1;box-shadow:1px 3px 0 #090717,4px 19px 24px #25134640,inset 0 0 0 3px #201e2b,inset 0 0 0 4px #373443,inset 0 0 0 10px #12101c;background:repeating-radial-gradient(circle,#fff1 0 .45px,#09081545 .8px 1.8px,transparent 2.2px 3px),conic-gradient(from 6deg,#11101a,#3a3748 11%,#14131e 19%,#24212d 22%,#16131d 27%,#625b75 35%,#24212f 42%,#0d0b15 48%,#373348 60%,#151420 74%,#625a70 83%,#191725 91%,#11101a)}
+.record:before,.record:after{content:"";position:absolute;inset:15%;border-radius:50%;border:2px solid #0b091364;box-shadow:0 0 0 1px #fff1,inset 0 0 0 1px #fff1}
+.record:after{inset:23%}
+.label{position:absolute;inset:31.5%;border-radius:50%;transform:rotate(12deg);background:linear-gradient(130deg,#ffe2bb 24%,#54e6d3 24% 65%,#7750ec 65%);box-shadow:0 0 0 6px #151320,0 0 0 7px #494354,inset 0 0 0 3px #ffffff42;display:grid;place-items:center}
+.label i{position:absolute;width:8%;aspect-ratio:1;border-radius:50%;background:#18142a;box-shadow:0 1px 2px #fff}
+.label svg{position:absolute;width:21%;height:21%;top:15%;left:37%}
+.phone{position:absolute;left:5%;top:1.5%;width:47%;padding:1.25%;background:#161521;border:2px solid #4f4a61;outline:1.5px solid #9a94a7;border-radius:15% / 7.5%;box-shadow:inset 0 0 0 1px #0e0d19,-6px 5px 0 #292632,-9px 22px 27px #12072e42,-24px 40px 50px #39246221;transform:rotate(-9deg)}
+.phone img{border-radius:13% / 6.6%}
+img{display:block;width:100%;height:auto}
+.spark,.star{position:absolute;aspect-ratio:1;width:11%;background:var(--violet);right:1%;top:4%;clip-path:polygon(50% 0,58% 34%,66% 42%,100% 50%,66% 58%,58% 66%,50% 100%,42% 66%,34% 58%,0 50%,34% 42%,42% 34%)}
+.star{right:12%;top:88%;background:#343046;width:7%}
+.show{background:#ece9fa;padding:92px 0}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:7%;align-items:center}
+h2{font-size:clamp(38px,4.2vw,60px);margin:18px 0 32px}
+fieldset{border:0;padding:0;min-width:0}
+label{display:flex;gap:18px;padding:21px;border-radius:20px;align-items:center;cursor:pointer;margin-bottom:8px}
+label span span{display:block;color:var(--mute);line-height:1.55;margin-top:6px}
+label span:first-child{color:var(--violet);font-size:23px}
+label b{font-size:20px;letter-spacing:-.45px}
+label>svg{margin-left:auto;color:var(--violet);visibility:hidden}
+label:hover{background:#ffffff80}
+input:checked+label{background:white;box-shadow:0 10px 24px #1f133308}
+input:checked+label>svg{visibility:visible}
+.shots{text-align:center;background:radial-gradient(circle at center,#c8bbff 0 53%,transparent 53.2%)}
+.shots p{font-size:14px;margin-top:22px}
+.view{display:none;width:min(254px,75%);margin:auto;cursor:zoom-in}
+.view img{border:6px solid #221e32;border-radius:14% / 7%;box-shadow:0 20px 34px #2b175a35}
+.split:has(#player:checked) .player,.split:has(#group:checked) .group,.split:has(#fullscreen:checked) .fullscreen{display:block}
+@supports not selector(:has(*)){.view{display:block;margin-bottom:16px}}
+.manual{max-width:850px;padding:104px 0}
+.manual>p{margin:0 0 32px;font-size:18px}
+details{border-top:1px solid #cfcdd6}
+details:last-of-type{border-bottom:1px solid #cfcdd6}
+summary{display:flex;align-items:center;gap:22px;font-size:clamp(18px,2vw,23px);font-weight:650;letter-spacing:-.5px;line-height:1.23;padding:24px 0;cursor:pointer;list-style:none}
+summary::-webkit-details-marker{display:none}
+summary small{color:var(--violet);letter-spacing:0;font:600 15px Arial}
+summary:after{content:"+";margin-left:auto;font:normal 28px Arial;color:var(--violet)}
+details[open] summary:after{content:"−"}
+.body{padding:0 20px 12px 39px}
+.body,.body p,.body li{font-size:17px;line-height:1.68;color:#464258}
+.body p,.body table,.body ol,.body ul{margin:0 0 18px}
+.body strong{color:var(--ink)}
+.body li{margin-bottom:8px}
+ol,ul{padding-left:22px}
+li::marker{font-weight:bold;color:var(--violet)}
+table{border-collapse:collapse;font-size:16px}
+td,th{border:1px solid var(--line);padding:10px;vertical-align:top;text-align:left}
+th{background:#eeeafc}
+.manual>.more{margin-top:20px;width:fit-content;color:var(--violet)}
+#feedback{background:#211c3a;color:white;padding:88px 0}
+#feedback .cap{color:#74f1d8}
+#feedback p{max-width:630px;color:#e8e4fa}
+#feedback .btn{background:#7cf4d7;color:#201836}
+#feedback .btn:hover{background:#adffec}
+#feedback .more:hover{color:#7cf4d7}
+#feedback small{color:#c1bcd5}
+footer{padding:42px 0;gap:20px;flex-wrap:wrap;font-size:15px;font-weight:600}
+footer small{font-weight:400}
+@media(min-width:1700px){.hero{padding:90px 0}}
+@media(max-width:1020px){
+ .wrap{width:91%}.bar{min-height:74px}.tools,nav{gap:18px}
+ .hero{padding:60px 0}.pitch p{font-size:17px}.pitch small{max-width:90%}
+ .btn,.more{font-size:14px}.btn{padding:13px 15px}.actions{gap:15px;margin:22px 0 18px}
+ .split{gap:3%}.options h2{font-size:40px}label{padding:15px;gap:12px}label span span{font-size:15px}
+}
+@media(max-width:810px){
+ .bar{flex-wrap:wrap;padding:16px 0 13px;gap:16px}.brand{font-size:20px;gap:7px}.brand svg{width:28px;height:28px}
+ nav{order:3;justify-content:center;width:100%;font-size:14px;gap:clamp(23px,7vw,50px)}
+ .tools{gap:12px}.git{font-size:14px}.lang a{padding:6px 9px}
+ .hero{display:flex;flex-direction:column;padding:45px 0 50px}.pitch{text-align:center}
+ h1{font-size:clamp(38px,10.6vw,72px);margin:18px 0}
+ .pitch p{margin:auto;max-width:470px;width:100%}.pitch .cap,.pitch .actions{justify-content:center}
+ .pitch small{margin:auto;max-width:100%;font-size:12px}.scene{width:min(86%,430px);margin-top:36px}
+ .cap{font-size:11px;letter-spacing:1.6px}.wrap{width:89%}
+ .split{grid-template-columns:1fr;gap:26px}.show,.manual,#feedback{padding:60px 0}
+ .shots{background:radial-gradient(circle,#c8bbff 0 min(41vw,205px),transparent calc(min(41vw,205px) + 1px))}
+ .view{width:207px}.shots p{font-size:13px}.options h2{font-size:clamp(34px,7vw,46px);margin-bottom:22px}
+ label{margin-bottom:2px;padding:14px}label b{font-size:18px}label>svg{width:18px}label span:first-child{font-size:19px}
+ .body{padding:0 0 10px}.body,.body li,.body p,.manual>p{font-size:16px}
+ summary{gap:12px;padding:18px 0}table{font-size:14px;overflow-wrap:anywhere}td,th{padding:7px}
+ footer{padding:32px 0}footer small{order:3}
+}
+@media(max-width:470px){.git{display:none}.actions{gap:13px}.btn,.more{gap:6px;font-size:14px}.pitch p{font-size:16px}.pitch .actions{margin-bottom:12px}.pitch .btn{padding:12px}.pitch .more svg{width:15px}.hero{padding-top:36px}}
+@media(max-width:370px){.wrap{width:92%}.pitch .actions{flex-direction:column;gap:1px}.brand{font-size:18px}.lang a{padding:5px 7px}.bar{gap:12px}nav{gap:15px}.pitch small{font-size:11px}}
+</style>
+</head>
+<body id="top">
+<a class="skip" href="#content">Skip to content</a>
+<header><div class="wrap bar"><a class="brand" href="#top"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M2 10v4m5-9v14m5-17v20m5-15v10m5-7v4"/></svg>Musikzentrale</a>
+<nav aria-label="Main menu"><a href="#features">Features</a><a href="#guide">User guide</a><a href="#feedback">Feedback</a></nav>
+<div class="tools"><div class="lang"><a lang="de" hreflang="de" aria-label="Deutsch" href="index.html">DE</a><a lang="en" hreflang="en" aria-label="English" aria-current="page">EN</a></div><a class="git" href="https://github.com/Smogo85/Musikzentrale-Docs">GitHub <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18 18 6M6 6h12v12"/></svg></a></div></div></header>
+<main id="content">
+<section class="hero wrap"><div class="pitch">
+<div class="cap"><i></i>For Bose SoundTouch</div>
+<h1>Your music.<br><em>In every room.</em></h1>
+<p>Control your SoundTouch speakers on your home network. From your first radio station in the morning to your last podcast at night.</p>
+<div class="actions"><a class="btn" href="#guide"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6c-3-2-6-2-10-1v14c4-1 7-1 10 1 3-2 6-2 10-1V5c-4-1-7-1-10 1v14"/></svg>Read the guide</a><a class="more" href="#features">Explore features<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a></div>
+<small>Independent project · Documentation only, no app download</small></div>
+<div class="scene" aria-hidden="true"><div class="orb"></div>
+<svg class="waves" viewBox="0 0 920 550" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M-10 370 C180 390,200 130,430 210 S740 435,930 140"/><path d="M-10 374 C180 384,200 142,430 218 S740 425,930 146"/><path d="M-10 378 C180 378,200 154,430 226 S740 415,930 152"/><path d="M-10 382 C180 372,200 166,430 234 S740 405,930 158"/><path d="M-10 386 C180 366,200 178,430 242 S740 395,930 164"/><path d="M-10 390 C180 360,200 190,430 250 S740 385,930 170"/><path d="M-10 394 C180 354,200 202,430 258 S740 375,930 176"/><path d="M-10 398 C180 348,200 214,430 266 S740 365,930 182"/><path d="M-10 402 C180 342,200 226,430 274 S740 355,930 188"/><path d="M-10 406 C180 336,200 238,430 282 S740 345,930 194"/><path d="M-10 410 C180 330,200 250,430 290 S740 335,930 200"/><path d="M-10 414 C180 324,200 262,430 298 S740 325,930 206"/><path d="M-10 418 C180 318,200 274,430 306 S740 315,930 212"/><path d="M-10 422 C180 312,200 286,430 314 S740 305,930 218"/><path d="M-10 426 C180 306,200 298,430 322 S740 295,930 224"/><path d="M-10 430 C180 300,200 310,430 330 S740 285,930 230"/><path d="M-10 434 C180 294,200 322,430 338 S740 275,930 236"/><path d="M-10 438 C180 288,200 334,430 346 S740 265,930 242"/><path d="M-10 442 C180 282,200 346,430 354 S740 255,930 248"/><path d="M-10 446 C180 276,200 358,430 362 S740 245,930 254"/><path d="M-10 450 C180 270,200 370,430 370 S740 235,930 260"/><path d="M-10 454 C180 264,200 382,430 378 S740 225,930 266"/><path d="M-10 458 C180 258,200 394,430 386 S740 215,930 272"/><path d="M-10 462 C180 252,200 406,430 394 S740 205,930 278"/><path d="M-10 466 C180 246,200 418,430 402 S740 195,930 284"/><path d="M-10 470 C180 240,200 430,430 410 S740 185,930 290"/></svg>
+<div class="record"><div class="label"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M2 10v4m5-9v14m5-17v20m5-15v10m5-7v4"/></svg><i></i></div></div>
+<div class="phone"><img src="player.png" width="390" height="805" alt=""></div>
+<span class="spark"></span><span class="star"></span></div></section>
+<section class="show" id="features"><div class="wrap split">
+<div class="options"><div class="cap">A closer look</div><h2>Everyday listening.</h2>
+<fieldset><legend class="sr">Choose a preview</legend>
+<input type="radio" name="view" id="player" checked><label for="player"><span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h18v13H3zM3 8l16-6M6 12h6m-6 4h3m8-3a2 2 0 1 0 0 4 2 2 0 1 0 0-4"/></svg></span><span><b>Radio at a touch</b><span>Find a favourite station, save it or assign it to one of the six preset buttons.</span></span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></label><input type="radio" name="view" id="group" ><label for="group"><span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3h7v18H3zM14 3h7v18h-7zM6.5 7h.01M17.5 7h.01M6.5 15h.01m11-.01h.01"/></svg></span><span><b>Listen together</b><span>Add another room to the group or take your podcast with you when you move.</span></span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></label><input type="radio" name="view" id="fullscreen" ><label for="fullscreen"><span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M2 10v4m5-9v14m5-17v20m5-15v10m5-7v4"/></svg></span><span><b>Vinyl in full screen</b><span>See what’s playing at a glance. Choose a spinning record, cover art or a minimal view.</span></span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></label>
+</fieldset></div>
+<div class="shots"><a class="view player" href="player.png"><img src="player.png" width="390" height="805" loading="lazy" alt="Player with volume and station presets"></a><a class="view group" href="group.png"><img src="group.png" width="390" height="805" loading="lazy" alt="Room selection for a speaker group"></a><a class="view fullscreen" href="fullscreen.png"><img src="fullscreen.png" width="390" height="805" loading="lazy" alt="Full-screen record player view"></a>
+<p>Demo data · Tap the image to enlarge</p></div></div></section>
+<section id="guide" class="wrap manual">
+<div class="cap">User guide · 3.2.3</div><h2>Step by step.</h2>
+<p>This guide describes a system that is already set up. The controls run in a browser. A service on a network storage device (NAS) manages rooms, schedules and the media library. Internet radio and new podcast episodes need an internet connection. Available inputs and sound settings depend on your speaker model.
+
+The screenshots show the German interface. This guide keeps the German button labels so you can find them on screen.</p>
+<details open><summary><small>01</small>Play your first station</summary><div class="body"><ol>
+<li>Open Musikzentrale on your trusted home network. Wait for <strong>Verbunden</strong> (connected).</li>
+<li>Select the speaker&#39;s room card. Check the room name in the player and start with the volume low.</li>
+<li>Find a station under <strong>Internetradio</strong>. Tap the result once to play it.</li>
+<li>Use <strong>Klang</strong> for sound settings. The icon to its right opens the full-screen player.</li>
+</ol>
+<p><strong>Save a station</strong> · Tap the star to add the station to shared favourites. To assign it to one of the selected speaker&#39;s six preset buttons, press and hold the search result or right-click it on a computer. Check the current assignment before choosing <strong>Speichern</strong> (save) or <strong>Ersetzen</strong> (replace).</p>
+</div></details>
+<details><summary><small>02</small>Play together or move between rooms</summary><div class="body"><table>
+<thead>
+<tr>
+<th>Goal</th>
+<th>Steps</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Listen in two rooms</td>
+<td>Start playback in the first room. Open <strong>Gruppe</strong> and choose <strong>Hinzufügen</strong> beside a second room in standby. Check both volumes first.</td>
+</tr>
+<tr>
+<td>Move playback to another room</td>
+<td>Choose <strong>Mitnehmen</strong>, then select a room in standby with mute turned off. The destination keeps its own volume within its configured limit.</td>
+</tr>
+<tr>
+<td>Reuse a combination</td>
+<td>Open <strong>Gruppe → Gespeicherte Gruppen &amp; Szenen</strong>. A radio scene saves the station along with your choice of rooms.</td>
+</tr>
+</tbody></table>
+<p><strong>Mitnehmen</strong> works with internet radio, tracks from your own library and podcasts. The first speaker switches to standby once the destination confirms playback. For podcasts, Musikzentrale tries to resume at the same position. The rest of the queue stays in the first room. This feature is unavailable for active groups, Bluetooth, TV and external music services.</p>
+</div></details>
+<details><summary><small>03</small>Music and podcasts</summary><div class="body"><p><strong>Meine Musik</strong> searches by track, artist or album. Choose <strong>Neu einlesen</strong> to rescan for new files. Under <strong>Podcasts</strong>, add a public RSS or Atom feed. Everyone using the system can see subscriptions, so leave out private feed links.</p>
+<p>Tap <strong>+</strong> to add an item to the queue. Tap <strong>▶</strong> in the catalogue to play it immediately. Each room has its own queue. A stereo pair shares one queue. Disconnect an active multiroom group before playing from the catalogue.</p>
+<p><strong>Amazon Music with Sonn</strong> · If Sonn is set up, type at least two characters and pause for suggestions. Tap a track to select it. Only <strong>Suchen</strong> (search) or the Enter key updates the shared results in Sonn. You can browse suggestions without changing anyone else&#39;s search.</p>
+</div></details>
+<details><summary><small>04</small>Announcements</summary><div class="body"><p>Open <strong>Szenen → Durchsage an Räume</strong> or <strong>Gruppe → Durchsage an Räume</strong>. Choose one of eight German announcements or select <strong>+ Eigener Text</strong> to write up to 200 characters, about 24 seconds of speech.</p>
+<ul>
+<li><strong>Hedda · Originalstimme</strong> requires the configured Windows PC to be on the home network with a user signed in when generating speech. Choose <strong>Gerätestimme · ohne PC</strong> to use the device voice instead. Saved announcements play even when the PC is off.</li>
+<li><strong>Hier anhören</strong> previews the message only on your phone or computer. <strong>Ansage speichern</strong> saves it for everyone using the system. Keep private details out of announcements.</li>
+<li>Select individual speakers playing internet radio. To include speakers in standby, enable <strong>Auch aus Standby wecken</strong>. Check the volume and select <strong>In … ansagen</strong> to play the message.</li>
+</ul>
+<p>Groups, stereo pairs, muted speakers and other sources are skipped. Rooms may start slightly apart. Afterwards, Musikzentrale tries to resume live radio or restore standby. If you see a warning, check the source and volume in that room.</p>
+</div></details>
+<details><summary><small>05</small>Schedules and troubleshooting</summary><div class="body"><ul>
+<li><strong>Zeiten</strong> opens alarms and sleep timers. The NAS runs schedules even when the browser is closed.</li>
+<li><strong>Profile</strong> saves sound settings. Set volume limits separately under <strong>Automatik</strong>.</li>
+<li><strong>Missing room</strong> · Go to <strong>Geräte → Diagnose &amp; Sicherungen → Netzwerk</strong>. Green indicates successful checks, orange means at least one check failed and grey means no data. Select <strong>Geräte → Geräte suchen</strong> to search again.</li>
+<li><strong>Missing track title</strong> · Stations sometimes stop supplying current track details. Check whether audio continues and whether another station displays titles.</li>
+</ul>
+</div></details>
+<a class="more" href="https://github.com/Smogo85/Musikzentrale-Docs/blob/main/CHANGELOG.md">Changes and roadmap<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18 18 6M6 6h12v12"/></svg></a></section>
+<section id="feedback"><div class="wrap">
+<div class="cap">Join the discussion</div>
+<h2>How do you listen at home?</h2>
+<p>When you move rooms, should the music follow you or keep playing in both rooms? Tell us on GitHub. You don’t need the app to join in.</p>
+<div class="actions"><a class="btn" href="https://github.com/Smogo85/Musikzentrale-Docs/discussions/1">Join the discussion<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18 18 6M6 6h12v12"/></svg></a><a class="more" href="https://github.com/Smogo85/Musikzentrale-Docs/issues/new?title=%5BIdea%5D%20&amp;body=What%20are%20you%20trying%20to%20do%3F%0A%0AWhat%20gets%20in%20the%20way%3F%0A%0AWhat%20would%20help%3F%0A%0APlease%20leave%20out%20private%20data%20and%20attachments.">Suggest an idea<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18 18 6M6 6h12v12"/></svg></a></div>
+<small>Posts are public. Please leave out personal details, device addresses and logs.</small></div></section>
+</main>
+<footer class="wrap"><a class="brand" href="#top"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M2 10v4m5-9v14m5-17v20m5-15v10m5-7v4"/></svg>Musikzentrale</a><small>Independent project, unaffiliated with Bose. All screenshots use demo data.</small><a href="https://github.com/Smogo85/Musikzentrale-Docs/blob/main/FEEDBACK.md#english">Report an issue<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18 18 6M6 6h12v12"/></svg></a></footer>
+</body></html>
