@@ -4,15 +4,31 @@
 
 # Musikzentrale
 
-**Deutsch** · Starte einen Radiosender in einem Raum, lass ihn in einem zweiten mitspielen oder nimm einen Podcast beim Raumwechsel mit. Die Musikzentrale steuert kompatible Bose SoundTouch-Lautsprecher im Heimnetz über Handy, Tablet oder PC.
+**Deutsch** · Starte einen Radiosender in einem Raum, lass ihn in einem zweiten mitspielen oder nimm einen Podcast beim Raumwechsel mit. Die Musikzentrale läuft lokal in Docker auf einer NAS und steuert kompatible Bose SoundTouch-Lautsprecher im Heimnetz.
 
-**English** · Start a radio station in one room, add a second speaker or take a podcast with you when you move. Musikzentrale controls compatible Bose SoundTouch speakers on your home network from a phone, tablet or computer.
+**English** · Start a radio station in one room, add a second speaker or take a podcast with you when you move. Musikzentrale runs locally in Docker on a NAS and controls compatible Bose SoundTouch speakers on your home network.
 
 | [Player](player.png) | [Vollbild · Full screen](fullscreen.png) | [Gruppe · Group](group.png) |
 | :---: | :---: | :---: |
 | ![Raum, Titel und Lautstärke · Room, track and volume](player.png) | ![Vinylansicht · Vinyl view](fullscreen.png) | ![Räume hinzufügen · Add rooms](group.png) |
 
 *Die Bilder zeigen erfundene Beispieldaten. The screenshots use fictional demo data.*
+
+## Projektprofil · Project profile
+
+| Kriterium · Criterion | Deutsch | English |
+| --- | --- | --- |
+| Projekt · Project | Musikzentrale 3.3.0 für Bose SoundTouch, unabhängige Weboberfläche zur Musiksteuerung | Musikzentrale 3.3.0 for Bose SoundTouch, an independent web controller |
+| Betrieb · Hosting | Lokaler Docker-Container auf einer NAS im Heimnetz. Bedienung im Browser auf Handy, Tablet oder PC. | Self-hosted Docker container on a NAS on the home network. Browser control from a phone, tablet or computer. |
+| AfterTouch | Separater Dienst für die Lautsprecher. Die Musikzentrale ergänzt AfterTouch in dieser Installation um die gemeinsame Bedienung. | Separate service for the speakers. Musikzentrale complements AfterTouch in this installation with a common control interface. |
+| Audio · Playback | Internetradio, sechs Stationstasten, Favoriten, eigene Mediathek, Podcasts und Warteschlangen | Internet radio, six presets, favourites, local library, podcasts and queues |
+| Räume · Multiroom | Gruppen, Szenen, Raumwechsel, Wecker und Einschlaftimer | Groups, scenes, room transfer, alarms and sleep timers |
+| Anzeige · Display | Titel, Interpret, Cover und Verlauf im Player. Titel am Gerät je nach Modell und Sender. | Track, artist, artwork and history in the player. Speaker display support varies by model and station. |
+| Alexa | Deutscher Skill für Raumlautstärke, Matter-Brücke für Geräte und Sender. Sprachtest am Echo offen. | German skill for room volume, Matter bridge for devices and stations. Echo voice test pending. |
+| Amazon Music | Experimentell über Sonn. Suche und Titel-Presets erfordern Zugriff auf den jeweiligen Titel. | Experimental via Sonn. Search and track presets require access to the track. |
+| Durchsagen · Announcements | Lokale Sprachausgabe mit Piper auf der NAS, auch ohne eingeschalteten PC | Local speech generation with Piper on the NAS, even with the PC off |
+| Internet | Internetradio, externe Titeldaten, neue Podcastfolgen, Amazon Music und Alexa benötigen Internet. | Internet radio, external metadata, new podcast episodes, Amazon Music and Alexa need internet access. |
+| Verfügbarkeit · Availability | Öffentlich sind Handbuch, Website und Beispieldaten. App-Quellcode privat, kein Installationspaket. | Public documentation, website and demo data. Private application source, no installer. |
 
 ## Deine Erfahrung zählt · Share your experience
 

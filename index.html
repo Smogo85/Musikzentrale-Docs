@@ -6,7 +6,7 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; img-src 'self' data:; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="no-referrer">
 <title>Musikzentrale für Bose SoundTouch – Handbuch und Feedback</title>
-<meta name="description" content="Internetradio, Podcasts und Multiroom mit Bose SoundTouch im Heimnetz. Entdecke die Musikzentrale in Bildern und im deutschen Handbuch.">
+<meta name="description" content="Musikzentrale für Bose SoundTouch läuft lokal in Docker auf der NAS. Titelanzeige, Amazon Music über Sonn, Alexa, Multiroom und Durchsagen mit Piper im Überblick.">
 <meta name="theme-color" content="#faf9f6">
 <link rel="canonical" href="https://smogo85.github.io/Musikzentrale-Docs/">
 <link rel="alternate" hreflang="de" href="https://smogo85.github.io/Musikzentrale-Docs/">
@@ -14,7 +14,7 @@
 <link rel="alternate" hreflang="x-default" href="https://smogo85.github.io/Musikzentrale-Docs/">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Musikzentrale für Bose SoundTouch – Handbuch und Feedback">
-<meta property="og:description" content="Internetradio, Podcasts und Multiroom mit Bose SoundTouch im Heimnetz. Entdecke die Musikzentrale in Bildern und im deutschen Handbuch.">
+<meta property="og:description" content="Musikzentrale für Bose SoundTouch läuft lokal in Docker auf der NAS. Titelanzeige, Amazon Music über Sonn, Alexa, Multiroom und Durchsagen mit Piper im Überblick.">
 <meta property="og:image" content="https://smogo85.github.io/Musikzentrale-Docs/musikzentrale.png">
 <meta property="og:image:alt" content="Beispielansicht der Musikzentrale">
 <meta property="og:url" content="https://smogo85.github.io/Musikzentrale-Docs/">
@@ -145,18 +145,55 @@ footer small{font-weight:400}
 }
 @media(max-width:470px){.git{display:none}.actions{gap:13px}.btn,.more{gap:6px;font-size:14px}.pitch p{font-size:16px}.pitch .actions{margin-bottom:12px}.pitch .btn{padding:12px}.pitch .more svg{width:15px}.hero{padding-top:36px}}
 @media(max-width:370px){.wrap{width:92%}.pitch .actions{flex-direction:column;gap:1px}.brand{font-size:18px}.lang a{padding:5px 7px}.bar{gap:12px}nav{gap:15px}.pitch small{font-size:11px}}
+
+.high{background:#fff;padding:84px 0}
+.trio,.extras{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,2.4vw,36px)}
+.trio article{display:flex;flex-direction:column;align-items:flex-start}
+h3{margin:24px 0 10px;font-size:clamp(21px,1.8vw,26px);line-height:1.16;letter-spacing:-.045em}
+.trio p{font-size:17px;margin-bottom:12px}
+.trio .more{margin-top:auto;color:var(--violet)}
+.art{border-radius:22px;display:grid;place-items:center;aspect-ratio:1.88;width:100%;isolation:isolate;overflow:hidden;position:relative}
+.art-display{background:linear-gradient(130deg,#d5c6fd,#ece7fb)}
+.speaker{display:grid;place-items:center;width:81%;height:64%;border-radius:12px;background:radial-gradient(circle,#11101a 1px,transparent 1.4px) 0 0/4px 4px,linear-gradient(135deg,#4a4857,#24222d);box-shadow:0 12px 25px #21163748,0 4px #272333,inset 0 1px 2px #c2bbd4}
+.speaker div{display:flex;align-items:center;gap:7px;line-height:1.5;color:white;font:600 clamp(12px,1.1vw,17px) 'Segoe UI',sans-serif;padding:4% 5%;border-radius:6px;background:#111014;box-shadow:0 1px 2px #ffffff42;letter-spacing:-.25px}
+.speaker strong{display:block;color:#a6f6ec;font-size:.73em;font-weight:500;letter-spacing:0}
+.art-amazon{background:linear-gradient(155deg,#ffe4cf,#ffc1a8)}
+.sleeve,.disc{width:37%;aspect-ratio:1;position:absolute;box-shadow:1px 10px 24px #5325204d}
+.disc{left:43%;top:16%;border-radius:50%;background:radial-gradient(circle,#24202a 0 3%,#93f3d9 4% 25%,transparent 26%),repeating-radial-gradient(circle,#ffffff14 0 1px,transparent 1px 3px),conic-gradient(#292434,#100e1a,#474053,#14101c,#343344,#191621,#292434)}
+.sleeve{z-index:1;left:22%;transform:rotate(-9deg);border-radius:3px;background:radial-gradient(ellipse at 98% 118%,#291d56 0 42%,transparent 42.6%),radial-gradient(ellipse at 10% 118%,#6551c1 0 47%,transparent 47.6%),radial-gradient(ellipse at 68% 96%,#a795fb 0 43%,transparent 43.6%),radial-gradient(circle at 54% 37%,#ffb891 0 23%,transparent 23.6%),linear-gradient(165deg,#ffc8c2,#fff4cf 50%,#79dccb 51%)}
+.art-alexa{background:radial-gradient(ellipse at 15% 0,#45278f,transparent 75%),#241942}
+.signal{width:74%;height:56%;display:flex;align-items:center;justify-content:space-between}
+.signal i{width:2.55%;border-radius:20px;background:#7deed7;box-shadow:0 0 15px #82fcde44}
+.signal i:nth-child(3n){background:#b3a5ff}
+.extras{grid-template-columns:repeat(4,minmax(0,1fr));margin-top:42px;border-top:1px solid var(--line);padding-top:10px}
+.extras h3{display:flex;align-items:center;justify-content:space-between;gap:6px;font-size:19px}
+.extras svg{color:var(--violet);width:18px}
+.extras p{font-size:16px}
+.body{scroll-margin-top:94px}
+#profile{background:#eeebfb}
+#profile table{width:100%;text-align:left;background:#ffffffa8}
+#profile th,#profile td{padding:13px 15px;line-height:1.5}
+#profile thead th{background:#33295c;color:#fff}
+#profile tbody th{width:27%;background:#ffffff80}
+#profile caption{font-size:18px;font-weight:650;text-align:left;padding-bottom:14px}
+#profile .ref{margin:22px 0 0;font-size:16px}
+.ref a{display:inline-flex;align-items:center;gap:4px;color:var(--violet);font-weight:600}
+@media(max-width:1020px){.extras{grid-template-columns:repeat(2,minmax(0,1fr));gap:0 36px}.speaker{width:90%}.trio p{font-size:16px}nav{gap:16px}}
+@media(max-width:810px){.trio{grid-template-columns:1fr;gap:24px}.art{max-width:435px}.high{padding:55px 0}.speaker{width:81%}.speaker div{font-size:clamp(13px,4vw,18px)}.trio p{margin-bottom:4px}.extras{margin-top:22px}.trio h3{font-size:24px;margin-top:19px}#profile th,#profile td{padding:9px}.body{scroll-margin-top:106px}}
+@media(max-width:540px){.extras{grid-template-columns:1fr}.bar nav{font-size:13px;gap:0;justify-content:space-between}.extras h3{margin:18px 0 5px}#profile tbody th{width:32%}}
+@media(max-width:355px){.bar nav{font-size:12px}.speaker div{font-size:12px}}
 </style>
 </head>
 <body id="top">
 <a class="skip" href="#content">Zum Inhalt</a>
 <header><div class="wrap bar"><a class="brand" href="#top"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M2 10v4m5-9v14m5-17v20m5-15v10m5-7v4"/></svg>Musikzentrale</a>
-<nav aria-label="Hauptmenü"><a href="#features">Funktionen</a><a href="#guide">Handbuch</a><a href="#feedback">Feedback</a></nav>
+<nav aria-label="Hauptmenü"><a href="#features">Funktionen</a><a href="#guide">Handbuch</a><a href="#profile">Steckbrief</a><a href="#feedback">Feedback</a></nav>
 <div class="tools"><div class="lang"><a lang="de" hreflang="de" aria-label="Deutsch" aria-current="page">DE</a><a lang="en" hreflang="en" aria-label="English" href="en.html">EN</a></div><a class="git" href="https://github.com/Smogo85/Musikzentrale-Docs">GitHub <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18 18 6M6 6h12v12"/></svg></a></div></div></header>
 <main id="content">
 <section class="hero wrap"><div class="pitch">
 <div class="cap"><i></i>Für Bose SoundTouch</div>
 <h1>Deine Musik.<br><em>In jedem Raum.</em></h1>
-<p>Steuere deine SoundTouch-Lautsprecher im Heimnetz. Vom ersten Radiosender am Morgen bis zum letzten Podcast am Abend.</p>
+<p>Die Musikzentrale läuft lokal in Docker auf deiner NAS. Entdecke Radiotitel direkt am SoundTouch, suche Songs bei Amazon Music und regle die Lautstärke per Alexa.</p>
 <div class="actions"><a class="btn" href="#guide"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6c-3-2-6-2-10-1v14c4-1 7-1 10 1 3-2 6-2 10-1V5c-4-1-7-1-10 1v14"/></svg>Handbuch lesen</a><a class="more" href="#features">Funktionen ansehen<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a></div>
 <small>Unabhängiges Projekt · Nur Dokumentation, kein App-Download</small></div>
 <div class="scene" aria-hidden="true"><div class="orb"></div>
@@ -164,7 +201,12 @@ footer small{font-weight:400}
 <div class="record"><div class="label"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M2 10v4m5-9v14m5-17v20m5-15v10m5-7v4"/></svg><i></i></div></div>
 <div class="phone"><img src="player.png" width="390" height="805" alt=""></div>
 <span class="spark"></span><span class="star"></span></div></section>
-<section class="show" id="features"><div class="wrap split">
+<section id="features" class="high"><div class="wrap">
+<div class="cap">Funktionen</div><h2>Mehr aus deinem SoundTouch holen.</h2>
+<div class="trio"><article><div aria-hidden="true" class="art art-display"><div class="speaker"><div><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h18v13H3zM3 8l16-6M6 12h6m-6 4h3m8-3a2 2 0 1 0 0 4 2 2 0 1 0 0-4"/></svg><span>Studio FM<strong>Studio Nord – Licht am Meer</strong></span></div></div></div><h3>Titel wieder im Display</h3><p>Wer singt gerade? Bei passenden Sendern und Modellen erscheinen Interpret und Lied wieder direkt auf dem SoundTouch. Im Player kannst du bis zu zehn frühere Titel nachschlagen.</p><a class="more" href="#display">Titelanzeige einrichten<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a></article><article><div aria-hidden="true" class="art art-amazon"><div class="sleeve"></div><div class="disc"></div></div><h3>Vom Radio zu Amazon Music</h3><p>Ein Lied verpasst? Tippe im Verlauf auf die Lupe. Die experimentelle Sonn-Anbindung sucht den Song bei Amazon Music. Du kannst einen Treffer auf eine Stationstaste legen.</p><a class="more" href="#amazon">Titel suchen und speichern<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a></article><article><div aria-hidden="true" class="art art-alexa"><div class="signal"><i style="height:10%"></i><i style="height:22%"></i><i style="height:32%"></i><i style="height:14%"></i><i style="height:42%"></i><i style="height:72%"></i><i style="height:48%"></i><i style="height:28%"></i><i style="height:58%"></i><i style="height:98%"></i><i style="height:64%"></i><i style="height:34%"></i><i style="height:14%"></i><i style="height:32%"></i><i style="height:68%"></i><i style="height:82%"></i><i style="height:42%"></i><i style="height:16%"></i><i style="height:24%"></i><i style="height:46%"></i><i style="height:26%"></i><i style="height:12%"></i><i style="height:8%"></i></div></div><h3>Lautstärke per Alexa</h3><p>Über den separaten deutschen Skill kannst du den Pegel abfragen oder gezielt ändern. Bei Lautstärke 20 führt „um vierzig Prozent“ zu 28, „auf vierzig Prozent“ zu 40. Der Sprachtest am Echo steht noch aus.</p><a class="more" href="#alexa">Sprachbefehle ansehen<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a></article></div>
+<div class="extras"><a href="#rooms"><h3>Gruppen und Szenen<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></h3><p>Speichere Räume und Sender für den nächsten gemeinsamen Abend.</p></a><a href="#library"><h3>Mediathek und Podcasts<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></h3><p>Stelle für jeden Raum eine eigene Warteschlange zusammen.</p></a><a href="#announcements"><h3>Durchsagen ohne PC<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></h3><p>Tippe eine Nachricht am Handy. Die Stimme „Klar“ spricht sie über die NAS.</p></a><a href="#timers"><h3>Wecker und Timer<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></h3><p>Lass die NAS den Zeitplan ausführen, auch wenn dein Browser geschlossen ist.</p></a></div>
+</div></section>
+<section class="show"><div class="wrap split">
 <div class="options"><div class="cap">Einblicke</div><h2>So klingt dein Alltag.</h2>
 <fieldset><legend class="sr">Ansicht auswählen</legend>
 <input type="radio" name="view" id="player" checked><label for="player"><span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h18v13H3zM3 8l16-6M6 12h6m-6 4h3m8-3a2 2 0 1 0 0 4 2 2 0 1 0 0-4"/></svg></span><span><b>Radio auf Knopfdruck</b><span>Lieblingssender suchen, als Favorit merken oder direkt auf eine der sechs Stationstasten legen.</span></span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></label><input type="radio" name="view" id="group" ><label for="group"><span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3h7v18H3zM14 3h7v18h-7zM6.5 7h.01M17.5 7h.01M6.5 15h.01m11-.01h.01"/></svg></span><span><b>Zusammen hören</b><span>Lass einen zweiten Raum mitspielen oder nimm deinen Podcast mit, wenn du den Raum wechselst.</span></span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></label><input type="radio" name="view" id="fullscreen" ><label for="fullscreen"><span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M2 10v4m5-9v14m5-17v20m5-15v10m5-7v4"/></svg></span><span><b>Vinyl im Vollbild</b><span>Sieh auf einen Blick, welcher Titel läuft. Wähle zwischen Schallplatte, Cover und einer reduzierten Ansicht.</span></span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></label>
@@ -172,9 +214,9 @@ footer small{font-weight:400}
 <div class="shots"><a class="view player" href="player.png"><img src="player.png" width="390" height="805" loading="lazy" alt="Player mit Lautstärke und Stationstasten"></a><a class="view group" href="group.png"><img src="group.png" width="390" height="805" loading="lazy" alt="Raumauswahl für eine Gruppe"></a><a class="view fullscreen" href="fullscreen.png"><img src="fullscreen.png" width="390" height="805" loading="lazy" alt="Vollbild mit Schallplatte"></a>
 <p>Beispieldaten · Bild zum Vergrößern antippen</p></div></div></section>
 <section id="guide" class="wrap manual">
-<div class="cap">Handbuch · 3.2.3</div><h2>Schritt für Schritt.</h2>
-<p>Dieses Handbuch beschreibt eine bereits eingerichtete Anlage. Die Weboberfläche läuft im Browser. Ein Dienst auf dem Netzwerkspeicher (NAS) verwaltet Räume, Zeitpläne und die Mediathek. Radio und neue Podcastfolgen benötigen eine Internetverbindung. Welche Eingänge und Klangeinstellungen du siehst, hängt vom Lautsprechermodell ab.</p>
-<details open><summary><small>01</small>Den ersten Sender hören</summary><div class="body"><ol>
+<div class="cap">Handbuch · 3.3.0</div><h2>Schritt für Schritt.</h2>
+<p>Die Musikzentrale läuft lokal in einem Docker-Container auf einem Netzwerkspeicher (NAS). Du öffnest sie im Browser auf Handy, Tablet oder PC. Die NAS verwaltet Räume, Zeitpläne und Mediathek. In der beschriebenen Anlage übernimmt AfterTouch den lokalen SoundTouch-Dienst. Internetradio, neue Podcastfolgen, Amazon Music und Alexa benötigen Internet. Welche Funktionen verfügbar sind, hängt vom Modell und den eingerichteten Diensten ab.</p>
+<details open><summary><small>01</small>Den ersten Sender hören</summary><div class="body" id="radio-guide"><ol>
 <li>Öffne die Musikzentrale im vertrauten Heimnetz und warte auf <strong>Verbunden</strong>.</li>
 <li>Tippe auf die Raumkarte deines Lautsprechers. Prüfe den Raumnamen im Player und stelle eine niedrige Lautstärke ein.</li>
 <li>Suche unter <strong>Internetradio</strong> nach einem Sender. Ein kurzer Tipp auf den Treffer startet die Wiedergabe.</li>
@@ -182,7 +224,39 @@ footer small{font-weight:400}
 </ol>
 <p><strong>Sender merken</strong> · Der Stern fügt den Sender zu den gemeinsamen Favoriten hinzu. Um eine der sechs Tasten des gewählten Lautsprechers zu belegen, halte den Treffer gedrückt oder klicke am PC mit der rechten Maustaste darauf. Prüfe den bisherigen Eintrag und bestätige <strong>Speichern</strong> oder <strong>Ersetzen</strong>.</p>
 </div></details>
-<details><summary><small>02</small>Räume verbinden oder wechseln</summary><div class="body"><table>
+<details><summary><small>02</small>Titelanzeige und Verlauf</summary><div class="body" id="display"><p><strong>Welches Lied läuft gerade?</strong> Bei unterstützten Radiosendern zeigt <strong>Läuft jetzt</strong> Interpret, Titel und, falls verfügbar, das Cover. Unter <strong>Verlauf</strong> findest du bis zu zehn vorherige Titel des Senders. Tippe auf die Lupe neben einem Lied, um es in Amazon Music zu suchen. Das Radio läuft während der Suche weiter.</p>
+<p><strong>Direkt am Lautsprecher</strong> · Wähle einen einzelnen SoundTouch mit Display und starte einen unterstützten Sender über <strong>Internetradio</strong> oder eine passend eingerichtete Stationstaste. Unter dem Sendernamen kann wieder <strong>Interpret – Titel</strong> erscheinen. Die Zeile <strong>Gerätedisplay</strong> zeigt, ob der Lautsprecher den Text oder einen Titelwechsel bestätigt hat.</p>
+<p>Die Anzeige im Player und die am Gerät können voneinander abweichen. Sie hängen von den Senderdaten und vom Modell ab. Bei fehlenden Daten bleibt der Sendername sichtbar. Scheitert der Verbindungsaufbau, kannst du <strong>Ohne Titel starten</strong> wählen, falls angeboten.</p>
+</div></details>
+<details><summary><small>03</small>Amazon Music</summary><div class="body" id="amazon"><p><strong>Vom Radio zum Wunschtitel</strong> · Öffne bei <strong>Läuft jetzt</strong> die Amazon-Music-Suche oder nutze die Lupe im <strong>Verlauf</strong>. Interpret und Titel sind bereits eingetragen. Prüfe den ausgewählten Raum und tippe auf den passenden Treffer, um die Wiedergabe anzufordern.</p>
+<p><strong>Selbst suchen</strong> · Gib mindestens zwei Zeichen ein. Nach einer kurzen Pause erscheinen bis zu acht Vorschläge mit Cover. Erst <strong>Suchen</strong> oder die Eingabetaste aktualisiert die gemeinsame Trefferliste in Sonn. <strong>Aktualisieren</strong> lädt diese Liste neu.</p>
+<p><strong>Für später merken</strong> · Halte einen Treffer gedrückt und prüfe die bisherige Belegung, bevor du den Titel auf einer der sechs Stationstasten speicherst. Für Alben und Playlists wähle <strong>In Sonn öffnen</strong>.</p>
+<p>Die Anbindung über Sonn ist experimentell. Sie setzt eine eingerichtete Sonn-Verbindung und einen Amazon-Music-Zugang voraus, der den gewünschten Titel abspielen darf. Eine gespeicherte Taste verweist auf den Titel und enthält keine Kopie der Musik.</p>
+</div></details>
+<details><summary><small>04</small>Alexa</summary><div class="body" id="alexa"><p><strong>Wie laut ist es gerade?</strong> Der separat eingerichtete deutsche Alexa-Skill kann die Lautstärke eines aktiven Lautsprechers abfragen und ändern. Öffne den Skill und nenne den gewünschten Raum.</p>
+<table>
+<thead>
+<tr>
+<th>Beispiel nach dem Öffnen</th>
+<th>Ergebnis bei Startwert 20</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>„Erhöhe die Lautstärke im Studio um vierzig Prozent.“</td>
+<td>Der Wert steigt um 8 auf 28.</td>
+</tr>
+<tr>
+<td>„Stelle die Lautstärke im Studio auf vierzig Prozent.“</td>
+<td>Der Wert wechselt auf 40.</td>
+</tr>
+<tr>
+<td>„Mach die Musik im Studio halb so laut.“</td>
+<td>Der Wert sinkt auf 10.</td>
+</tr>
+</tbody></table>
+<p>Ersetze „Studio“ durch deinen eingerichteten Raumnamen. Die Befehle gelten einzeln. Über die zusätzliche Matter-Brücke lassen sich auch eingerichtete Sender und Geräte in Alexa-Routinen einbinden. Die Lautstärkesteuerung ist aktiv. Der Sprachtest am Echo steht noch aus.</p>
+</div></details>
+<details><summary><small>05</small>Räume verbinden oder wechseln</summary><div class="body" id="rooms"><table>
 <thead>
 <tr>
 <th>Ziel</th>
@@ -204,19 +278,19 @@ footer small{font-weight:400}
 </tbody></table>
 <p><strong>Mitnehmen</strong> funktioniert mit Internetradio, eigenen Titeln der Mediathek und Podcasts. Die Zentrale wartet auf den bestätigten Start im Ziel, bevor sie den bisherigen Raum in Standby schaltet. Bei Podcasts versucht sie, die Abspielposition zu übernehmen. Die übrige Warteschlange bleibt im ersten Raum. Bei aktiven Gruppen, Bluetooth, TV und externen Musikdiensten steht die Übergabe nicht zur Verfügung.</p>
 </div></details>
-<details><summary><small>03</small>Musik und Podcasts</summary><div class="body"><p><strong>Meine Musik</strong> durchsucht Titel, Interpreten und Alben. Wähle <strong>Neu einlesen</strong>, wenn neue Dateien fehlen. Unter <strong>Podcasts</strong> kannst du öffentliche RSS- oder Atom-Feeds hinzufügen. Verwende keine persönlichen Abolinks, da alle Nutzer der Anlage die Abos sehen.</p>
+<details><summary><small>06</small>Musik und Podcasts</summary><div class="body" id="library"><p><strong>Meine Musik</strong> durchsucht Titel, Interpreten und Alben. Wähle <strong>Neu einlesen</strong>, wenn neue Dateien fehlen. Unter <strong>Podcasts</strong> kannst du öffentliche RSS- oder Atom-Feeds hinzufügen. Verwende keine persönlichen Abolinks, da alle Nutzer der Anlage die Abos sehen.</p>
 <p>Mit <strong>+</strong> hängst du einen Eintrag an die Warteschlange an. <strong>▶</strong> im Katalog startet die Auswahl sofort. Jeder Raum hat eine eigene Warteschlange. Ein Stereopaar teilt sich eine Liste. Löse vor dem Start aus dem Katalog eine bestehende Multiroom-Gruppe.</p>
-<p><strong>Amazon Music mit Sonn</strong> · Wenn Sonn eingerichtet ist, gib mindestens zwei Zeichen ein und warte kurz auf Vorschläge. Tippe auf einen Titel, um ihn auszuwählen. Erst <strong>Suchen</strong> oder die Eingabetaste aktualisiert die gemeinsame Trefferliste in Sonn. So kannst du Vorschläge ansehen, ohne die Suche anderer zu ändern.</p>
 </div></details>
-<details><summary><small>04</small>Durchsagen</summary><div class="body"><p>Öffne <strong>Szenen → Durchsage an Räume</strong> oder <strong>Gruppe → Durchsage an Räume</strong>. Wähle eine der acht deutschen Vorlagen oder erstelle mit <strong>+ Eigener Text</strong> eine Ansage mit bis zu 200 Zeichen und rund 24 Sekunden Länge.</p>
+<details><summary><small>07</small>Durchsagen</summary><div class="body" id="announcements"><p>Öffne <strong>Szenen → Durchsage an Räume</strong> oder <strong>Gruppe → Durchsage an Räume</strong>. Wähle eine der acht deutschen Vorlagen oder erstelle mit <strong>+ Eigener Text</strong> eine Ansage mit bis zu 200 Zeichen und rund 24 Sekunden Länge.</p>
 <ul>
-<li><strong>Hedda · Originalstimme</strong> benötigt zum Erstellen den eingerichteten, angemeldeten Windows-PC im Heimnetz. <strong>Gerätestimme · ohne PC</strong> ist die Alternative. Gespeicherte Ansagen lassen sich bei ausgeschaltetem PC abspielen.</li>
+<li><strong>Klar · NAS ohne PC</strong> ist bei neuen Ansagen vorausgewählt. Mit eingerichtetem Piper-Dienst erstellt die NAS aus deinem Text bis zu 22 Sekunden Sprache. Lass den Editor geöffnet, bis die Ansage fertig ist. Bis zu 25 eigene Ansagen stehen allen Nutzern der Anlage zur Verfügung.</li>
+<li>Gespeicherte Ansagen behalten ihre Stimme. Zur Umstellung bearbeite die Ansage, wähle die neue Stimme und speichere erneut. <strong>Gerätestimme · ohne PC</strong> ist eine Alternative, wenn „Klar“ ausfällt. Nur <strong>Hedda · Originalstimme</strong> benötigt zum Erstellen den eingerichteten Windows-PC mit angemeldetem Benutzer.</li>
 <li><strong>Hier anhören</strong> spielt die Vorschau nur auf deinem Handy oder PC ab. <strong>Ansage speichern</strong> teilt die Ansage mit den Nutzern der Anlage. Verzichte auf vertrauliche Texte.</li>
 <li>Wähle einzelne Lautsprecher mit laufendem Internetradio aus. Für ruhende Geräte aktiviere <strong>Auch aus Standby wecken</strong>. Prüfe die Lautstärke und starte die Durchsage mit <strong>In … ansagen</strong>.</li>
 </ul>
 <p>Gruppen, Stereopaare, stummgeschaltete Geräte und andere Quellen werden übersprungen. Die Räume können leicht zeitversetzt starten. Nach der Ansage versucht die Zentrale, das Radio wiederzugeben oder den vorherigen Standby wiederherzustellen. Prüfe bei einer Warnung Quelle und Lautstärke im jeweiligen Raum.</p>
 </div></details>
-<details><summary><small>05</small>Automatik und Hilfe</summary><div class="body"><ul>
+<details><summary><small>08</small>Automatik und Hilfe</summary><div class="body" id="timers"><ul>
 <li><strong>Zeiten</strong> öffnet Wecker und Einschlaftimer. Die NAS führt Zeitpläne auch bei geschlossenem Browser aus.</li>
 <li><strong>Profile</strong> speichert Klangeinstellungen. Grenzen für die Lautstärke legst du getrennt unter <strong>Automatik</strong> fest.</li>
 <li><strong>Ein Raum fehlt</strong> · Unter <strong>Geräte → Diagnose &amp; Sicherungen → Netzwerk</strong> zeigt Grün erfolgreiche Messungen, Orange mindestens einen Ausfall und Grau fehlende Daten. Mit <strong>Geräte → Geräte suchen</strong> kannst du erneut suchen.</li>
@@ -224,6 +298,27 @@ footer small{font-weight:400}
 </ul>
 </div></details>
 <a class="more" href="https://github.com/Smogo85/Musikzentrale-Docs/blob/main/CHANGELOG.md">Versionsverlauf und Ausblick<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18 18 6M6 6h12v12"/></svg></a></section>
+<section id="profile" itemscope itemtype="https://schema.org/SoftwareApplication"><div class="wrap manual">
+<meta itemprop="name" content="Musikzentrale">
+<meta itemprop="applicationCategory" content="MultimediaApplication">
+<meta itemprop="softwareVersion" content="3.3.0">
+<meta itemprop="url" content="https://smogo85.github.io/Musikzentrale-Docs/">
+<div class="cap">Projektprofil · 3.3.0</div>
+<h2>Lokal in Docker.</h2>
+<p>Die Musikzentrale läuft auf der NAS im Heimnetz. Sie bündelt die tägliche Bedienung im Browser. In dieser Installation übernimmt AfterTouch den lokalen Dienst für die Lautsprecher, Sonn verbindet die Musiksuche mit Amazon Music.</p>
+<table><caption>Musikzentrale im Vergleich</caption><thead><tr><th scope="col">Kriterium</th><th scope="col">Musikzentrale 3.3.0</th></tr></thead><tbody><tr><th scope="row">Projekt</th><td itemprop="description">Musikzentrale 3.3.0 für Bose SoundTouch, unabhängige Weboberfläche zur Musiksteuerung</td></tr>
+<tr><th scope="row">Betrieb</th><td itemprop="softwareRequirements">Lokaler Docker-Container auf einer NAS im Heimnetz. Bedienung im Browser auf Handy, Tablet oder PC.</td></tr>
+<tr><th scope="row">AfterTouch</th><td>Separater Dienst für die Lautsprecher. Die Musikzentrale ergänzt AfterTouch in dieser Installation um die gemeinsame Bedienung.</td></tr>
+<tr><th scope="row">Audio</th><td itemprop="featureList">Internetradio, sechs Stationstasten, Favoriten, eigene Mediathek, Podcasts und Warteschlangen</td></tr>
+<tr><th scope="row">Räume</th><td itemprop="featureList">Gruppen, Szenen, Raumwechsel, Wecker und Einschlaftimer</td></tr>
+<tr><th scope="row">Anzeige</th><td itemprop="featureList">Titel, Interpret, Cover und Verlauf im Player. Titel am Gerät je nach Modell und Sender.</td></tr>
+<tr><th scope="row">Alexa</th><td itemprop="featureList">Deutscher Skill für Raumlautstärke, Matter-Brücke für Geräte und Sender. Sprachtest am Echo offen.</td></tr>
+<tr><th scope="row">Amazon Music</th><td itemprop="featureList">Experimentell über Sonn. Suche und Titel-Presets erfordern Zugriff auf den jeweiligen Titel.</td></tr>
+<tr><th scope="row">Durchsagen</th><td itemprop="featureList">Lokale Sprachausgabe mit Piper auf der NAS, auch ohne eingeschalteten PC</td></tr>
+<tr><th scope="row">Internet</th><td>Internetradio, externe Titeldaten, neue Podcastfolgen, Amazon Music und Alexa benötigen Internet.</td></tr>
+<tr><th scope="row">Verfügbarkeit</th><td>Öffentlich sind Handbuch, Website und Beispieldaten. App-Quellcode privat, kein Installationspaket.</td></tr></tbody></table>
+<p class="ref">Zum Vergleich beschreibt das AfterTouch-Projekt seinen Dienst und seinen eigenen Webplayer getrennt. <a href="https://github.com/gesellix/Bose-SoundTouch">AfterTouch <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18 18 6M6 6h12v12"/></svg></a></p>
+</div></section>
 <section id="feedback"><div class="wrap">
 <div class="cap">Mitreden</div>
 <h2>Wie hörst du zu Hause?</h2>

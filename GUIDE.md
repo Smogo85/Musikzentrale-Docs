@@ -2,7 +2,7 @@
 
 # Using Musikzentrale
 
-This guide describes a system that is already set up. The controls run in a browser. A service on a network storage device (NAS) manages rooms, schedules and the media library. Internet radio and new podcast episodes need an internet connection. Available inputs and sound settings depend on your speaker model.
+Musikzentrale runs locally in a Docker container on a network-attached storage device (NAS). Open it in a browser on a phone, tablet or computer. The NAS manages rooms, schedules and the media library. AfterTouch provides the local SoundTouch service in this setup. Internet radio, new podcast episodes, Amazon Music and Alexa need internet access. Available features depend on the speaker model and configured services.
 
 The screenshots show the German interface. This guide keeps the German button labels so you can find them on screen.
 
@@ -14,6 +14,36 @@ The screenshots show the German interface. This guide keeps the German button la
 4. Use **Klang** for sound settings. The icon to its right opens the full-screen player.
 
 **Save a station** · Tap the star to add the station to shared favourites. To assign it to one of the selected speaker's six preset buttons, press and hold the search result or right-click it on a computer. Check the current assignment before choosing **Speichern** (save) or **Ersetzen** (replace).
+
+## Track display and history
+
+**What’s playing?** For supported radio stations, **Läuft jetzt** (now playing) shows the artist, track and artwork when available. Open **Verlauf** (history) for up to ten previous tracks from the station. Tap the magnifying glass beside a song to look it up on Amazon Music. The radio keeps playing while you search.
+
+**On the speaker itself** · Select a single SoundTouch speaker with a display. Start a supported station from **Internetradio** or a preset configured for track information. The speaker can show **artist – track** below the station name again. Check **Gerätedisplay** to see whether the speaker has confirmed the text or a track change.
+
+The player and the speaker may show different information depending on the model and the station’s data. If details are missing, the station name remains visible. If the connection fails, try **Ohne Titel starten** (start without track information) when offered.
+
+## Amazon Music
+
+**From radio to a specific song** · Select Amazon Music under **Läuft jetzt** or tap the magnifying glass in **Verlauf**. The search already includes the artist and track. Check the selected room and tap a result to request playback.
+
+**Search by name** · Type at least two characters and pause for up to eight suggestions with artwork. Only **Suchen** (search) or the Enter key updates the results shared in Sonn. **Aktualisieren** reloads that list.
+
+**Save a track for later** · Press and hold a result and check the existing assignment before saving the track to one of six preset buttons. For albums and playlists, choose **In Sonn öffnen** (open in Sonn).
+
+The experimental integration requires a configured Sonn connection and an Amazon Music account with access to the track. A preset stores a reference to the track, not a copy of the music.
+
+## Alexa
+
+**How loud is it?** A separately configured German Alexa skill can read and change the volume of an active speaker. Open the skill and name the room you want to control.
+
+| German example after opening the skill | Result starting at 20 |
+| --- | --- |
+| “Erhöhe die Lautstärke im Studio um vierzig Prozent.” | Increase **by** 40% to reach 28. |
+| “Stelle die Lautstärke im Studio auf vierzig Prozent.” | Set the volume **to** 40%. |
+| “Mach die Musik im Studio halb so laut.” | Halve the volume to reach 10. |
+
+Replace “Studio” with your configured room name. Voice commands are in German. Each starts at the same volume. A separate Matter bridge can also make configured stations and devices available to Alexa routines. Volume control is active. Voice recognition on a physical Echo still needs testing.
 
 ## Play together or move between rooms
 
@@ -31,13 +61,12 @@ The screenshots show the German interface. This guide keeps the German button la
 
 Tap **+** to add an item to the queue. Tap **▶** in the catalogue to play it immediately. Each room has its own queue. A stereo pair shares one queue. Disconnect an active multiroom group before playing from the catalogue.
 
-**Amazon Music with Sonn** · If Sonn is set up, type at least two characters and pause for suggestions. Tap a track to select it. Only **Suchen** (search) or the Enter key updates the shared results in Sonn. You can browse suggestions without changing anyone else's search.
-
 ## Announcements
 
 Open **Szenen → Durchsage an Räume** or **Gruppe → Durchsage an Räume**. Choose one of eight German announcements or select **+ Eigener Text** to write up to 200 characters, about 24 seconds of speech.
 
-- **Hedda · Originalstimme** requires the configured Windows PC to be on the home network with a user signed in when generating speech. Choose **Gerätestimme · ohne PC** to use the device voice instead. Saved announcements play even when the PC is off.
+- **Klar · NAS ohne PC** is the default for new messages. With Piper set up, the NAS generates up to 22 seconds of speech. Leave the editor open until the message is ready. Everyone using the system can access up to 25 custom announcements.
+- Saved announcements keep their voice. To change it, edit the message, select a new voice and save again. **Gerätestimme · ohne PC** is an alternative if Klar is unavailable. Only **Hedda · Originalstimme** requires a configured Windows PC with a signed-in user to generate speech.
 - **Hier anhören** previews the message only on your phone or computer. **Ansage speichern** saves it for everyone using the system. Keep private details out of announcements.
 - Select individual speakers playing internet radio. To include speakers in standby, enable **Auch aus Standby wecken**. Check the volume and select **In … ansagen** to play the message.
 

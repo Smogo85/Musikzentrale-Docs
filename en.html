@@ -6,7 +6,7 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; img-src 'self' data:; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="no-referrer">
 <title>Musikzentrale for Bose SoundTouch – User guide and feedback</title>
-<meta name="description" content="Explore Musikzentrale for Bose SoundTouch. See how to save radio presets, play podcasts and group speakers on your home network in this independent guide.">
+<meta name="description" content="Musikzentrale for Bose SoundTouch runs locally in Docker on a NAS. Explore track displays, Amazon Music via Sonn, Alexa, multiroom audio and Piper announcements.">
 <meta name="theme-color" content="#faf9f6">
 <link rel="canonical" href="https://smogo85.github.io/Musikzentrale-Docs/en.html">
 <link rel="alternate" hreflang="de" href="https://smogo85.github.io/Musikzentrale-Docs/">
@@ -14,7 +14,7 @@
 <link rel="alternate" hreflang="x-default" href="https://smogo85.github.io/Musikzentrale-Docs/">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Musikzentrale for Bose SoundTouch – User guide and feedback">
-<meta property="og:description" content="Explore Musikzentrale for Bose SoundTouch. See how to save radio presets, play podcasts and group speakers on your home network in this independent guide.">
+<meta property="og:description" content="Musikzentrale for Bose SoundTouch runs locally in Docker on a NAS. Explore track displays, Amazon Music via Sonn, Alexa, multiroom audio and Piper announcements.">
 <meta property="og:image" content="https://smogo85.github.io/Musikzentrale-Docs/musikzentrale.png">
 <meta property="og:image:alt" content="Musikzentrale with demo data">
 <meta property="og:url" content="https://smogo85.github.io/Musikzentrale-Docs/en.html">
@@ -145,18 +145,55 @@ footer small{font-weight:400}
 }
 @media(max-width:470px){.git{display:none}.actions{gap:13px}.btn,.more{gap:6px;font-size:14px}.pitch p{font-size:16px}.pitch .actions{margin-bottom:12px}.pitch .btn{padding:12px}.pitch .more svg{width:15px}.hero{padding-top:36px}}
 @media(max-width:370px){.wrap{width:92%}.pitch .actions{flex-direction:column;gap:1px}.brand{font-size:18px}.lang a{padding:5px 7px}.bar{gap:12px}nav{gap:15px}.pitch small{font-size:11px}}
+
+.high{background:#fff;padding:84px 0}
+.trio,.extras{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,2.4vw,36px)}
+.trio article{display:flex;flex-direction:column;align-items:flex-start}
+h3{margin:24px 0 10px;font-size:clamp(21px,1.8vw,26px);line-height:1.16;letter-spacing:-.045em}
+.trio p{font-size:17px;margin-bottom:12px}
+.trio .more{margin-top:auto;color:var(--violet)}
+.art{border-radius:22px;display:grid;place-items:center;aspect-ratio:1.88;width:100%;isolation:isolate;overflow:hidden;position:relative}
+.art-display{background:linear-gradient(130deg,#d5c6fd,#ece7fb)}
+.speaker{display:grid;place-items:center;width:81%;height:64%;border-radius:12px;background:radial-gradient(circle,#11101a 1px,transparent 1.4px) 0 0/4px 4px,linear-gradient(135deg,#4a4857,#24222d);box-shadow:0 12px 25px #21163748,0 4px #272333,inset 0 1px 2px #c2bbd4}
+.speaker div{display:flex;align-items:center;gap:7px;line-height:1.5;color:white;font:600 clamp(12px,1.1vw,17px) 'Segoe UI',sans-serif;padding:4% 5%;border-radius:6px;background:#111014;box-shadow:0 1px 2px #ffffff42;letter-spacing:-.25px}
+.speaker strong{display:block;color:#a6f6ec;font-size:.73em;font-weight:500;letter-spacing:0}
+.art-amazon{background:linear-gradient(155deg,#ffe4cf,#ffc1a8)}
+.sleeve,.disc{width:37%;aspect-ratio:1;position:absolute;box-shadow:1px 10px 24px #5325204d}
+.disc{left:43%;top:16%;border-radius:50%;background:radial-gradient(circle,#24202a 0 3%,#93f3d9 4% 25%,transparent 26%),repeating-radial-gradient(circle,#ffffff14 0 1px,transparent 1px 3px),conic-gradient(#292434,#100e1a,#474053,#14101c,#343344,#191621,#292434)}
+.sleeve{z-index:1;left:22%;transform:rotate(-9deg);border-radius:3px;background:radial-gradient(ellipse at 98% 118%,#291d56 0 42%,transparent 42.6%),radial-gradient(ellipse at 10% 118%,#6551c1 0 47%,transparent 47.6%),radial-gradient(ellipse at 68% 96%,#a795fb 0 43%,transparent 43.6%),radial-gradient(circle at 54% 37%,#ffb891 0 23%,transparent 23.6%),linear-gradient(165deg,#ffc8c2,#fff4cf 50%,#79dccb 51%)}
+.art-alexa{background:radial-gradient(ellipse at 15% 0,#45278f,transparent 75%),#241942}
+.signal{width:74%;height:56%;display:flex;align-items:center;justify-content:space-between}
+.signal i{width:2.55%;border-radius:20px;background:#7deed7;box-shadow:0 0 15px #82fcde44}
+.signal i:nth-child(3n){background:#b3a5ff}
+.extras{grid-template-columns:repeat(4,minmax(0,1fr));margin-top:42px;border-top:1px solid var(--line);padding-top:10px}
+.extras h3{display:flex;align-items:center;justify-content:space-between;gap:6px;font-size:19px}
+.extras svg{color:var(--violet);width:18px}
+.extras p{font-size:16px}
+.body{scroll-margin-top:94px}
+#profile{background:#eeebfb}
+#profile table{width:100%;text-align:left;background:#ffffffa8}
+#profile th,#profile td{padding:13px 15px;line-height:1.5}
+#profile thead th{background:#33295c;color:#fff}
+#profile tbody th{width:27%;background:#ffffff80}
+#profile caption{font-size:18px;font-weight:650;text-align:left;padding-bottom:14px}
+#profile .ref{margin:22px 0 0;font-size:16px}
+.ref a{display:inline-flex;align-items:center;gap:4px;color:var(--violet);font-weight:600}
+@media(max-width:1020px){.extras{grid-template-columns:repeat(2,minmax(0,1fr));gap:0 36px}.speaker{width:90%}.trio p{font-size:16px}nav{gap:16px}}
+@media(max-width:810px){.trio{grid-template-columns:1fr;gap:24px}.art{max-width:435px}.high{padding:55px 0}.speaker{width:81%}.speaker div{font-size:clamp(13px,4vw,18px)}.trio p{margin-bottom:4px}.extras{margin-top:22px}.trio h3{font-size:24px;margin-top:19px}#profile th,#profile td{padding:9px}.body{scroll-margin-top:106px}}
+@media(max-width:540px){.extras{grid-template-columns:1fr}.bar nav{font-size:13px;gap:0;justify-content:space-between}.extras h3{margin:18px 0 5px}#profile tbody th{width:32%}}
+@media(max-width:355px){.bar nav{font-size:12px}.speaker div{font-size:12px}}
 </style>
 </head>
 <body id="top">
 <a class="skip" href="#content">Skip to content</a>
 <header><div class="wrap bar"><a class="brand" href="#top"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M2 10v4m5-9v14m5-17v20m5-15v10m5-7v4"/></svg>Musikzentrale</a>
-<nav aria-label="Main menu"><a href="#features">Features</a><a href="#guide">User guide</a><a href="#feedback">Feedback</a></nav>
+<nav aria-label="Main menu"><a href="#features">Features</a><a href="#guide">User guide</a><a href="#profile">Profile</a><a href="#feedback">Feedback</a></nav>
 <div class="tools"><div class="lang"><a lang="de" hreflang="de" aria-label="Deutsch" href="index.html">DE</a><a lang="en" hreflang="en" aria-label="English" aria-current="page">EN</a></div><a class="git" href="https://github.com/Smogo85/Musikzentrale-Docs">GitHub <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18 18 6M6 6h12v12"/></svg></a></div></div></header>
 <main id="content">
 <section class="hero wrap"><div class="pitch">
 <div class="cap"><i></i>For Bose SoundTouch</div>
 <h1>Your music.<br><em>In every room.</em></h1>
-<p>Control your SoundTouch speakers on your home network. From your first radio station in the morning to your last podcast at night.</p>
+<p>Musikzentrale runs locally in Docker on your NAS. See radio track titles on your SoundTouch, find songs on Amazon Music and control the volume with Alexa.</p>
 <div class="actions"><a class="btn" href="#guide"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6c-3-2-6-2-10-1v14c4-1 7-1 10 1 3-2 6-2 10-1V5c-4-1-7-1-10 1v14"/></svg>Read the guide</a><a class="more" href="#features">Explore features<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a></div>
 <small>Independent project · Documentation only, no app download</small></div>
 <div class="scene" aria-hidden="true"><div class="orb"></div>
@@ -164,7 +201,12 @@ footer small{font-weight:400}
 <div class="record"><div class="label"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M2 10v4m5-9v14m5-17v20m5-15v10m5-7v4"/></svg><i></i></div></div>
 <div class="phone"><img src="player.png" width="390" height="805" alt=""></div>
 <span class="spark"></span><span class="star"></span></div></section>
-<section class="show" id="features"><div class="wrap split">
+<section id="features" class="high"><div class="wrap">
+<div class="cap">Features</div><h2>Get more from SoundTouch.</h2>
+<div class="trio"><article><div aria-hidden="true" class="art art-display"><div class="speaker"><div><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h18v13H3zM3 8l16-6M6 12h6m-6 4h3m8-3a2 2 0 1 0 0 4 2 2 0 1 0 0-4"/></svg><span>Studio FM<strong>Studio Nord – Licht am Meer</strong></span></div></div></div><h3>Track titles on the speaker</h3><p>Who’s singing? Compatible SoundTouch displays can show the artist and song again on supported stations. Find up to ten earlier tracks in the player.</p><a class="more" href="#display">See how it works<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a></article><article><div aria-hidden="true" class="art art-amazon"><div class="sleeve"></div><div class="disc"></div></div><h3>From radio to Amazon Music</h3><p>Missed a song? Tap the search icon in your history. The experimental Sonn integration looks it up on Amazon Music. You can save the result to a preset.</p><a class="more" href="#amazon">Find and save a track<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a></article><article><div aria-hidden="true" class="art art-alexa"><div class="signal"><i style="height:10%"></i><i style="height:22%"></i><i style="height:32%"></i><i style="height:14%"></i><i style="height:42%"></i><i style="height:72%"></i><i style="height:48%"></i><i style="height:28%"></i><i style="height:58%"></i><i style="height:98%"></i><i style="height:64%"></i><i style="height:34%"></i><i style="height:14%"></i><i style="height:32%"></i><i style="height:68%"></i><i style="height:82%"></i><i style="height:42%"></i><i style="height:16%"></i><i style="height:24%"></i><i style="height:46%"></i><i style="height:26%"></i><i style="height:12%"></i><i style="height:8%"></i></div></div><h3>Volume control with Alexa</h3><p>The separate German skill can read or adjust the volume. Starting at 20, raising it by 40% gives 28. Setting it to 40% gives 40. Voice testing on an Echo is pending.</p><a class="more" href="#alexa">See voice commands<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a></article></div>
+<div class="extras"><a href="#rooms"><h3>Groups and scenes<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></h3><p>Save a group of rooms and a station for your next evening together.</p></a><a href="#library"><h3>Library and podcasts<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></h3><p>Build a separate queue for each room.</p></a><a href="#announcements"><h3>Announcements without a PC<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></h3><p>Type a message on your phone. The Klar voice turns it into speech on the NAS.</p></a><a href="#timers"><h3>Alarms and timers<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></h3><p>Let the NAS run your schedule even with the browser closed.</p></a></div>
+</div></section>
+<section class="show"><div class="wrap split">
 <div class="options"><div class="cap">A closer look</div><h2>Everyday listening.</h2>
 <fieldset><legend class="sr">Choose a preview</legend>
 <input type="radio" name="view" id="player" checked><label for="player"><span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h18v13H3zM3 8l16-6M6 12h6m-6 4h3m8-3a2 2 0 1 0 0 4 2 2 0 1 0 0-4"/></svg></span><span><b>Radio at a touch</b><span>Find a favourite station, save it or assign it to one of the six preset buttons.</span></span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></label><input type="radio" name="view" id="group" ><label for="group"><span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3h7v18H3zM14 3h7v18h-7zM6.5 7h.01M17.5 7h.01M6.5 15h.01m11-.01h.01"/></svg></span><span><b>Listen together</b><span>Add another room to the group or take your podcast with you when you move.</span></span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></label><input type="radio" name="view" id="fullscreen" ><label for="fullscreen"><span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M2 10v4m5-9v14m5-17v20m5-15v10m5-7v4"/></svg></span><span><b>Vinyl in full screen</b><span>See what’s playing at a glance. Choose a spinning record, cover art or a minimal view.</span></span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></label>
@@ -172,11 +214,11 @@ footer small{font-weight:400}
 <div class="shots"><a class="view player" href="player.png"><img src="player.png" width="390" height="805" loading="lazy" alt="Player with volume and station presets"></a><a class="view group" href="group.png"><img src="group.png" width="390" height="805" loading="lazy" alt="Room selection for a speaker group"></a><a class="view fullscreen" href="fullscreen.png"><img src="fullscreen.png" width="390" height="805" loading="lazy" alt="Full-screen record player view"></a>
 <p>Demo data · Tap the image to enlarge</p></div></div></section>
 <section id="guide" class="wrap manual">
-<div class="cap">User guide · 3.2.3</div><h2>Step by step.</h2>
-<p>This guide describes a system that is already set up. The controls run in a browser. A service on a network storage device (NAS) manages rooms, schedules and the media library. Internet radio and new podcast episodes need an internet connection. Available inputs and sound settings depend on your speaker model.
+<div class="cap">User guide · 3.3.0</div><h2>Step by step.</h2>
+<p>Musikzentrale runs locally in a Docker container on a network-attached storage device (NAS). Open it in a browser on a phone, tablet or computer. The NAS manages rooms, schedules and the media library. AfterTouch provides the local SoundTouch service in this setup. Internet radio, new podcast episodes, Amazon Music and Alexa need internet access. Available features depend on the speaker model and configured services.
 
 The screenshots show the German interface. This guide keeps the German button labels so you can find them on screen.</p>
-<details open><summary><small>01</small>Play your first station</summary><div class="body"><ol>
+<details open><summary><small>01</small>Play your first station</summary><div class="body" id="radio-guide"><ol>
 <li>Open Musikzentrale on your trusted home network. Wait for <strong>Verbunden</strong> (connected).</li>
 <li>Select the speaker&#39;s room card. Check the room name in the player and start with the volume low.</li>
 <li>Find a station under <strong>Internetradio</strong>. Tap the result once to play it.</li>
@@ -184,7 +226,39 @@ The screenshots show the German interface. This guide keeps the German button la
 </ol>
 <p><strong>Save a station</strong> · Tap the star to add the station to shared favourites. To assign it to one of the selected speaker&#39;s six preset buttons, press and hold the search result or right-click it on a computer. Check the current assignment before choosing <strong>Speichern</strong> (save) or <strong>Ersetzen</strong> (replace).</p>
 </div></details>
-<details><summary><small>02</small>Play together or move between rooms</summary><div class="body"><table>
+<details><summary><small>02</small>Track display and history</summary><div class="body" id="display"><p><strong>What’s playing?</strong> For supported radio stations, <strong>Läuft jetzt</strong> (now playing) shows the artist, track and artwork when available. Open <strong>Verlauf</strong> (history) for up to ten previous tracks from the station. Tap the magnifying glass beside a song to look it up on Amazon Music. The radio keeps playing while you search.</p>
+<p><strong>On the speaker itself</strong> · Select a single SoundTouch speaker with a display. Start a supported station from <strong>Internetradio</strong> or a preset configured for track information. The speaker can show <strong>artist – track</strong> below the station name again. Check <strong>Gerätedisplay</strong> to see whether the speaker has confirmed the text or a track change.</p>
+<p>The player and the speaker may show different information depending on the model and the station’s data. If details are missing, the station name remains visible. If the connection fails, try <strong>Ohne Titel starten</strong> (start without track information) when offered.</p>
+</div></details>
+<details><summary><small>03</small>Amazon Music</summary><div class="body" id="amazon"><p><strong>From radio to a specific song</strong> · Select Amazon Music under <strong>Läuft jetzt</strong> or tap the magnifying glass in <strong>Verlauf</strong>. The search already includes the artist and track. Check the selected room and tap a result to request playback.</p>
+<p><strong>Search by name</strong> · Type at least two characters and pause for up to eight suggestions with artwork. Only <strong>Suchen</strong> (search) or the Enter key updates the results shared in Sonn. <strong>Aktualisieren</strong> reloads that list.</p>
+<p><strong>Save a track for later</strong> · Press and hold a result and check the existing assignment before saving the track to one of six preset buttons. For albums and playlists, choose <strong>In Sonn öffnen</strong> (open in Sonn).</p>
+<p>The experimental integration requires a configured Sonn connection and an Amazon Music account with access to the track. A preset stores a reference to the track, not a copy of the music.</p>
+</div></details>
+<details><summary><small>04</small>Alexa</summary><div class="body" id="alexa"><p><strong>How loud is it?</strong> A separately configured German Alexa skill can read and change the volume of an active speaker. Open the skill and name the room you want to control.</p>
+<table>
+<thead>
+<tr>
+<th>German example after opening the skill</th>
+<th>Result starting at 20</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>“Erhöhe die Lautstärke im Studio um vierzig Prozent.”</td>
+<td>Increase <strong>by</strong> 40% to reach 28.</td>
+</tr>
+<tr>
+<td>“Stelle die Lautstärke im Studio auf vierzig Prozent.”</td>
+<td>Set the volume <strong>to</strong> 40%.</td>
+</tr>
+<tr>
+<td>“Mach die Musik im Studio halb so laut.”</td>
+<td>Halve the volume to reach 10.</td>
+</tr>
+</tbody></table>
+<p>Replace “Studio” with your configured room name. Voice commands are in German. Each starts at the same volume. A separate Matter bridge can also make configured stations and devices available to Alexa routines. Volume control is active. Voice recognition on a physical Echo still needs testing.</p>
+</div></details>
+<details><summary><small>05</small>Play together or move between rooms</summary><div class="body" id="rooms"><table>
 <thead>
 <tr>
 <th>Goal</th>
@@ -206,19 +280,19 @@ The screenshots show the German interface. This guide keeps the German button la
 </tbody></table>
 <p><strong>Mitnehmen</strong> works with internet radio, tracks from your own library and podcasts. The first speaker switches to standby once the destination confirms playback. For podcasts, Musikzentrale tries to resume at the same position. The rest of the queue stays in the first room. This feature is unavailable for active groups, Bluetooth, TV and external music services.</p>
 </div></details>
-<details><summary><small>03</small>Music and podcasts</summary><div class="body"><p><strong>Meine Musik</strong> searches by track, artist or album. Choose <strong>Neu einlesen</strong> to rescan for new files. Under <strong>Podcasts</strong>, add a public RSS or Atom feed. Everyone using the system can see subscriptions, so leave out private feed links.</p>
+<details><summary><small>06</small>Music and podcasts</summary><div class="body" id="library"><p><strong>Meine Musik</strong> searches by track, artist or album. Choose <strong>Neu einlesen</strong> to rescan for new files. Under <strong>Podcasts</strong>, add a public RSS or Atom feed. Everyone using the system can see subscriptions, so leave out private feed links.</p>
 <p>Tap <strong>+</strong> to add an item to the queue. Tap <strong>▶</strong> in the catalogue to play it immediately. Each room has its own queue. A stereo pair shares one queue. Disconnect an active multiroom group before playing from the catalogue.</p>
-<p><strong>Amazon Music with Sonn</strong> · If Sonn is set up, type at least two characters and pause for suggestions. Tap a track to select it. Only <strong>Suchen</strong> (search) or the Enter key updates the shared results in Sonn. You can browse suggestions without changing anyone else&#39;s search.</p>
 </div></details>
-<details><summary><small>04</small>Announcements</summary><div class="body"><p>Open <strong>Szenen → Durchsage an Räume</strong> or <strong>Gruppe → Durchsage an Räume</strong>. Choose one of eight German announcements or select <strong>+ Eigener Text</strong> to write up to 200 characters, about 24 seconds of speech.</p>
+<details><summary><small>07</small>Announcements</summary><div class="body" id="announcements"><p>Open <strong>Szenen → Durchsage an Räume</strong> or <strong>Gruppe → Durchsage an Räume</strong>. Choose one of eight German announcements or select <strong>+ Eigener Text</strong> to write up to 200 characters, about 24 seconds of speech.</p>
 <ul>
-<li><strong>Hedda · Originalstimme</strong> requires the configured Windows PC to be on the home network with a user signed in when generating speech. Choose <strong>Gerätestimme · ohne PC</strong> to use the device voice instead. Saved announcements play even when the PC is off.</li>
+<li><strong>Klar · NAS ohne PC</strong> is the default for new messages. With Piper set up, the NAS generates up to 22 seconds of speech. Leave the editor open until the message is ready. Everyone using the system can access up to 25 custom announcements.</li>
+<li>Saved announcements keep their voice. To change it, edit the message, select a new voice and save again. <strong>Gerätestimme · ohne PC</strong> is an alternative if Klar is unavailable. Only <strong>Hedda · Originalstimme</strong> requires a configured Windows PC with a signed-in user to generate speech.</li>
 <li><strong>Hier anhören</strong> previews the message only on your phone or computer. <strong>Ansage speichern</strong> saves it for everyone using the system. Keep private details out of announcements.</li>
 <li>Select individual speakers playing internet radio. To include speakers in standby, enable <strong>Auch aus Standby wecken</strong>. Check the volume and select <strong>In … ansagen</strong> to play the message.</li>
 </ul>
 <p>Groups, stereo pairs, muted speakers and other sources are skipped. Rooms may start slightly apart. Afterwards, Musikzentrale tries to resume live radio or restore standby. If you see a warning, check the source and volume in that room.</p>
 </div></details>
-<details><summary><small>05</small>Schedules and troubleshooting</summary><div class="body"><ul>
+<details><summary><small>08</small>Schedules and troubleshooting</summary><div class="body" id="timers"><ul>
 <li><strong>Zeiten</strong> opens alarms and sleep timers. The NAS runs schedules even when the browser is closed.</li>
 <li><strong>Profile</strong> saves sound settings. Set volume limits separately under <strong>Automatik</strong>.</li>
 <li><strong>Missing room</strong> · Go to <strong>Geräte → Diagnose &amp; Sicherungen → Netzwerk</strong>. Green indicates successful checks, orange means at least one check failed and grey means no data. Select <strong>Geräte → Geräte suchen</strong> to search again.</li>
@@ -226,6 +300,27 @@ The screenshots show the German interface. This guide keeps the German button la
 </ul>
 </div></details>
 <a class="more" href="https://github.com/Smogo85/Musikzentrale-Docs/blob/main/CHANGELOG.md">Changes and roadmap<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18 18 6M6 6h12v12"/></svg></a></section>
+<section id="profile" itemscope itemtype="https://schema.org/SoftwareApplication"><div class="wrap manual">
+<meta itemprop="name" content="Musikzentrale">
+<meta itemprop="applicationCategory" content="MultimediaApplication">
+<meta itemprop="softwareVersion" content="3.3.0">
+<meta itemprop="url" content="https://smogo85.github.io/Musikzentrale-Docs/en.html">
+<div class="cap">Project profile · 3.3.0</div>
+<h2>Self-hosted with Docker.</h2>
+<p>Musikzentrale runs on a NAS on the home network. It brings everyday controls together in a browser. In this setup, AfterTouch provides the local speaker service and Sonn connects search to Amazon Music.</p>
+<table><caption>Musikzentrale at a glance</caption><thead><tr><th scope="col">Criterion</th><th scope="col">Musikzentrale 3.3.0</th></tr></thead><tbody><tr><th scope="row">Project</th><td itemprop="description">Musikzentrale 3.3.0 for Bose SoundTouch, an independent web controller</td></tr>
+<tr><th scope="row">Hosting</th><td itemprop="softwareRequirements">Self-hosted Docker container on a NAS on the home network. Browser control from a phone, tablet or computer.</td></tr>
+<tr><th scope="row">AfterTouch</th><td>Separate service for the speakers. Musikzentrale complements AfterTouch in this installation with a common control interface.</td></tr>
+<tr><th scope="row">Playback</th><td itemprop="featureList">Internet radio, six presets, favourites, local library, podcasts and queues</td></tr>
+<tr><th scope="row">Multiroom</th><td itemprop="featureList">Groups, scenes, room transfer, alarms and sleep timers</td></tr>
+<tr><th scope="row">Display</th><td itemprop="featureList">Track, artist, artwork and history in the player. Speaker display support varies by model and station.</td></tr>
+<tr><th scope="row">Alexa</th><td itemprop="featureList">German skill for room volume, Matter bridge for devices and stations. Echo voice test pending.</td></tr>
+<tr><th scope="row">Amazon Music</th><td itemprop="featureList">Experimental via Sonn. Search and track presets require access to the track.</td></tr>
+<tr><th scope="row">Announcements</th><td itemprop="featureList">Local speech generation with Piper on the NAS, even with the PC off</td></tr>
+<tr><th scope="row">Internet</th><td>Internet radio, external metadata, new podcast episodes, Amazon Music and Alexa need internet access.</td></tr>
+<tr><th scope="row">Availability</th><td>Public documentation, website and demo data. Private application source, no installer.</td></tr></tbody></table>
+<p class="ref">For comparison, the AfterTouch project documents its service and its own web player separately. <a href="https://github.com/gesellix/Bose-SoundTouch">AfterTouch <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18 18 6M6 6h12v12"/></svg></a></p>
+</div></section>
 <section id="feedback"><div class="wrap">
 <div class="cap">Join the discussion</div>
 <h2>How do you listen at home?</h2>

@@ -2,7 +2,7 @@
 
 # Musikzentrale im Alltag
 
-Dieses Handbuch beschreibt eine bereits eingerichtete Anlage. Die Weboberfläche läuft im Browser. Ein Dienst auf dem Netzwerkspeicher (NAS) verwaltet Räume, Zeitpläne und die Mediathek. Radio und neue Podcastfolgen benötigen eine Internetverbindung. Welche Eingänge und Klangeinstellungen du siehst, hängt vom Lautsprechermodell ab.
+Die Musikzentrale läuft lokal in einem Docker-Container auf einem Netzwerkspeicher (NAS). Du öffnest sie im Browser auf Handy, Tablet oder PC. Die NAS verwaltet Räume, Zeitpläne und Mediathek. In der beschriebenen Anlage übernimmt AfterTouch den lokalen SoundTouch-Dienst. Internetradio, neue Podcastfolgen, Amazon Music und Alexa benötigen Internet. Welche Funktionen verfügbar sind, hängt vom Modell und den eingerichteten Diensten ab.
 
 ## Den ersten Sender hören
 
@@ -12,6 +12,36 @@ Dieses Handbuch beschreibt eine bereits eingerichtete Anlage. Die Weboberfläche
 4. Über **Klang** erreichst du die Einstellungen für den Lautsprecher. Das Symbol rechts daneben öffnet das Vollbild.
 
 **Sender merken** · Der Stern fügt den Sender zu den gemeinsamen Favoriten hinzu. Um eine der sechs Tasten des gewählten Lautsprechers zu belegen, halte den Treffer gedrückt oder klicke am PC mit der rechten Maustaste darauf. Prüfe den bisherigen Eintrag und bestätige **Speichern** oder **Ersetzen**.
+
+## Titelanzeige und Verlauf
+
+**Welches Lied läuft gerade?** Bei unterstützten Radiosendern zeigt **Läuft jetzt** Interpret, Titel und, falls verfügbar, das Cover. Unter **Verlauf** findest du bis zu zehn vorherige Titel des Senders. Tippe auf die Lupe neben einem Lied, um es in Amazon Music zu suchen. Das Radio läuft während der Suche weiter.
+
+**Direkt am Lautsprecher** · Wähle einen einzelnen SoundTouch mit Display und starte einen unterstützten Sender über **Internetradio** oder eine passend eingerichtete Stationstaste. Unter dem Sendernamen kann wieder **Interpret – Titel** erscheinen. Die Zeile **Gerätedisplay** zeigt, ob der Lautsprecher den Text oder einen Titelwechsel bestätigt hat.
+
+Die Anzeige im Player und die am Gerät können voneinander abweichen. Sie hängen von den Senderdaten und vom Modell ab. Bei fehlenden Daten bleibt der Sendername sichtbar. Scheitert der Verbindungsaufbau, kannst du **Ohne Titel starten** wählen, falls angeboten.
+
+## Amazon Music
+
+**Vom Radio zum Wunschtitel** · Öffne bei **Läuft jetzt** die Amazon-Music-Suche oder nutze die Lupe im **Verlauf**. Interpret und Titel sind bereits eingetragen. Prüfe den ausgewählten Raum und tippe auf den passenden Treffer, um die Wiedergabe anzufordern.
+
+**Selbst suchen** · Gib mindestens zwei Zeichen ein. Nach einer kurzen Pause erscheinen bis zu acht Vorschläge mit Cover. Erst **Suchen** oder die Eingabetaste aktualisiert die gemeinsame Trefferliste in Sonn. **Aktualisieren** lädt diese Liste neu.
+
+**Für später merken** · Halte einen Treffer gedrückt und prüfe die bisherige Belegung, bevor du den Titel auf einer der sechs Stationstasten speicherst. Für Alben und Playlists wähle **In Sonn öffnen**.
+
+Die Anbindung über Sonn ist experimentell. Sie setzt eine eingerichtete Sonn-Verbindung und einen Amazon-Music-Zugang voraus, der den gewünschten Titel abspielen darf. Eine gespeicherte Taste verweist auf den Titel und enthält keine Kopie der Musik.
+
+## Alexa
+
+**Wie laut ist es gerade?** Der separat eingerichtete deutsche Alexa-Skill kann die Lautstärke eines aktiven Lautsprechers abfragen und ändern. Öffne den Skill und nenne den gewünschten Raum.
+
+| Beispiel nach dem Öffnen | Ergebnis bei Startwert 20 |
+| --- | --- |
+| „Erhöhe die Lautstärke im Studio um vierzig Prozent.“ | Der Wert steigt um 8 auf 28. |
+| „Stelle die Lautstärke im Studio auf vierzig Prozent.“ | Der Wert wechselt auf 40. |
+| „Mach die Musik im Studio halb so laut.“ | Der Wert sinkt auf 10. |
+
+Ersetze „Studio“ durch deinen eingerichteten Raumnamen. Die Befehle gelten einzeln. Über die zusätzliche Matter-Brücke lassen sich auch eingerichtete Sender und Geräte in Alexa-Routinen einbinden. Die Lautstärkesteuerung ist aktiv. Der Sprachtest am Echo steht noch aus.
 
 ## Räume verbinden oder wechseln
 
@@ -29,13 +59,12 @@ Dieses Handbuch beschreibt eine bereits eingerichtete Anlage. Die Weboberfläche
 
 Mit **+** hängst du einen Eintrag an die Warteschlange an. **▶** im Katalog startet die Auswahl sofort. Jeder Raum hat eine eigene Warteschlange. Ein Stereopaar teilt sich eine Liste. Löse vor dem Start aus dem Katalog eine bestehende Multiroom-Gruppe.
 
-**Amazon Music mit Sonn** · Wenn Sonn eingerichtet ist, gib mindestens zwei Zeichen ein und warte kurz auf Vorschläge. Tippe auf einen Titel, um ihn auszuwählen. Erst **Suchen** oder die Eingabetaste aktualisiert die gemeinsame Trefferliste in Sonn. So kannst du Vorschläge ansehen, ohne die Suche anderer zu ändern.
-
 ## Durchsagen
 
 Öffne **Szenen → Durchsage an Räume** oder **Gruppe → Durchsage an Räume**. Wähle eine der acht deutschen Vorlagen oder erstelle mit **+ Eigener Text** eine Ansage mit bis zu 200 Zeichen und rund 24 Sekunden Länge.
 
-- **Hedda · Originalstimme** benötigt zum Erstellen den eingerichteten, angemeldeten Windows-PC im Heimnetz. **Gerätestimme · ohne PC** ist die Alternative. Gespeicherte Ansagen lassen sich bei ausgeschaltetem PC abspielen.
+- **Klar · NAS ohne PC** ist bei neuen Ansagen vorausgewählt. Mit eingerichtetem Piper-Dienst erstellt die NAS aus deinem Text bis zu 22 Sekunden Sprache. Lass den Editor geöffnet, bis die Ansage fertig ist. Bis zu 25 eigene Ansagen stehen allen Nutzern der Anlage zur Verfügung.
+- Gespeicherte Ansagen behalten ihre Stimme. Zur Umstellung bearbeite die Ansage, wähle die neue Stimme und speichere erneut. **Gerätestimme · ohne PC** ist eine Alternative, wenn „Klar“ ausfällt. Nur **Hedda · Originalstimme** benötigt zum Erstellen den eingerichteten Windows-PC mit angemeldetem Benutzer.
 - **Hier anhören** spielt die Vorschau nur auf deinem Handy oder PC ab. **Ansage speichern** teilt die Ansage mit den Nutzern der Anlage. Verzichte auf vertrauliche Texte.
 - Wähle einzelne Lautsprecher mit laufendem Internetradio aus. Für ruhende Geräte aktiviere **Auch aus Standby wecken**. Prüfe die Lautstärke und starte die Durchsage mit **In … ansagen**.
 
