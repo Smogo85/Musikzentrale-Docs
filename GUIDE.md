@@ -45,7 +45,7 @@ The experimental integration requires a configured Sonn connection and an Amazon
 | “Stelle die Lautstärke im Studio auf vierzig Prozent.” | Set the volume **to** 40%. |
 | “Mach die Musik im Studio halb so laut.” | Halve the volume to reach 10. |
 
-Replace “Studio” with your configured room name. Voice commands are in German. Each starts at the same volume. A separate Matter bridge can also make configured stations and devices available to Alexa routines. Volume control is active. Voice recognition on a physical Echo still needs testing.
+Replace “Studio” with your configured room name. Voice commands are in German. Each starts at the same volume. A separate Matter bridge can also make configured stations and devices available to Alexa routines. Text commands in the Alexa simulator started a station, changed the volume and put the speaker in standby. Voice recognition on a physical Echo still needs testing.
 
 ## Play together or move between rooms
 
@@ -65,6 +65,10 @@ Replace “Studio” with your configured room name. Voice commands are in Germa
 
 Tap **+** to add an item to the queue. Tap **▶** in the catalogue to play it immediately. Each room has its own queue. A stereo pair shares one queue. Disconnect an active multiroom group before playing from the catalogue.
 
+**Spotify Connect** · Select a room and check the device name under **Mediathek → Spotify Connect** (library → Spotify Connect). “Connect erreichbar” only confirms that the speaker responded. Tap **Spotify öffnen** (open Spotify), start playback there and select the same room using the device icon. Sign in through Spotify.
+
+Use **+ Link** to name and save a copied Spotify link. Everyone using the system can see these favourites. Each room has six shortcuts that open links in Spotify and leave the speaker’s preset buttons unchanged. Announcements and doorbells skip rooms playing Spotify. Device discovery has been verified. Track information and playback controls still need testing with a signed-in Spotify account, as does opening links on an Android device.
+
 ## Announcements
 
 Open **Szenen → Durchsage an Räume** or **Gruppe → Durchsage an Räume**. Choose one of eight German announcements or select **+ Eigener Text** to write up to 200 characters, about 24 seconds of speech.
@@ -75,6 +79,12 @@ Open **Szenen → Durchsage an Räume** or **Gruppe → Durchsage an Räume**. C
 - Select individual speakers playing internet radio. To include speakers in standby, enable **Auch aus Standby wecken**. Check the volume and select **In … ansagen** to play the message.
 
 Groups, stereo pairs, muted speakers and other sources are skipped. Rooms may start slightly apart. Afterwards, Musikzentrale tries to resume live radio or restore standby. If you see a warning, check the source and volume in that room.
+
+**Doorbells** · Open **Szenen → Türklingeln** (scenes → doorbells) and choose one of the two doorbells. Set the rooms, volume, chime and announcement separately for each. Enable **Auch aus Standby wecken** only if you want that doorbell to wake sleeping speakers.
+
+Select **Speichern** (save) before **Klingel testen** (test doorbell). The test can play through the selected speakers. It uses saved settings and respects quiet hours. If you hear nothing, check **Klingelprotokoll** (doorbell log) to see if the doorbell was disabled, quiet hours were active or a repeat was suppressed. Tests confirmed a return to radio playback and standby. A physical button press still needs testing.
+
+**Quiet startup** · If a quiet speaker jumps up to 10 percent on waking, Musikzentrale tries once to restore the previous volume within the room limit. Manual changes take priority. The adjustment skips groups, muted speakers and active announcements.
 
 ## Schedules and troubleshooting
 

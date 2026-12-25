@@ -230,7 +230,7 @@ h3{margin:24px 0 10px;font-size:clamp(21px,1.8vw,26px);line-height:1.16;letter-s
 <div class="shots"><a class="view player" href="player.png"><img src="player.png" width="390" height="805" loading="lazy" alt="Player with volume and station presets"></a><a class="view group" href="group.png"><img src="group.png" width="390" height="805" loading="lazy" alt="Room selection for a speaker group"></a><a class="view fullscreen" href="fullscreen.png"><img src="fullscreen.png" width="390" height="805" loading="lazy" alt="Full-screen record player view"></a>
 <p>Demo data · Tap the image to enlarge</p></div></div></section>
 <section id="guide" class="wrap manual">
-<div class="cap">User guide · 3.4.1</div><h2>Step by step.</h2>
+<div class="cap">User guide · 3.6.0</div><h2>Step by step.</h2>
 <p>Musikzentrale runs locally in a Docker container on a network-attached storage device (NAS). Open it in a browser on a phone, tablet or computer. The NAS manages rooms, schedules and the media library. AfterTouch provides the local SoundTouch service in this setup. Internet radio, new podcast episodes, Amazon Music and Alexa need internet access. Available features depend on the speaker model and configured services.
 
 The screenshots show the German interface. This guide keeps the German button labels so you can find them on screen.</p>
@@ -273,7 +273,7 @@ The screenshots show the German interface. This guide keeps the German button la
 <td>Halve the volume to reach 10.</td>
 </tr>
 </tbody></table>
-<p>Replace “Studio” with your configured room name. Voice commands are in German. Each starts at the same volume. A separate Matter bridge can also make configured stations and devices available to Alexa routines. Volume control is active. Voice recognition on a physical Echo still needs testing.</p>
+<p>Replace “Studio” with your configured room name. Voice commands are in German. Each starts at the same volume. A separate Matter bridge can also make configured stations and devices available to Alexa routines. Text commands in the Alexa simulator started a station, changed the volume and put the speaker in standby. Voice recognition on a physical Echo still needs testing.</p>
 </div></details>
 <details><summary><small>05</small>Play together or move between rooms</summary><div class="body" id="rooms"><table>
 <thead>
@@ -300,6 +300,8 @@ The screenshots show the German interface. This guide keeps the German button la
 </div></details>
 <details><summary><small>06</small>Music and podcasts</summary><div class="body" id="library"><p><strong>Meine Musik</strong> searches by track, artist or album. Choose <strong>Neu einlesen</strong> to rescan for new files. Under <strong>Podcasts</strong>, add a public RSS or Atom feed. Everyone using the system can see subscriptions, so leave out private feed links.</p>
 <p>Tap <strong>+</strong> to add an item to the queue. Tap <strong>▶</strong> in the catalogue to play it immediately. Each room has its own queue. A stereo pair shares one queue. Disconnect an active multiroom group before playing from the catalogue.</p>
+<p><strong>Spotify Connect</strong> · Select a room and check the device name under <strong>Mediathek → Spotify Connect</strong> (library → Spotify Connect). “Connect erreichbar” only confirms that the speaker responded. Tap <strong>Spotify öffnen</strong> (open Spotify), start playback there and select the same room using the device icon. Sign in through Spotify.</p>
+<p>Use <strong>+ Link</strong> to name and save a copied Spotify link. Everyone using the system can see these favourites. Each room has six shortcuts that open links in Spotify and leave the speaker’s preset buttons unchanged. Announcements and doorbells skip rooms playing Spotify. Device discovery has been verified. Track information and playback controls still need testing with a signed-in Spotify account, as does opening links on an Android device.</p>
 </div></details>
 <details><summary><small>07</small>Announcements</summary><div class="body" id="announcements"><p>Open <strong>Szenen → Durchsage an Räume</strong> or <strong>Gruppe → Durchsage an Räume</strong>. Choose one of eight German announcements or select <strong>+ Eigener Text</strong> to write up to 200 characters, about 24 seconds of speech.</p>
 <ul>
@@ -309,6 +311,9 @@ The screenshots show the German interface. This guide keeps the German button la
 <li>Select individual speakers playing internet radio. To include speakers in standby, enable <strong>Auch aus Standby wecken</strong>. Check the volume and select <strong>In … ansagen</strong> to play the message.</li>
 </ul>
 <p>Groups, stereo pairs, muted speakers and other sources are skipped. Rooms may start slightly apart. Afterwards, Musikzentrale tries to resume live radio or restore standby. If you see a warning, check the source and volume in that room.</p>
+<p><strong>Doorbells</strong> · Open <strong>Szenen → Türklingeln</strong> (scenes → doorbells) and choose one of the two doorbells. Set the rooms, volume, chime and announcement separately for each. Enable <strong>Auch aus Standby wecken</strong> only if you want that doorbell to wake sleeping speakers.</p>
+<p>Select <strong>Speichern</strong> (save) before <strong>Klingel testen</strong> (test doorbell). The test can play through the selected speakers. It uses saved settings and respects quiet hours. If you hear nothing, check <strong>Klingelprotokoll</strong> (doorbell log) to see if the doorbell was disabled, quiet hours were active or a repeat was suppressed. Tests confirmed a return to radio playback and standby. A physical button press still needs testing.</p>
+<p><strong>Quiet startup</strong> · If a quiet speaker jumps up to 10 percent on waking, Musikzentrale tries once to restore the previous volume within the room limit. Manual changes take priority. The adjustment skips groups, muted speakers and active announcements.</p>
 </div></details>
 <details><summary><small>08</small>Schedules and troubleshooting</summary><div class="body" id="timers"><ul>
 <li><strong>Zeiten</strong> opens alarms and sleep timers. The NAS runs schedules even when the browser is closed.</li>
@@ -321,21 +326,21 @@ The screenshots show the German interface. This guide keeps the German button la
 <section id="profile" itemscope itemtype="https://schema.org/SoftwareApplication"><div class="wrap manual">
 <meta itemprop="name" content="Musikzentrale">
 <meta itemprop="applicationCategory" content="MultimediaApplication">
-<meta itemprop="softwareVersion" content="3.4.1">
+<meta itemprop="softwareVersion" content="3.6.0">
 <meta itemprop="url" content="https://smogo85.github.io/Musikzentrale-Docs/en.html">
-<div class="cap">Project profile · 3.4.1</div>
+<div class="cap">Project profile · 3.6.0</div>
 <h2>Self-hosted with Docker.</h2>
 <p>Musikzentrale runs on a NAS on the home network. It brings everyday controls together in a browser. In this setup, AfterTouch provides the local speaker service and Sonn connects search to Amazon Music.</p>
-<table><caption>Musikzentrale at a glance</caption><thead><tr><th scope="col">Criterion</th><th scope="col">Musikzentrale 3.4.1</th></tr></thead><tbody><tr><th scope="row">Project</th><td itemprop="description">Musikzentrale 3.4.1 for Bose SoundTouch, an independent web controller</td></tr>
+<table><caption>Musikzentrale at a glance</caption><thead><tr><th scope="col">Criterion</th><th scope="col">Musikzentrale 3.6.0</th></tr></thead><tbody><tr><th scope="row">Project</th><td itemprop="description">Musikzentrale 3.6.0 for Bose SoundTouch, an independent web controller</td></tr>
 <tr><th scope="row">Hosting</th><td itemprop="softwareRequirements">Self-hosted Docker container on a NAS on the home network. Browser control from a phone, tablet or computer.</td></tr>
 <tr><th scope="row">AfterTouch</th><td>Separate service for the speakers. Musikzentrale complements AfterTouch in this installation with a common control interface.</td></tr>
-<tr><th scope="row">Playback</th><td itemprop="featureList">Internet radio, six presets, favourites, local library, podcasts and queues</td></tr>
+<tr><th scope="row">Playback</th><td itemprop="featureList">Internet radio, six presets, favourites, library, podcasts, queues and Spotify Connect device discovery with saved links</td></tr>
 <tr><th scope="row">Multiroom</th><td itemprop="featureList">Groups, scenes, room transfer, alarms and sleep timers</td></tr>
 <tr><th scope="row">Display</th><td itemprop="featureList">Track, artist, artwork and history in the player. Speaker display support varies by model and station.</td></tr>
 <tr><th scope="row">Alexa</th><td itemprop="featureList">German skill for room volume, Matter bridge for devices and stations. Echo voice test pending.</td></tr>
 <tr><th scope="row">Amazon Music</th><td itemprop="featureList">Experimental via Sonn. Search and track presets require access to the track.</td></tr>
-<tr><th scope="row">Announcements</th><td itemprop="featureList">Local speech generation with Piper on the NAS, even with the PC off</td></tr>
-<tr><th scope="row">Internet</th><td>Internet radio, external metadata, new podcast episodes, Amazon Music and Alexa need internet access.</td></tr>
+<tr><th scope="row">Announcements</th><td itemprop="featureList">Local speech generation with Piper on the NAS and two doorbells with independent settings and quiet hours</td></tr>
+<tr><th scope="row">Internet</th><td>Internet radio, external metadata, new podcast episodes, Spotify, Amazon Music and Alexa need internet access.</td></tr>
 <tr><th scope="row">Availability</th><td>Public documentation, website and demo data. Private application source, no installer.</td></tr></tbody></table>
 <p class="ref">For comparison, the AfterTouch project documents its service and its own web player separately. <a href="https://github.com/gesellix/Bose-SoundTouch">AfterTouch <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18 18 6M6 6h12v12"/></svg></a></p>
 </div></section>

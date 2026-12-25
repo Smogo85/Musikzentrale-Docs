@@ -43,7 +43,7 @@ Die Anbindung über Sonn ist experimentell. Sie setzt eine eingerichtete Sonn-Ve
 | „Stelle die Lautstärke im Studio auf vierzig Prozent.“ | Der Wert wechselt auf 40. |
 | „Mach die Musik im Studio halb so laut.“ | Der Wert sinkt auf 10. |
 
-Ersetze „Studio“ durch deinen eingerichteten Raumnamen. Die Befehle gelten einzeln. Über die zusätzliche Matter-Brücke lassen sich auch eingerichtete Sender und Geräte in Alexa-Routinen einbinden. Die Lautstärkesteuerung ist aktiv. Der Sprachtest am Echo steht noch aus.
+Ersetze „Studio“ durch deinen eingerichteten Raumnamen. Die Befehle gelten einzeln. Über die zusätzliche Matter-Brücke lassen sich auch eingerichtete Sender und Geräte in Alexa-Routinen einbinden. Im Alexa-Simulator ließen sich per Texteingabe ein Sender starten, die Lautstärke ändern und der Lautsprecher in Standby schalten. Der Sprachtest am Echo steht noch aus.
 
 ## Räume verbinden oder wechseln
 
@@ -63,6 +63,10 @@ Ersetze „Studio“ durch deinen eingerichteten Raumnamen. Die Befehle gelten e
 
 Mit **+** hängst du einen Eintrag an die Warteschlange an. **▶** im Katalog startet die Auswahl sofort. Jeder Raum hat eine eigene Warteschlange. Ein Stereopaar teilt sich eine Liste. Löse vor dem Start aus dem Katalog eine bestehende Multiroom-Gruppe.
 
+**Spotify Connect** · Wähle einen Raum und prüfe unter **Mediathek → Spotify Connect** den Gerätenamen. „Connect erreichbar“ bestätigt nur, dass der Lautsprecher antwortet. Tippe auf **Spotify öffnen**, starte dort die Musik und wähle über das Gerätesymbol denselben Raum. Die Anmeldung bleibt bei Spotify.
+
+Unter **+ Link** kannst du einen kopierten Spotify-Link benennen und speichern. Alle Nutzer der Anlage sehen die Favoriten. Die sechs Schnellzugriffe pro Raum öffnen Links in Spotify und lassen die Stationstasten am Lautsprecher unverändert. Bei Spotify-Wiedergabe überspringen Durchsagen und Klingeln den Raum. Die Geräteerkennung ist bestätigt. Titelanzeige und Steuerung mit einem angemeldeten Spotify-Konto sowie die Linkübergabe auf einem Android-Gerät müssen noch erprobt werden.
+
 ## Durchsagen
 
 Öffne **Szenen → Durchsage an Räume** oder **Gruppe → Durchsage an Räume**. Wähle eine der acht deutschen Vorlagen oder erstelle mit **+ Eigener Text** eine Ansage mit bis zu 200 Zeichen und rund 24 Sekunden Länge.
@@ -73,6 +77,12 @@ Mit **+** hängst du einen Eintrag an die Warteschlange an. **▶** im Katalog s
 - Wähle einzelne Lautsprecher mit laufendem Internetradio aus. Für ruhende Geräte aktiviere **Auch aus Standby wecken**. Prüfe die Lautstärke und starte die Durchsage mit **In … ansagen**.
 
 Gruppen, Stereopaare, stummgeschaltete Geräte und andere Quellen werden übersprungen. Die Räume können leicht zeitversetzt starten. Nach der Ansage versucht die Zentrale, das Radio wiederzugeben oder den vorherigen Standby wiederherzustellen. Prüfe bei einer Warnung Quelle und Lautstärke im jeweiligen Raum.
+
+**Türklingeln** · Öffne **Szenen → Türklingeln** und wähle eine der beiden Klingeln. Lege für jede einzeln Räume, Lautstärke, Klingelton und Durchsage fest. Aktiviere **Auch aus Standby wecken** nur für eine Klingel, die ruhende Lautsprecher einschalten soll.
+
+Wähle zuerst **Speichern** und dann **Klingel testen**. Der Test kann in den ausgewählten Räumen hörbar sein. Er verwendet die gespeicherten Werte und beachtet die Ruhezeit. Bleibt es still, prüfe im **Klingelprotokoll**, ob die Klingel deaktiviert war, die Ruhezeit galt oder eine Wiederholung unterdrückt wurde. Die Rückkehr zu Radio und Standby wurde bei Testauslösungen bestätigt. Ein echter Tastendruck steht als Praxistest noch aus.
+
+**Leise einschalten** · Springt die Lautstärke eines leise eingestellten Lautsprechers beim Aufwachen auf 10 Prozent, versucht die Zentrale einmal, den vorherigen Pegel innerhalb der Raumgrenze wiederherzustellen. Manuelle Änderungen haben Vorrang. Bei Gruppen, Stummschaltung oder laufenden Durchsagen greift die Korrektur nicht ein.
 
 ## Automatik und Hilfe
 
