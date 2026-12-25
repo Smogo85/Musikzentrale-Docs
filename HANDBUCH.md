@@ -29,6 +29,8 @@ Dieses Handbuch beschreibt eine bereits eingerichtete Anlage. Die Weboberfläche
 
 Mit **+** hängst du einen Eintrag an die Warteschlange an. **▶** im Katalog startet die Auswahl sofort. Jeder Raum hat eine eigene Warteschlange. Ein Stereopaar teilt sich eine Liste. Löse vor dem Start aus dem Katalog eine bestehende Multiroom-Gruppe.
 
+**Amazon Music mit Sonn** · Wenn Sonn eingerichtet ist, gib mindestens zwei Zeichen ein und warte kurz auf Vorschläge. Tippe auf einen Titel, um ihn auszuwählen. Erst **Suchen** oder die Eingabetaste aktualisiert die gemeinsame Trefferliste in Sonn. So kannst du Vorschläge ansehen, ohne die Suche anderer zu ändern.
+
 ## Durchsagen
 
 Öffne **Szenen → Durchsage an Räume** oder **Gruppe → Durchsage an Räume**. Wähle eine der acht deutschen Vorlagen oder erstelle mit **+ Eigener Text** eine Ansage mit bis zu 200 Zeichen und rund 24 Sekunden Länge.

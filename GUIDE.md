@@ -31,6 +31,8 @@ The screenshots show the German interface. This guide keeps the German button la
 
 Tap **+** to add an item to the queue. Tap **▶** in the catalogue to play it immediately. Each room has its own queue. A stereo pair shares one queue. Disconnect an active multiroom group before playing from the catalogue.
 
+**Amazon Music with Sonn** · If Sonn is set up, type at least two characters and pause for suggestions. Tap a track to select it. Only **Suchen** (search) or the Enter key updates the shared results in Sonn. You can browse suggestions without changing anyone else's search.
+
 ## Announcements
 
 Open **Szenen → Durchsage an Räume** or **Gruppe → Durchsage an Räume**. Choose one of eight German announcements or select **+ Eigener Text** to write up to 200 characters, about 24 seconds of speech.

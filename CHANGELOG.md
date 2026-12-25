@@ -2,7 +2,7 @@
 
 # Versionsverlauf · Changes
 
-**Dokumentierter Stand · Documented version 3.2.2**
+**Dokumentierter Stand · Documented version 3.2.3**
 
 Die Übersicht beschreibt Änderungen an der Musikzentrale. Hier werden keine Softwarepakete angeboten.
 
@@ -10,6 +10,7 @@ These notes describe changes to Musikzentrale. Software downloads are not availa
 
 | Version | Deutsch | English |
 | --- | --- | --- |
+| 3.2.3 | Die Titelsuche für Amazon Music läuft jetzt über Sonn im Heimnetz. Der Serverwechsel ist auf die lokale NAS und geprüfte Bose-Server beschränkt. | Amazon Music track searches now use Sonn on the home network. Server switching is limited to the local NAS and verified Bose servers. |
 | 3.2.2 | Der befristete Test der Titelanzeige auf einem Lautsprecher wurde verlängert. Das Ergebnis ist noch offen. | The trial of track information on one speaker's display was extended. The outcome is still open. |
 | 3.2 – 3.2.1 | Eigene Durchsagen können mit der Windows-Stimme Hedda erstellt werden. Beim Anzeigetest kam wieder das längere Intervall zum Einsatz. | Custom announcements can use the Windows voice Hedda. The display trial returned to the longer refresh interval. |
 | 3.1 – 3.1.2 | Eigene Texte lassen sich vorhören und speichern. Ein Versuch vergleicht zwei Aktualisierungsintervalle für die Titelanzeige. | Preview and save custom messages. A trial compares two refresh intervals for track information. |
