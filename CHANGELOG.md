@@ -1,0 +1,38 @@
+[Musikzentrale](README.md) · [Handbuch](HANDBUCH.md) · [User guide](GUIDE.md)
+
+# Versionsverlauf · Changes
+
+**Dokumentierter Stand · Documented version 3.2.2**
+
+Die Übersicht beschreibt Änderungen an der Musikzentrale. Hier werden keine Softwarepakete angeboten.
+
+These notes describe changes to Musikzentrale. Software downloads are not available here.
+
+| Version | Deutsch | English |
+| --- | --- | --- |
+| 3.2.2 | Der befristete Test der Titelanzeige auf einem Lautsprecher wurde verlängert. Das Ergebnis ist noch offen. | The trial of track information on one speaker's display was extended. The outcome is still open. |
+| 3.2 – 3.2.1 | Eigene Durchsagen können mit der Windows-Stimme Hedda erstellt werden. Beim Anzeigetest kam wieder das längere Intervall zum Einsatz. | Custom announcements can use the Windows voice Hedda. The display trial returned to the longer refresh interval. |
+| 3.1 – 3.1.2 | Eigene Texte lassen sich vorhören und speichern. Ein Versuch vergleicht zwei Aktualisierungsintervalle für die Titelanzeige. | Preview and save custom messages. A trial compares two refresh intervals for track information. |
+| 3.0 – 3.0.1 | Acht Durchsagen für ausgewählte Räume. Nach der Ansage prüft die Zentrale, ob das Radio wieder stabil läuft. | Play eight preset announcements in selected rooms. Afterwards the controller checks that radio playback has resumed reliably. |
+| 2.2 – 2.2.1 | Gemeinsame Favoriten, Klangprofile, Raumwechsel und ein Verlauf der Erreichbarkeit von Lautsprechern. | Shared favourites, sound profiles, playback transfer between rooms and speaker connectivity history. |
+| 2.0 – 2.1 | Gruppen, Szenen, Zeitpläne, Podcasts, Warteschlangen, Diagnose und weitere Geräteeinstellungen. | Groups, scenes, schedules, podcasts, queues, diagnostics and additional speaker settings. |
+
+## Ausblick
+
+Welche Verbesserungen würden dir am meisten helfen? Wir sammeln Rückmeldungen zu drei Fragen. Die Ideen sind offen und noch nicht für eine Version zugesagt.
+
+- Welche Informationen sollten auf einem kleinen Lautsprecherdisplay stehen, wenn kein Titel verfügbar ist?
+- Welche Schritte beim Wechsel zwischen Räumen würdest du vereinfachen?
+- Was sollte eine gute Hörprobe für Durchsagen erkennen lassen?
+
+[Auf Deutsch mitdiskutieren](https://github.com/Smogo85/Musikzentrale-Docs/discussions/1)
+
+## Roadmap
+
+Which improvements would help you most? These are open questions, with no release commitments yet.
+
+- What should a small speaker display show when the track title is unavailable?
+- Which steps would you simplify when moving between rooms?
+- What would you like to hear when previewing an announcement?
+
+[Join the discussion in English](https://github.com/Smogo85/Musikzentrale-Docs/discussions/1)
