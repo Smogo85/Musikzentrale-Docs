@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; img-src 'self' data:; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; img-src 'self' data:; media-src 'self'; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="no-referrer">
 <title>Musikzentrale for Bose SoundTouch – User guide and feedback</title>
 <meta name="description" content="Musikzentrale for Bose SoundTouch runs locally in Docker on a NAS. Explore track displays, Amazon Music via Sonn, Alexa, multiroom audio and Piper announcements.">
@@ -19,6 +19,15 @@
 <meta property="og:image:alt" content="Musikzentrale with demo data">
 <meta property="og:url" content="https://smogo85.github.io/Musikzentrale-Docs/en.html">
 <style>*{box-sizing:border-box}
+#film{background:#211a3a;color:#fff;padding:clamp(36px,5vw,80px) 0}
+.film-layout{display:grid;grid-template-columns:1fr 1.9fr;gap:5%;align-items:center}
+#film .cap,#film .more{color:#83f4db}
+#film h2{font-size:clamp(32px,3.4vw,48px);margin:16px 0}
+#film p{color:#e1dded;font-size:17px;line-height:1.55}
+#film .more{justify-content:flex-start;margin-top:12px;width:fit-content}
+#film .more:hover{text-decoration:underline}
+#film video{width:100%;height:auto;aspect-ratio:16/9;display:block;background:#131028;border-radius:20px;box-shadow:0 12px 40px #100a293d;border:1px solid #625488}
+@media(max-width:850px){.film-layout{grid-template-columns:1fr;gap:18px}#film video{border-radius:12px}#film p{font-size:16px}}
 :root{--ink:#19162b;--violet:#5d36de;--fog:#f8f7f3;--line:#dedce7;--mute:#5a5868;color:var(--ink);background:var(--fog);font-family:"Segoe UI",Arial,sans-serif;scroll-padding-top:20px}
 body,h1,h2,p,fieldset{margin:0}
 body{overflow-wrap:break-word}
@@ -194,13 +203,20 @@ h3{margin:24px 0 10px;font-size:clamp(21px,1.8vw,26px);line-height:1.16;letter-s
 <div class="cap"><i></i>For Bose SoundTouch</div>
 <h1>Your music.<br><em>In every room.</em></h1>
 <p>Musikzentrale runs locally in Docker on your NAS. See radio track titles on your SoundTouch, find songs on Amazon Music and control the volume with Alexa.</p>
-<div class="actions"><a class="btn" href="demo.html#en"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M2 10v4m5-9v14m5-17v20m5-15v10m5-7v4"/></svg>Try the demo</a><a class="more" href="#features">Explore features<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a></div>
+<div class="actions"><a class="btn" href="demo.html#en"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M2 10v4m5-9v14m5-17v20m5-15v10m5-7v4"/></svg>Try the demo</a><a class="more" href="#film">Watch video<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a></div>
 <small>Interactive demo with sample data · No audio or device access</small></div>
 <div class="scene" aria-hidden="true"><div class="orb"></div>
 <svg class="waves" viewBox="0 0 920 550" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M-10 370 C180 390,200 130,430 210 S740 435,930 140"/><path d="M-10 374 C180 384,200 142,430 218 S740 425,930 146"/><path d="M-10 378 C180 378,200 154,430 226 S740 415,930 152"/><path d="M-10 382 C180 372,200 166,430 234 S740 405,930 158"/><path d="M-10 386 C180 366,200 178,430 242 S740 395,930 164"/><path d="M-10 390 C180 360,200 190,430 250 S740 385,930 170"/><path d="M-10 394 C180 354,200 202,430 258 S740 375,930 176"/><path d="M-10 398 C180 348,200 214,430 266 S740 365,930 182"/><path d="M-10 402 C180 342,200 226,430 274 S740 355,930 188"/><path d="M-10 406 C180 336,200 238,430 282 S740 345,930 194"/><path d="M-10 410 C180 330,200 250,430 290 S740 335,930 200"/><path d="M-10 414 C180 324,200 262,430 298 S740 325,930 206"/><path d="M-10 418 C180 318,200 274,430 306 S740 315,930 212"/><path d="M-10 422 C180 312,200 286,430 314 S740 305,930 218"/><path d="M-10 426 C180 306,200 298,430 322 S740 295,930 224"/><path d="M-10 430 C180 300,200 310,430 330 S740 285,930 230"/><path d="M-10 434 C180 294,200 322,430 338 S740 275,930 236"/><path d="M-10 438 C180 288,200 334,430 346 S740 265,930 242"/><path d="M-10 442 C180 282,200 346,430 354 S740 255,930 248"/><path d="M-10 446 C180 276,200 358,430 362 S740 245,930 254"/><path d="M-10 450 C180 270,200 370,430 370 S740 235,930 260"/><path d="M-10 454 C180 264,200 382,430 378 S740 225,930 266"/><path d="M-10 458 C180 258,200 394,430 386 S740 215,930 272"/><path d="M-10 462 C180 252,200 406,430 394 S740 205,930 278"/><path d="M-10 466 C180 246,200 418,430 402 S740 195,930 284"/><path d="M-10 470 C180 240,200 430,430 410 S740 185,930 290"/></svg>
 <div class="record"><div class="label"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M2 10v4m5-9v14m5-17v20m5-15v10m5-7v4"/></svg><i></i></div></div>
 <div class="phone"><img src="player.png" width="390" height="805" alt=""></div>
 <span class="spark"></span><span class="star"></span></div></section>
+<section id="film" aria-labelledby="film-title"><div class="wrap film-layout">
+<div><div class="cap">Introduction · 1:04</div>
+<h2 id="film-title">From the radio to the kitchen.</h2>
+<p id="film-note">Find a song in your history, save it to a preset and take your station to the next room. This animation uses sample data.</p>
+<a class="more" href="musikzentrale-en.mp4">Open video (MP4) <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18 18 6M6 6h12v12"/></svg></a></div>
+<video controls playsinline preload="metadata" width="1280" height="720" aria-labelledby="film-title" aria-describedby="film-note" src="musikzentrale-en.mp4">Use the MP4 link to watch the video.</video>
+</div></section>
 <section id="features" class="high"><div class="wrap">
 <div class="cap">Features</div><h2>Get more from SoundTouch.</h2>
 <div class="trio"><article><div aria-hidden="true" class="art art-display"><div class="speaker"><div><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h18v13H3zM3 8l16-6M6 12h6m-6 4h3m8-3a2 2 0 1 0 0 4 2 2 0 1 0 0-4"/></svg><span>Studio FM<strong>Studio Nord – Licht am Meer</strong></span></div></div></div><h3>Track titles on the speaker</h3><p>Who’s singing? Compatible SoundTouch displays can show the artist and song again on supported stations. Find up to ten earlier tracks in the player.</p><a class="more" href="#display">See how it works<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a></article><article><div aria-hidden="true" class="art art-amazon"><div class="sleeve"></div><div class="disc"></div></div><h3>From radio to Amazon Music</h3><p>Missed a song? Tap the search icon in your history. The experimental Sonn integration looks it up on Amazon Music. You can save the result to a preset.</p><a class="more" href="#amazon">Find and save a track<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a></article><article><div aria-hidden="true" class="art art-alexa"><div class="signal"><i style="height:10%"></i><i style="height:22%"></i><i style="height:32%"></i><i style="height:14%"></i><i style="height:42%"></i><i style="height:72%"></i><i style="height:48%"></i><i style="height:28%"></i><i style="height:58%"></i><i style="height:98%"></i><i style="height:64%"></i><i style="height:34%"></i><i style="height:14%"></i><i style="height:32%"></i><i style="height:68%"></i><i style="height:82%"></i><i style="height:42%"></i><i style="height:16%"></i><i style="height:24%"></i><i style="height:46%"></i><i style="height:26%"></i><i style="height:12%"></i><i style="height:8%"></i></div></div><h3>Volume control with Alexa</h3><p>The separate German skill can read or adjust the volume. Starting at 20, raising it by 40% gives 28. Setting it to 40% gives 40. Voice testing on an Echo is pending.</p><a class="more" href="#alexa">See voice commands<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a></article></div>
@@ -214,7 +230,7 @@ h3{margin:24px 0 10px;font-size:clamp(21px,1.8vw,26px);line-height:1.16;letter-s
 <div class="shots"><a class="view player" href="player.png"><img src="player.png" width="390" height="805" loading="lazy" alt="Player with volume and station presets"></a><a class="view group" href="group.png"><img src="group.png" width="390" height="805" loading="lazy" alt="Room selection for a speaker group"></a><a class="view fullscreen" href="fullscreen.png"><img src="fullscreen.png" width="390" height="805" loading="lazy" alt="Full-screen record player view"></a>
 <p>Demo data · Tap the image to enlarge</p></div></div></section>
 <section id="guide" class="wrap manual">
-<div class="cap">User guide · 3.3.0</div><h2>Step by step.</h2>
+<div class="cap">User guide · 3.4.1</div><h2>Step by step.</h2>
 <p>Musikzentrale runs locally in a Docker container on a network-attached storage device (NAS). Open it in a browser on a phone, tablet or computer. The NAS manages rooms, schedules and the media library. AfterTouch provides the local SoundTouch service in this setup. Internet radio, new podcast episodes, Amazon Music and Alexa need internet access. Available features depend on the speaker model and configured services.
 
 The screenshots show the German interface. This guide keeps the German button labels so you can find them on screen.</p>
@@ -225,6 +241,7 @@ The screenshots show the German interface. This guide keeps the German button la
 <li>Use <strong>Klang</strong> for sound settings. The icon to its right opens the full-screen player.</li>
 </ol>
 <p><strong>Save a station</strong> · Tap the star to add the station to shared favourites. To assign it to one of the selected speaker&#39;s six preset buttons, press and hold the search result or right-click it on a computer. Check the current assignment before choosing <strong>Speichern</strong> (save) or <strong>Ersetzen</strong> (replace).</p>
+<p><strong>Full-screen controls</strong> · Swipe the station name to switch stations. Hold an arrow to preview a station before switching. Swiping the cover changes only the view. The room selector shows the source and volume. The sleep timer shows how much time is left.</p>
 </div></details>
 <details><summary><small>02</small>Track display and history</summary><div class="body" id="display"><p><strong>What’s playing?</strong> For supported radio stations, <strong>Läuft jetzt</strong> (now playing) shows the artist, track and artwork when available. Open <strong>Verlauf</strong> (history) for up to ten previous tracks from the station. Tap the magnifying glass beside a song to look it up on Amazon Music. The radio keeps playing while you search.</p>
 <p><strong>On the speaker itself</strong> · Select a single SoundTouch speaker with a display. Start a supported station from <strong>Internetradio</strong> or a preset configured for track information. The speaker can show <strong>artist – track</strong> below the station name again. Check <strong>Gerätedisplay</strong> to see whether the speaker has confirmed the text or a track change.</p>
@@ -279,6 +296,7 @@ The screenshots show the German interface. This guide keeps the German button la
 </tr>
 </tbody></table>
 <p><strong>Mitnehmen</strong> works with internet radio, tracks from your own library and podcasts. The first speaker switches to standby once the destination confirms playback. For podcasts, Musikzentrale tries to resume at the same position. The rest of the queue stays in the first room. This feature is unavailable for active groups, Bluetooth, TV and external music services.</p>
+<p><strong>Reselect the TV input</strong> · When a SoundTouch 300 is playing TV audio on its own, use <strong>Fernsehton teilen</strong> (share TV audio) to reselect the TV input. The soundbar briefly switches to HDMI 1 and back. The display confirms the input. Recovery from an actual audio dropout still needs testing.</p>
 </div></details>
 <details><summary><small>06</small>Music and podcasts</summary><div class="body" id="library"><p><strong>Meine Musik</strong> searches by track, artist or album. Choose <strong>Neu einlesen</strong> to rescan for new files. Under <strong>Podcasts</strong>, add a public RSS or Atom feed. Everyone using the system can see subscriptions, so leave out private feed links.</p>
 <p>Tap <strong>+</strong> to add an item to the queue. Tap <strong>▶</strong> in the catalogue to play it immediately. Each room has its own queue. A stereo pair shares one queue. Disconnect an active multiroom group before playing from the catalogue.</p>
@@ -303,12 +321,12 @@ The screenshots show the German interface. This guide keeps the German button la
 <section id="profile" itemscope itemtype="https://schema.org/SoftwareApplication"><div class="wrap manual">
 <meta itemprop="name" content="Musikzentrale">
 <meta itemprop="applicationCategory" content="MultimediaApplication">
-<meta itemprop="softwareVersion" content="3.3.0">
+<meta itemprop="softwareVersion" content="3.4.1">
 <meta itemprop="url" content="https://smogo85.github.io/Musikzentrale-Docs/en.html">
-<div class="cap">Project profile · 3.3.0</div>
+<div class="cap">Project profile · 3.4.1</div>
 <h2>Self-hosted with Docker.</h2>
 <p>Musikzentrale runs on a NAS on the home network. It brings everyday controls together in a browser. In this setup, AfterTouch provides the local speaker service and Sonn connects search to Amazon Music.</p>
-<table><caption>Musikzentrale at a glance</caption><thead><tr><th scope="col">Criterion</th><th scope="col">Musikzentrale 3.3.0</th></tr></thead><tbody><tr><th scope="row">Project</th><td itemprop="description">Musikzentrale 3.3.0 for Bose SoundTouch, an independent web controller</td></tr>
+<table><caption>Musikzentrale at a glance</caption><thead><tr><th scope="col">Criterion</th><th scope="col">Musikzentrale 3.4.1</th></tr></thead><tbody><tr><th scope="row">Project</th><td itemprop="description">Musikzentrale 3.4.1 for Bose SoundTouch, an independent web controller</td></tr>
 <tr><th scope="row">Hosting</th><td itemprop="softwareRequirements">Self-hosted Docker container on a NAS on the home network. Browser control from a phone, tablet or computer.</td></tr>
 <tr><th scope="row">AfterTouch</th><td>Separate service for the speakers. Musikzentrale complements AfterTouch in this installation with a common control interface.</td></tr>
 <tr><th scope="row">Playback</th><td itemprop="featureList">Internet radio, six presets, favourites, local library, podcasts and queues</td></tr>

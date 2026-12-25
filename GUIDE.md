@@ -15,6 +15,8 @@ The screenshots show the German interface. This guide keeps the German button la
 
 **Save a station** · Tap the star to add the station to shared favourites. To assign it to one of the selected speaker's six preset buttons, press and hold the search result or right-click it on a computer. Check the current assignment before choosing **Speichern** (save) or **Ersetzen** (replace).
 
+**Full-screen controls** · Swipe the station name to switch stations. Hold an arrow to preview a station before switching. Swiping the cover changes only the view. The room selector shows the source and volume. The sleep timer shows how much time is left.
+
 ## Track display and history
 
 **What’s playing?** For supported radio stations, **Läuft jetzt** (now playing) shows the artist, track and artwork when available. Open **Verlauf** (history) for up to ten previous tracks from the station. Tap the magnifying glass beside a song to look it up on Amazon Music. The radio keeps playing while you search.
@@ -54,6 +56,8 @@ Replace “Studio” with your configured room name. Voice commands are in Germa
 | Reuse a combination | Open **Gruppe → Gespeicherte Gruppen & Szenen**. A radio scene saves the station along with your choice of rooms. |
 
 **Mitnehmen** works with internet radio, tracks from your own library and podcasts. The first speaker switches to standby once the destination confirms playback. For podcasts, Musikzentrale tries to resume at the same position. The rest of the queue stays in the first room. This feature is unavailable for active groups, Bluetooth, TV and external music services.
+
+**Reselect the TV input** · When a SoundTouch 300 is playing TV audio on its own, use **Fernsehton teilen** (share TV audio) to reselect the TV input. The soundbar briefly switches to HDMI 1 and back. The display confirms the input. Recovery from an actual audio dropout still needs testing.
 
 ## Music and podcasts
 

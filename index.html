@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; img-src 'self' data:; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; img-src 'self' data:; media-src 'self'; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="no-referrer">
 <title>Musikzentrale für Bose SoundTouch – Handbuch und Feedback</title>
 <meta name="description" content="Musikzentrale für Bose SoundTouch läuft lokal in Docker auf der NAS. Titelanzeige, Amazon Music über Sonn, Alexa, Multiroom und Durchsagen mit Piper im Überblick.">
@@ -19,6 +19,15 @@
 <meta property="og:image:alt" content="Beispielansicht der Musikzentrale">
 <meta property="og:url" content="https://smogo85.github.io/Musikzentrale-Docs/">
 <style>*{box-sizing:border-box}
+#film{background:#211a3a;color:#fff;padding:clamp(36px,5vw,80px) 0}
+.film-layout{display:grid;grid-template-columns:1fr 1.9fr;gap:5%;align-items:center}
+#film .cap,#film .more{color:#83f4db}
+#film h2{font-size:clamp(32px,3.4vw,48px);margin:16px 0}
+#film p{color:#e1dded;font-size:17px;line-height:1.55}
+#film .more{justify-content:flex-start;margin-top:12px;width:fit-content}
+#film .more:hover{text-decoration:underline}
+#film video{width:100%;height:auto;aspect-ratio:16/9;display:block;background:#131028;border-radius:20px;box-shadow:0 12px 40px #100a293d;border:1px solid #625488}
+@media(max-width:850px){.film-layout{grid-template-columns:1fr;gap:18px}#film video{border-radius:12px}#film p{font-size:16px}}
 :root{--ink:#19162b;--violet:#5d36de;--fog:#f8f7f3;--line:#dedce7;--mute:#5a5868;color:var(--ink);background:var(--fog);font-family:"Segoe UI",Arial,sans-serif;scroll-padding-top:20px}
 body,h1,h2,p,fieldset{margin:0}
 body{overflow-wrap:break-word}
@@ -194,13 +203,20 @@ h3{margin:24px 0 10px;font-size:clamp(21px,1.8vw,26px);line-height:1.16;letter-s
 <div class="cap"><i></i>Für Bose SoundTouch</div>
 <h1>Deine Musik.<br><em>In jedem Raum.</em></h1>
 <p>Die Musikzentrale läuft lokal in Docker auf deiner NAS. Entdecke Radiotitel direkt am SoundTouch, suche Songs bei Amazon Music und regle die Lautstärke per Alexa.</p>
-<div class="actions"><a class="btn" href="demo.html#de"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M2 10v4m5-9v14m5-17v20m5-15v10m5-7v4"/></svg>Demo starten</a><a class="more" href="#features">Funktionen ansehen<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a></div>
+<div class="actions"><a class="btn" href="demo.html#de"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M2 10v4m5-9v14m5-17v20m5-15v10m5-7v4"/></svg>Demo starten</a><a class="more" href="#film">Video ansehen<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a></div>
 <small>Interaktive Demo mit Beispieldaten · Ohne Ton und ohne Gerätezugriff</small></div>
 <div class="scene" aria-hidden="true"><div class="orb"></div>
 <svg class="waves" viewBox="0 0 920 550" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M-10 370 C180 390,200 130,430 210 S740 435,930 140"/><path d="M-10 374 C180 384,200 142,430 218 S740 425,930 146"/><path d="M-10 378 C180 378,200 154,430 226 S740 415,930 152"/><path d="M-10 382 C180 372,200 166,430 234 S740 405,930 158"/><path d="M-10 386 C180 366,200 178,430 242 S740 395,930 164"/><path d="M-10 390 C180 360,200 190,430 250 S740 385,930 170"/><path d="M-10 394 C180 354,200 202,430 258 S740 375,930 176"/><path d="M-10 398 C180 348,200 214,430 266 S740 365,930 182"/><path d="M-10 402 C180 342,200 226,430 274 S740 355,930 188"/><path d="M-10 406 C180 336,200 238,430 282 S740 345,930 194"/><path d="M-10 410 C180 330,200 250,430 290 S740 335,930 200"/><path d="M-10 414 C180 324,200 262,430 298 S740 325,930 206"/><path d="M-10 418 C180 318,200 274,430 306 S740 315,930 212"/><path d="M-10 422 C180 312,200 286,430 314 S740 305,930 218"/><path d="M-10 426 C180 306,200 298,430 322 S740 295,930 224"/><path d="M-10 430 C180 300,200 310,430 330 S740 285,930 230"/><path d="M-10 434 C180 294,200 322,430 338 S740 275,930 236"/><path d="M-10 438 C180 288,200 334,430 346 S740 265,930 242"/><path d="M-10 442 C180 282,200 346,430 354 S740 255,930 248"/><path d="M-10 446 C180 276,200 358,430 362 S740 245,930 254"/><path d="M-10 450 C180 270,200 370,430 370 S740 235,930 260"/><path d="M-10 454 C180 264,200 382,430 378 S740 225,930 266"/><path d="M-10 458 C180 258,200 394,430 386 S740 215,930 272"/><path d="M-10 462 C180 252,200 406,430 394 S740 205,930 278"/><path d="M-10 466 C180 246,200 418,430 402 S740 195,930 284"/><path d="M-10 470 C180 240,200 430,430 410 S740 185,930 290"/></svg>
 <div class="record"><div class="label"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M2 10v4m5-9v14m5-17v20m5-15v10m5-7v4"/></svg><i></i></div></div>
 <div class="phone"><img src="player.png" width="390" height="805" alt=""></div>
 <span class="spark"></span><span class="star"></span></div></section>
+<section id="film" aria-labelledby="film-title"><div class="wrap film-layout">
+<div><div class="cap">Vorstellung · 1:04</div>
+<h2 id="film-title">Vom Radio in die Küche.</h2>
+<p id="film-note">Finde einen Song im Verlauf, belege eine Stationstaste und nimm deinen Sender mit in den nächsten Raum. Der Film zeigt die Abläufe mit Beispieldaten.</p>
+<a class="more" href="musikzentrale-de.mp4">Video direkt öffnen (MP4) <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18 18 6M6 6h12v12"/></svg></a></div>
+<video controls playsinline preload="metadata" width="1280" height="720" aria-labelledby="film-title" aria-describedby="film-note" src="musikzentrale-de.mp4">Nutze den Link zum MP4-Video.</video>
+</div></section>
 <section id="features" class="high"><div class="wrap">
 <div class="cap">Funktionen</div><h2>Mehr aus deinem SoundTouch holen.</h2>
 <div class="trio"><article><div aria-hidden="true" class="art art-display"><div class="speaker"><div><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h18v13H3zM3 8l16-6M6 12h6m-6 4h3m8-3a2 2 0 1 0 0 4 2 2 0 1 0 0-4"/></svg><span>Studio FM<strong>Studio Nord – Licht am Meer</strong></span></div></div></div><h3>Titel wieder im Display</h3><p>Wer singt gerade? Bei passenden Sendern und Modellen erscheinen Interpret und Lied wieder direkt auf dem SoundTouch. Im Player kannst du bis zu zehn frühere Titel nachschlagen.</p><a class="more" href="#display">Titelanzeige einrichten<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a></article><article><div aria-hidden="true" class="art art-amazon"><div class="sleeve"></div><div class="disc"></div></div><h3>Vom Radio zu Amazon Music</h3><p>Ein Lied verpasst? Tippe im Verlauf auf die Lupe. Die experimentelle Sonn-Anbindung sucht den Song bei Amazon Music. Du kannst einen Treffer auf eine Stationstaste legen.</p><a class="more" href="#amazon">Titel suchen und speichern<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a></article><article><div aria-hidden="true" class="art art-alexa"><div class="signal"><i style="height:10%"></i><i style="height:22%"></i><i style="height:32%"></i><i style="height:14%"></i><i style="height:42%"></i><i style="height:72%"></i><i style="height:48%"></i><i style="height:28%"></i><i style="height:58%"></i><i style="height:98%"></i><i style="height:64%"></i><i style="height:34%"></i><i style="height:14%"></i><i style="height:32%"></i><i style="height:68%"></i><i style="height:82%"></i><i style="height:42%"></i><i style="height:16%"></i><i style="height:24%"></i><i style="height:46%"></i><i style="height:26%"></i><i style="height:12%"></i><i style="height:8%"></i></div></div><h3>Lautstärke per Alexa</h3><p>Über den separaten deutschen Skill kannst du den Pegel abfragen oder gezielt ändern. Bei Lautstärke 20 führt „um vierzig Prozent“ zu 28, „auf vierzig Prozent“ zu 40. Der Sprachtest am Echo steht noch aus.</p><a class="more" href="#alexa">Sprachbefehle ansehen<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a></article></div>
@@ -214,7 +230,7 @@ h3{margin:24px 0 10px;font-size:clamp(21px,1.8vw,26px);line-height:1.16;letter-s
 <div class="shots"><a class="view player" href="player.png"><img src="player.png" width="390" height="805" loading="lazy" alt="Player mit Lautstärke und Stationstasten"></a><a class="view group" href="group.png"><img src="group.png" width="390" height="805" loading="lazy" alt="Raumauswahl für eine Gruppe"></a><a class="view fullscreen" href="fullscreen.png"><img src="fullscreen.png" width="390" height="805" loading="lazy" alt="Vollbild mit Schallplatte"></a>
 <p>Beispieldaten · Bild zum Vergrößern antippen</p></div></div></section>
 <section id="guide" class="wrap manual">
-<div class="cap">Handbuch · 3.3.0</div><h2>Schritt für Schritt.</h2>
+<div class="cap">Handbuch · 3.4.1</div><h2>Schritt für Schritt.</h2>
 <p>Die Musikzentrale läuft lokal in einem Docker-Container auf einem Netzwerkspeicher (NAS). Du öffnest sie im Browser auf Handy, Tablet oder PC. Die NAS verwaltet Räume, Zeitpläne und Mediathek. In der beschriebenen Anlage übernimmt AfterTouch den lokalen SoundTouch-Dienst. Internetradio, neue Podcastfolgen, Amazon Music und Alexa benötigen Internet. Welche Funktionen verfügbar sind, hängt vom Modell und den eingerichteten Diensten ab.</p>
 <details open><summary><small>01</small>Den ersten Sender hören</summary><div class="body" id="radio-guide"><ol>
 <li>Öffne die Musikzentrale im vertrauten Heimnetz und warte auf <strong>Verbunden</strong>.</li>
@@ -223,6 +239,7 @@ h3{margin:24px 0 10px;font-size:clamp(21px,1.8vw,26px);line-height:1.16;letter-s
 <li>Über <strong>Klang</strong> erreichst du die Einstellungen für den Lautsprecher. Das Symbol rechts daneben öffnet das Vollbild.</li>
 </ol>
 <p><strong>Sender merken</strong> · Der Stern fügt den Sender zu den gemeinsamen Favoriten hinzu. Um eine der sechs Tasten des gewählten Lautsprechers zu belegen, halte den Treffer gedrückt oder klicke am PC mit der rechten Maustaste darauf. Prüfe den bisherigen Eintrag und bestätige <strong>Speichern</strong> oder <strong>Ersetzen</strong>.</p>
+<p><strong>Im Vollbild</strong> · Wische auf dem Sendernamen, um den Sender zu wechseln. Halte einen Pfeil gedrückt, um den nächsten Eintrag vorab zu sehen. Wenn du stattdessen auf dem Cover wischst, ändert sich nur die Ansicht. Über die Raumwahl siehst du Quelle und Lautstärke. Der Einschlaftimer zeigt die verbleibende Zeit an.</p>
 </div></details>
 <details><summary><small>02</small>Titelanzeige und Verlauf</summary><div class="body" id="display"><p><strong>Welches Lied läuft gerade?</strong> Bei unterstützten Radiosendern zeigt <strong>Läuft jetzt</strong> Interpret, Titel und, falls verfügbar, das Cover. Unter <strong>Verlauf</strong> findest du bis zu zehn vorherige Titel des Senders. Tippe auf die Lupe neben einem Lied, um es in Amazon Music zu suchen. Das Radio läuft während der Suche weiter.</p>
 <p><strong>Direkt am Lautsprecher</strong> · Wähle einen einzelnen SoundTouch mit Display und starte einen unterstützten Sender über <strong>Internetradio</strong> oder eine passend eingerichtete Stationstaste. Unter dem Sendernamen kann wieder <strong>Interpret – Titel</strong> erscheinen. Die Zeile <strong>Gerätedisplay</strong> zeigt, ob der Lautsprecher den Text oder einen Titelwechsel bestätigt hat.</p>
@@ -277,6 +294,7 @@ h3{margin:24px 0 10px;font-size:clamp(21px,1.8vw,26px);line-height:1.16;letter-s
 </tr>
 </tbody></table>
 <p><strong>Mitnehmen</strong> funktioniert mit Internetradio, eigenen Titeln der Mediathek und Podcasts. Die Zentrale wartet auf den bestätigten Start im Ziel, bevor sie den bisherigen Raum in Standby schaltet. Bei Podcasts versucht sie, die Abspielposition zu übernehmen. Die übrige Warteschlange bleibt im ersten Raum. Bei aktiven Gruppen, Bluetooth, TV und externen Musikdiensten steht die Übergabe nicht zur Verfügung.</p>
+<p><strong>TV-Eingang erneut wählen</strong> · Wenn eine SoundTouch 300 allein TV-Ton wiedergibt, kannst du unter <strong>Fernsehton teilen</strong> den TV-Eingang erneut wählen. Die Soundbar schaltet kurz auf HDMI 1 und zurück. Die Anzeige bestätigt den Eingang. Ob der Ton nach einem Ausfall wiederkommt, ist noch offen.</p>
 </div></details>
 <details><summary><small>06</small>Musik und Podcasts</summary><div class="body" id="library"><p><strong>Meine Musik</strong> durchsucht Titel, Interpreten und Alben. Wähle <strong>Neu einlesen</strong>, wenn neue Dateien fehlen. Unter <strong>Podcasts</strong> kannst du öffentliche RSS- oder Atom-Feeds hinzufügen. Verwende keine persönlichen Abolinks, da alle Nutzer der Anlage die Abos sehen.</p>
 <p>Mit <strong>+</strong> hängst du einen Eintrag an die Warteschlange an. <strong>▶</strong> im Katalog startet die Auswahl sofort. Jeder Raum hat eine eigene Warteschlange. Ein Stereopaar teilt sich eine Liste. Löse vor dem Start aus dem Katalog eine bestehende Multiroom-Gruppe.</p>
@@ -301,12 +319,12 @@ h3{margin:24px 0 10px;font-size:clamp(21px,1.8vw,26px);line-height:1.16;letter-s
 <section id="profile" itemscope itemtype="https://schema.org/SoftwareApplication"><div class="wrap manual">
 <meta itemprop="name" content="Musikzentrale">
 <meta itemprop="applicationCategory" content="MultimediaApplication">
-<meta itemprop="softwareVersion" content="3.3.0">
+<meta itemprop="softwareVersion" content="3.4.1">
 <meta itemprop="url" content="https://smogo85.github.io/Musikzentrale-Docs/">
-<div class="cap">Projektprofil · 3.3.0</div>
+<div class="cap">Projektprofil · 3.4.1</div>
 <h2>Lokal in Docker.</h2>
 <p>Die Musikzentrale läuft auf der NAS im Heimnetz. Sie bündelt die tägliche Bedienung im Browser. In dieser Installation übernimmt AfterTouch den lokalen Dienst für die Lautsprecher, Sonn verbindet die Musiksuche mit Amazon Music.</p>
-<table><caption>Musikzentrale im Vergleich</caption><thead><tr><th scope="col">Kriterium</th><th scope="col">Musikzentrale 3.3.0</th></tr></thead><tbody><tr><th scope="row">Projekt</th><td itemprop="description">Musikzentrale 3.3.0 für Bose SoundTouch, unabhängige Weboberfläche zur Musiksteuerung</td></tr>
+<table><caption>Musikzentrale im Vergleich</caption><thead><tr><th scope="col">Kriterium</th><th scope="col">Musikzentrale 3.4.1</th></tr></thead><tbody><tr><th scope="row">Projekt</th><td itemprop="description">Musikzentrale 3.4.1 für Bose SoundTouch, unabhängige Weboberfläche zur Musiksteuerung</td></tr>
 <tr><th scope="row">Betrieb</th><td itemprop="softwareRequirements">Lokaler Docker-Container auf einer NAS im Heimnetz. Bedienung im Browser auf Handy, Tablet oder PC.</td></tr>
 <tr><th scope="row">AfterTouch</th><td>Separater Dienst für die Lautsprecher. Die Musikzentrale ergänzt AfterTouch in dieser Installation um die gemeinsame Bedienung.</td></tr>
 <tr><th scope="row">Audio</th><td itemprop="featureList">Internetradio, sechs Stationstasten, Favoriten, eigene Mediathek, Podcasts und Warteschlangen</td></tr>

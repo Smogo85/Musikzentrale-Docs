@@ -2,7 +2,7 @@
 
 # Versionsverlauf · Changes
 
-**Dokumentierter Stand · Documented version 3.3.0**
+**Dokumentierter Stand · Documented version 3.4.1**
 
 Die Übersicht beschreibt Änderungen an der Musikzentrale. Hier werden keine Softwarepakete angeboten.
 
@@ -10,6 +10,10 @@ These notes describe changes to Musikzentrale. Software downloads are not availa
 
 | Version | Deutsch | English |
 | --- | --- | --- |
+| 3.4.1 | Das Aktualisieren der Titelanzeige löst keine wiederholten Live-Meldungen zur laufenden Wiedergabe mehr aus. | Refreshing track information no longer triggers repeated playback notifications. |
+| 3.4.0 | Im Vollbild kannst du Sender vor dem Wechsel prüfen, die Lautstärke am Ring ändern und die Restzeit des Einschlaftimers sehen. | In full-screen mode you can preview stations, adjust the volume with the ring and check the sleep timer countdown. |
+| 3.3.3 | Die acht vorgegebenen Durchsagen verwenden jetzt die Stimme „Klar“. Eigene gespeicherte Ansagen bleiben unverändert. | The eight built-in announcements now use the Klar voice. Existing custom messages keep their original voices. |
+| 3.3.1 | Die SoundTouch 300 kann den TV-Eingang erneut wählen. Ein Hörtest bei einem echten Tonausfall steht aus. | The SoundTouch 300 can reselect its TV input. An actual audio dropout still needs a listening test. |
 | 3.3.0 | Mit der neuen Stimme „Klar“ erstellst du Durchsagen direkt vom Handy aus. Der lokale Piper-Dienst auf der NAS erzeugt die Sprache. Der PC kann ausgeschaltet bleiben. Bereits gespeicherte Ansagen behalten ihre Stimme. | Create announcements on your phone with the new Klar voice. Piper generates speech on the NAS while the PC is off. Existing messages keep their voices. |
 | 3.2.3 | Die Titelsuche für Amazon Music läuft jetzt über Sonn im Heimnetz. Der Serverwechsel ist auf die lokale NAS und geprüfte Bose-Server beschränkt. | Amazon Music track searches now use Sonn on the home network. Server switching is limited to the local NAS and verified Bose servers. |
 | 3.2.2 | Der befristete Test der Titelanzeige auf einem Lautsprecher wurde verlängert. Das Ergebnis ist noch offen. | The trial of track information on one speaker's display was extended. The outcome is still open. |

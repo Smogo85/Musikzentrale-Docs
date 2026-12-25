@@ -13,6 +13,8 @@ Die Musikzentrale läuft lokal in einem Docker-Container auf einem Netzwerkspeic
 
 **Sender merken** · Der Stern fügt den Sender zu den gemeinsamen Favoriten hinzu. Um eine der sechs Tasten des gewählten Lautsprechers zu belegen, halte den Treffer gedrückt oder klicke am PC mit der rechten Maustaste darauf. Prüfe den bisherigen Eintrag und bestätige **Speichern** oder **Ersetzen**.
 
+**Im Vollbild** · Wische auf dem Sendernamen, um den Sender zu wechseln. Halte einen Pfeil gedrückt, um den nächsten Eintrag vorab zu sehen. Wenn du stattdessen auf dem Cover wischst, ändert sich nur die Ansicht. Über die Raumwahl siehst du Quelle und Lautstärke. Der Einschlaftimer zeigt die verbleibende Zeit an.
+
 ## Titelanzeige und Verlauf
 
 **Welches Lied läuft gerade?** Bei unterstützten Radiosendern zeigt **Läuft jetzt** Interpret, Titel und, falls verfügbar, das Cover. Unter **Verlauf** findest du bis zu zehn vorherige Titel des Senders. Tippe auf die Lupe neben einem Lied, um es in Amazon Music zu suchen. Das Radio läuft während der Suche weiter.
@@ -52,6 +54,8 @@ Ersetze „Studio“ durch deinen eingerichteten Raumnamen. Die Befehle gelten e
 | Eine Kombination wiederverwenden | Öffne **Gruppe → Gespeicherte Gruppen & Szenen**. Eine Radioszene merkt sich neben den Räumen auch den Sender. |
 
 **Mitnehmen** funktioniert mit Internetradio, eigenen Titeln der Mediathek und Podcasts. Die Zentrale wartet auf den bestätigten Start im Ziel, bevor sie den bisherigen Raum in Standby schaltet. Bei Podcasts versucht sie, die Abspielposition zu übernehmen. Die übrige Warteschlange bleibt im ersten Raum. Bei aktiven Gruppen, Bluetooth, TV und externen Musikdiensten steht die Übergabe nicht zur Verfügung.
+
+**TV-Eingang erneut wählen** · Wenn eine SoundTouch 300 allein TV-Ton wiedergibt, kannst du unter **Fernsehton teilen** den TV-Eingang erneut wählen. Die Soundbar schaltet kurz auf HDMI 1 und zurück. Die Anzeige bestätigt den Eingang. Ob der Ton nach einem Ausfall wiederkommt, ist noch offen.
 
 ## Musik und Podcasts
 
