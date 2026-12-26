@@ -2,7 +2,7 @@
 
 # Versionsverlauf · Changes
 
-**Dokumentierter Stand · Documented version 4.0.7**
+**Dokumentierter Stand · Documented version 4.0.8**
 
 Die Übersicht beschreibt Änderungen an der Musikzentrale. Hier werden keine Softwarepakete angeboten.
 
@@ -10,6 +10,7 @@ These notes describe changes to Musikzentrale. Software downloads are not availa
 
 | Version | Deutsch | English |
 | --- | --- | --- |
+| 4.0.8 | 18 zusätzliche Favoriten pro Raum, Kopieren zwischen Räumen, Sperren und Suchvorschläge während der Eingabe am Handy. | 18 extra favourites per room, copying between rooms, slot locks and search suggestions while typing on a phone. |
 | 4.0.7 | Radio- und Amazon-Music-Treffer auf Tasten ziehen, am Handy sortieren und Änderungen zwölf Sekunden lang rückgängig machen. | Drag radio stations and Amazon Music results onto presets, reorder them on a phone and undo changes within twelve seconds. |
 | 4.0.6 | Stationstasten am PC mit Maus oder Tastatur sortieren. | Reorder presets on a computer with a mouse or keyboard. |
 | 4.0.5 | Name und Berechtigung lassen sich ohne erneute Kopplung ändern. | Change a device name or role without pairing again. |

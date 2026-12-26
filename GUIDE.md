@@ -34,13 +34,23 @@ The screenshots show the German interface. This guide keeps the German button la
 
 **Favourites** · Tap the star to add the station to shared favourites.
 
-**Assign a station or track** · Select the room first. In Musikzentrale, drag a radio station or Amazon Music result by the dotted handle next to the play button onto one of the six presets. If the presets are off screen, a bar with all six slots appears. Tap the handle to choose a slot manually. An empty slot fills immediately. The app asks before replacing an entry or moving a track that is already saved.
+**Six buttons and 18 room favourites** · Under **Presets**, **Bose** shows the selected speaker’s six buttons. **Radio**, **Amazon** and **Eigene** (custom) each offer six more slots per room on the NAS. Tap a page name or swipe across the tiles. The extra pages, history and editing require private features or administrator access.
 
-**Reorder presets** · On a phone, briefly hold a filled preset and drag it to the target. On a computer, drag with the mouse or focus a preset and press **Alt + Left/Right Arrow**. Two filled slots swap contents. Moving to an empty slot frees the original one. Release outside the presets to cancel.
+**Fill a slot** · Tap the plus sign on an empty slot and choose a source. Type at least two characters in internet radio or Amazon Music. Suggestions appear after a brief pause, even while the phone keyboard is suggesting words. Tap the six dots next to the play button on a result, then choose a page and slot. This lets you save a station as a room favourite without changing a Bose button.
 
-**Rückgängig** (undo) is available for twelve seconds after saving or reordering. If someone else has changed the presets since then, the newer assignment stays in place. Changes require private features or administrator access and affect everyone using that speaker. Check any schedules that refer to a preset number afterwards.
+**Edit and protect a slot** · Tap the pencil or press and hold a tile, then release it. You can rename, move, copy or delete the entry. When using **In anderen Raum kopieren** (copy to another room), check the destination room and button before saving. Display names apply only in Musikzentrale. **Platz sperren** (lock slot) protects the assignment within Musikzentrale. Other apps and the speaker’s own buttons can still change it. Select **Sperre aufheben** (unlock) to allow edits again.
 
-**Full-screen controls** · Swipe the station name to switch stations. Hold an arrow to preview a station before switching. Swiping the cover changes only the view. The room selector shows the source and volume. The sleep timer shows how much time is left.
+**Zuletzt gehört** (recently played) lists up to 16 distinct items per room started through Musikzentrale with private access. The app suggests saving frequently played items you haven’t saved yet.
+
+**Drag directly onto a Bose button** · Select the room first. In Musikzentrale, drag a radio station or Amazon Music result by the dotted handle next to the play button onto one of the six Bose buttons. If the presets are off screen, a bar with all six slots appears. An empty slot fills immediately. The app asks before replacing an entry or moving a track that is already saved.
+
+**Reorder Bose presets** · On a phone, briefly hold a filled preset and drag it to the target. On a computer, drag with the mouse or focus a preset and press **Alt + Left/Right Arrow**. Two filled slots swap contents. Moving to an empty slot frees the original one. Release outside the presets to cancel.
+
+**Rückgängig** (undo) is available for twelve seconds after saving or reordering on the Bose page. If someone else has changed the presets since then, the newer assignment stays in place. Changes require private features or administrator access and affect everyone using that speaker. Check any schedules that refer to a preset number afterwards.
+
+**Quick access and full screen** · Swipe up on the mini-player handle to open presets. Tap the handle to expand the player. In full screen, swipe sideways on the track display or artwork to switch between assigned Bose buttons. Swipe beside the artwork to change the view. Hold an arrow to preview the next entry. The room selector shows the source and volume. The sleep timer shows how much time is left.
+
+**Display** · Tap the sliders icon and choose **Kompakt** (compact), **Normal** or **Große Cover** (large artwork). The choice is saved for this browser or app. Administrators can also open **Preset-Sicherungen** (preset backups) here. Restoring a preset snapshot restores the Bose buttons. The extra pages are included in a full NAS backup.
 
 ## Track display and history
 

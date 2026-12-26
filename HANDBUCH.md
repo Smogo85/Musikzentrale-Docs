@@ -32,13 +32,23 @@ Die Musikzentrale läuft lokal in einem Docker-Container auf einem Netzwerkspeic
 
 **Favoriten** · Der Stern fügt den Sender zu den gemeinsamen Favoriten hinzu.
 
-**Sender oder Titel auf eine Taste legen** · Wähle zuerst den Raum. Ziehe einen Radiosender oder einen Amazon-Music-Treffer in der Musikzentrale am Punktegriff neben dem Abspielpfeil auf eine der sechs Tasten. Sind die Tasten außerhalb des Bildes, erscheint eine Leiste mit allen sechs Plätzen. Ein Tipp auf den Griff öffnet die Platzwahl. Ein freier Platz wird direkt belegt. Vor dem Ersetzen oder Verschieben eines schon gespeicherten Titels fragt die App nach.
+**Sechs Tasten und 18 Raumfavoriten** · Unter **Presets** zeigt **Bose** die sechs Tasten des gewählten Lautsprechers. **Radio**, **Amazon** und **Eigene** bieten je sechs weitere Plätze pro Raum auf der NAS. Tippe auf den Seitennamen oder wische seitlich über die Kacheln. Für diese Zusatzseiten, den Verlauf und Änderungen brauchst du private Funktionen oder Verwaltungsrechte.
 
-**Tasten sortieren** · Halte am Handy eine belegte Taste kurz fest und ziehe sie auf das Ziel. Am PC ziehst du mit der Maus oder drückst auf einer fokussierten Taste **Alt + Pfeil links/rechts**. Zwei belegte Tasten tauschen ihre Inhalte. Bei einem freien Ziel wird der bisherige Platz frei. Lass außerhalb der Tasten los, um abzubrechen.
+**Einen Platz belegen** · Tippe auf das Plus eines freien Platzes und wähle eine Quelle. Gib bei Internetradio oder Amazon Music mindestens zwei Zeichen ein. Nach einer kurzen Pause erscheinen Vorschläge, auch während die Handytastatur noch Wörter vorschlägt. Tippe beim Treffer auf die sechs Punkte neben dem Abspielpfeil und wähle Seite und Platz. So kannst du einen Sender als Raumfavorit speichern, ohne eine Bose-Taste zu ändern.
 
-**Rückgängig** ist nach dem Speichern oder Sortieren zwölf Sekunden verfügbar. Hat inzwischen jemand die Belegung geändert, bleibt der neuere Stand erhalten. Änderungen erfordern private Funktionen oder Verwaltungsrechte und gelten für alle, die diesen Lautsprecher nutzen. Prüfe danach Zeitpläne, die eine Tastennummer verwenden.
+**Bearbeiten und schützen** · Tippe auf den Stift oder halte eine Kachel gedrückt und lass sie los. Du kannst den Eintrag umbenennen, verschieben, kopieren oder löschen. Prüfe bei **In anderen Raum kopieren** den Zielraum und die Taste vor dem Speichern. Der Anzeigename gilt nur in der Musikzentrale. **Platz sperren** schützt die Belegung innerhalb der Musikzentrale. Andere Apps und die Tasten am Lautsprecher können sie weiterhin ändern. Mit **Sperre aufheben** gibst du den Platz wieder frei.
 
-**Im Vollbild** · Wische auf dem Sendernamen, um den Sender zu wechseln. Halte einen Pfeil gedrückt, um den nächsten Eintrag vorab zu sehen. Wenn du stattdessen auf dem Cover wischst, ändert sich nur die Ansicht. Über die Raumwahl siehst du Quelle und Lautstärke. Der Einschlaftimer zeigt die verbleibende Zeit an.
+**Zuletzt gehört** zeigt pro Raum bis zu 16 verschiedene Einträge, die über die Musikzentrale mit privater Freigabe gestartet wurden. Häufig gewählte, noch ungespeicherte Einträge schlägt die App zum Speichern vor.
+
+**Direkt auf eine Bose-Taste ziehen** · Wähle zuerst den Raum. Ziehe einen Radiosender oder einen Amazon-Music-Treffer in der Musikzentrale am Punktegriff neben dem Abspielpfeil auf eine der sechs Bose-Tasten. Sind die Tasten außerhalb des Bildes, erscheint eine Leiste mit allen sechs Plätzen. Ein freier Platz wird direkt belegt. Vor dem Ersetzen oder Verschieben eines schon gespeicherten Titels fragt die App nach.
+
+**Bose-Tasten sortieren** · Halte am Handy eine belegte Taste kurz fest und ziehe sie auf das Ziel. Am PC ziehst du mit der Maus oder drückst auf einer fokussierten Taste **Alt + Pfeil links/rechts**. Zwei belegte Tasten tauschen ihre Inhalte. Bei einem freien Ziel wird der bisherige Platz frei. Lass außerhalb der Tasten los, um abzubrechen.
+
+**Rückgängig** ist nach dem Speichern oder Sortieren auf der Bose-Seite zwölf Sekunden verfügbar. Hat inzwischen jemand die Belegung geändert, bleibt der neuere Stand erhalten. Änderungen erfordern private Funktionen oder Verwaltungsrechte und gelten für alle, die diesen Lautsprecher nutzen. Prüfe danach Zeitpläne, die eine Tastennummer verwenden.
+
+**Schnellzugriff und Vollbild** · Wische am Griff des Mini-Players nach oben, um die Presets zu öffnen. Ein Tipp auf den Griff vergrößert den Player. Wische im Vollbild seitlich über die Titelanzeige oder das Cover, um zwischen belegten Bose-Tasten zu wechseln. Wische neben dem Cover, um die Ansicht zu wechseln. Halte einen Pfeil gedrückt, um den nächsten Eintrag vorab zu sehen. Über die Raumwahl siehst du Quelle und Lautstärke. Der Einschlaftimer zeigt die verbleibende Zeit an.
+
+**Darstellung** · Wähle am Reglersymbol **Kompakt**, **Normal** oder **Große Cover**. Die Auswahl gilt für diesen Browser oder diese App. Mit Verwaltungsrechten findest du hier auch die **Preset-Sicherungen**. Ein einzelner Presetstand stellt die Bose-Tasten wieder her. Die Zusatzseiten sind Teil der vollständigen NAS-Sicherung.
 
 ## Titelanzeige und Verlauf
 
