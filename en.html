@@ -230,11 +230,12 @@ h3{margin:24px 0 10px;font-size:clamp(21px,1.8vw,26px);line-height:1.16;letter-s
 <div class="shots"><a class="view player" href="player.png"><img src="player.png" width="390" height="805" loading="lazy" alt="Player with volume and station presets"></a><a class="view group" href="group.png"><img src="group.png" width="390" height="805" loading="lazy" alt="Room selection for a speaker group"></a><a class="view fullscreen" href="fullscreen.png"><img src="fullscreen.png" width="390" height="805" loading="lazy" alt="Full-screen record player view"></a>
 <p>Demo data · Tap the image to enlarge</p></div></div></section>
 <section id="guide" class="wrap manual">
-<div class="cap">User guide · 3.7.0</div><h2>Step by step.</h2>
+<div class="cap">User guide · 3.9.0</div><h2>Step by step.</h2>
 <p>Musikzentrale runs locally in a Docker container on a network-attached storage device (NAS). Open it in a browser on a phone, tablet or computer. The NAS manages rooms, schedules and the media library. AfterTouch provides the local SoundTouch service in this setup. Internet radio, new podcast episodes, Amazon Music and Alexa need internet access. Available features depend on the speaker model and configured services.
 
 The screenshots show the German interface. This guide keeps the German button labels so you can find them on screen.</p>
-<details open><summary><small>01</small>Play your first station</summary><div class="body" id="radio-guide"><ol>
+<details open><summary><small>01</small>Play your first station</summary><div class="body" id="radio-guide"><p><strong>First connection</strong> · Open Musikzentrale over HTTPS on your home network. Stop if a certificate warning appears. Name the browser or app and ask the person managing the system to approve it. Music access is enough for playback. <strong>Auch private Funktionen erlauben</strong> (allow private features too) is needed for announcements, schedules and changing presets, among other tasks. The administrator can revoke individual approvals under <strong>Geräte → Freigegebene Geräte</strong> (devices → approved devices). The Android app requires an update to 1.5.</p>
+<ol>
 <li>Open Musikzentrale on your trusted home network. Wait for <strong>Verbunden</strong> (connected).</li>
 <li>Select the speaker&#39;s room card. Check the room name in the player and start with the volume low.</li>
 <li>Find a station under <strong>Internetradio</strong>. Tap the result once to play it.</li>
@@ -310,32 +311,36 @@ The screenshots show the German interface. This guide keeps the German button la
 <ul>
 <li><strong>Klar · NAS ohne PC</strong> is the default for new messages. With Piper set up, the NAS generates up to 22 seconds of speech. Leave the editor open until the message is ready. Everyone using the system can access up to 25 custom announcements.</li>
 <li>Saved announcements keep their voice. To change it, edit the message, select a new voice and save again. <strong>Gerätestimme · ohne PC</strong> is an alternative if Klar is unavailable. Only <strong>Hedda · Originalstimme</strong> requires a configured Windows PC with a signed-in user to generate speech.</li>
-<li><strong>Hier anhören</strong> previews the message only on your phone or computer. <strong>Ansage speichern</strong> saves it for everyone using the system. Keep private details out of announcements.</li>
+<li><strong>Hier anhören</strong> previews the message only on your phone or computer. <strong>Ansage speichern</strong> saves it for users with private access. Keep private details out of announcements.</li>
 <li>Select individual speakers playing internet radio. To include speakers in standby, enable <strong>Auch aus Standby wecken</strong>. Check the volume and select <strong>In … ansagen</strong> to play the message.</li>
 </ul>
 <p>Groups, stereo pairs, muted speakers and other sources are skipped. Rooms may start slightly apart. Afterwards, Musikzentrale tries to resume live radio or restore standby. If you see a warning, check the source and volume in that room.</p>
 <p><strong>Doorbells</strong> · Open <strong>Szenen → Türklingeln</strong> (scenes → doorbells) and choose one of the two doorbells. Set the rooms, volume, chime and announcement separately for each. Enable <strong>Auch aus Standby wecken</strong> only if you want that doorbell to wake sleeping speakers.</p>
 <p>Select <strong>Speichern</strong> (save) before <strong>Klingel testen</strong> (test doorbell). The test can play through the selected speakers. It uses saved settings and respects quiet hours. If you hear nothing, check <strong>Klingelprotokoll</strong> (doorbell log) to see if the doorbell was disabled, quiet hours were active or a repeat was suppressed. Tests confirmed a return to radio playback and standby. A physical button press still needs testing.</p>
+<p><strong>Klingelprotokoll</strong> (doorbell history) shows up to 40 events from both doors over the past seven days. Events can still be recorded when sound is disabled. After confirmation, <strong>Verlauf löschen</strong> (clear history) removes the history for both doors. Settings and older backups are preserved.</p>
 <p><strong>Quiet startup</strong> · If a quiet speaker jumps up to 10 percent on waking, Musikzentrale tries once to restore the previous volume within the room limit. Manual changes take priority. The adjustment skips groups, muted speakers and active announcements.</p>
 </div></details>
 <details><summary><small>08</small>Schedules and troubleshooting</summary><div class="body" id="timers"><ul>
 <li><strong>Zeiten</strong> opens alarms and sleep timers. The NAS runs schedules even when the browser is closed.</li>
 <li><strong>Profile</strong> saves sound settings. Set volume limits separately under <strong>Automatik</strong>.</li>
-<li><strong>Missing room</strong> · Go to <strong>Geräte → Diagnose &amp; Sicherungen → Netzwerk</strong>. Green indicates successful checks, orange means at least one check failed and grey means no data. Select <strong>Geräte → Geräte suchen</strong> to search again.</li>
+<li><strong>Missing room</strong> · Go to <strong>Geräte → Diagnose &amp; Sicherungen → Netzwerk</strong>. Green indicates successful checks, orange means at least one check failed and grey means no data. Select <strong>Geräte → Gerät hinzufügen → Im Heimnetz suchen</strong> to search again.</li>
 <li><strong>Missing track title</strong> · Stations sometimes stop supplying current track details. Check whether audio continues and whether another station displays titles.</li>
 </ul>
+<p><strong>Add a speaker</strong> · Remove the speaker from any group or stereo pair, then put it in standby. Open <strong>Geräte → Gerät hinzufügen → Im Heimnetz suchen</strong> (devices → add device → search the home network). Scanning leaves the speaker unchanged. You can simply add it or, with administrator approval, choose <strong>Gerät hinzufügen und vollständig einrichten</strong> (add device and complete setup).</p>
+<p>Review all six buttons in the preview. You can check and repair station presets, copy another room’s presets, apply a saved template or clear all slots. Empty slots can replace existing presets too. Confirm only after reviewing the changes. Musikzentrale backs up the presets. Switching servers may restart the speaker. Leave power and network connected.</p>
+<p><strong>Ohne Ton prüfen</strong> (check without audio) checks what the device reports. Play a station to find out whether its stream works. Setup with unchanged presets was verified on a speaker. Copying, applying templates and clearing slots were tested in simulation. Automatic discovery of new rooms in Alexa remains unconfirmed.</p>
 </div></details>
 <a class="more" href="https://github.com/Smogo85/Musikzentrale-Docs/blob/main/CHANGELOG.md">Changes and roadmap<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18 18 6M6 6h12v12"/></svg></a></section>
 <section id="profile" itemscope itemtype="https://schema.org/SoftwareApplication"><div class="wrap manual">
 <meta itemprop="name" content="Musikzentrale">
 <meta itemprop="applicationCategory" content="MultimediaApplication">
-<meta itemprop="softwareVersion" content="3.7.0">
+<meta itemprop="softwareVersion" content="3.9.0">
 <meta itemprop="url" content="https://smogo85.github.io/Musikzentrale-Docs/en.html">
-<div class="cap">Project profile · 3.7.0</div>
+<div class="cap">Project profile · 3.9.0</div>
 <h2>Self-hosted with Docker.</h2>
 <p>Musikzentrale runs on a NAS on the home network. It brings everyday controls together in a browser. In this setup, AfterTouch provides the local speaker service and Sonn connects search to Amazon Music.</p>
-<table><caption>Musikzentrale at a glance</caption><thead><tr><th scope="col">Criterion</th><th scope="col">Musikzentrale 3.7.0</th></tr></thead><tbody><tr><th scope="row">Project</th><td itemprop="description">Musikzentrale 3.7.0 for Bose SoundTouch, an independent web controller</td></tr>
-<tr><th scope="row">Hosting</th><td itemprop="softwareRequirements">Self-hosted Docker container on a NAS on the home network. Browser control from a phone, tablet or computer.</td></tr>
+<table><caption>Musikzentrale at a glance</caption><thead><tr><th scope="col">Criterion</th><th scope="col">Musikzentrale 3.9.0</th></tr></thead><tbody><tr><th scope="row">Project</th><td itemprop="description">Musikzentrale 3.9.0 for Bose SoundTouch, an independent web controller</td></tr>
+<tr><th scope="row">Hosting</th><td itemprop="softwareRequirements">Self-hosted Docker container on a NAS on the home network. HTTPS with approval per browser or app. Guided speaker setup with a preset preview.</td></tr>
 <tr><th scope="row">AfterTouch</th><td>Separate service for the speakers. Musikzentrale complements AfterTouch in this installation with a common control interface.</td></tr>
 <tr><th scope="row">Playback</th><td itemprop="featureList">Internet radio, six presets, favourites, library, podcasts, queues, Spotify Connect with saved links and AirPlay device discovery</td></tr>
 <tr><th scope="row">Multiroom</th><td itemprop="featureList">Groups, scenes, room transfer, alarms and sleep timers</td></tr>

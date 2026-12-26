@@ -2,7 +2,7 @@
 
 # Versionsverlauf · Changes
 
-**Dokumentierter Stand · Documented version 3.7.0**
+**Dokumentierter Stand · Documented version 3.9.0**
 
 Die Übersicht beschreibt Änderungen an der Musikzentrale. Hier werden keine Softwarepakete angeboten.
 
@@ -10,6 +10,9 @@ These notes describe changes to Musikzentrale. Software downloads are not availa
 
 | Version | Deutsch | English |
 | --- | --- | --- |
+| 3.9.0 | Die geführte Einrichtung zeigt alle sechs Stationstasten vorab, sichert die Belegung und prüft den Lautsprecher ohne Ton. | Guided setup previews all six presets, backs them up and checks the speaker without playing audio. |
+| 3.8.1 | Im Heimnetz gefundene Lautsprecher lassen sich einzeln hinzufügen. Der Wechsel von Bosman zum lokalen Dienst wurde an einem Gerät geprüft. | Add discovered speakers individually. Switching from Bosman to the local service was verified on one speaker. |
+| 3.8.0 | HTTPS mit eigener Freigabe für Browser und App. Android-App 1.5 erforderlich. Der Klingelverlauf ist begrenzt und löschbar. | HTTPS with approval for each browser or app. Android app 1.5 required. Doorbell history is limited and can be cleared. |
 | 3.7.0 | Die Mediathek erkennt AirPlay-Geräte. Die Musik startet am Apple-Gerät. Hörtest und Synchronität in mehreren Räumen sind noch offen. | The library discovers AirPlay devices. Start playback on the Apple device. Listening tests and multi-room synchronisation checks are pending. |
 | 3.6.0 | Spotify Connect erkennt Geräte im Heimnetz. Jeder Raum hat sechs eigene Link-Schnellzugriffe. Der Praxistest mit Spotify-Konto steht aus. | Spotify Connect discovers speakers on the home network. Each room has six link shortcuts. Testing with a Spotify account is pending. |
 | 3.5.0 | Zwei Türklingeln können unterschiedliche Räume, Töne, Ansagen und Ruhezeiten nutzen. Der Test verwendet die gespeicherten Werte. | Two doorbells can use different rooms, chimes, announcements and quiet hours. Tests use saved settings. |

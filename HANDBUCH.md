@@ -6,6 +6,8 @@ Die Musikzentrale läuft lokal in einem Docker-Container auf einem Netzwerkspeic
 
 ## Den ersten Sender hören
 
+**Erster Zugriff** · Öffne die Musikzentrale im Heimnetz über HTTPS. Bei einer Zertifikatswarnung brich ab. Gib dem Browser oder der App einen Namen. Lass das Gerät von der Person freigeben, die die Anlage verwaltet. Für die Wiedergabe reicht die Musikfreigabe. **Auch private Funktionen erlauben** ist unter anderem für Durchsagen, Zeitpläne und Änderungen an den Stationstasten nötig. Unter **Geräte → Freigegebene Geräte** kann die Verwaltung einzelne Zugriffe entziehen. Für die Android-App ist das Update auf 1.5 erforderlich.
+
 1. Öffne die Musikzentrale im vertrauten Heimnetz und warte auf **Verbunden**.
 2. Tippe auf die Raumkarte deines Lautsprechers. Prüfe den Raumnamen im Player und stelle eine niedrige Lautstärke ein.
 3. Suche unter **Internetradio** nach einem Sender. Ein kurzer Tipp auf den Treffer startet die Wiedergabe.
@@ -79,7 +81,7 @@ Die Musik geht direkt an die Lautsprecher. Die Musikzentrale braucht dafür kein
 
 - **Klar · NAS ohne PC** ist bei neuen Ansagen vorausgewählt. Mit eingerichtetem Piper-Dienst erstellt die NAS aus deinem Text bis zu 22 Sekunden Sprache. Lass den Editor geöffnet, bis die Ansage fertig ist. Bis zu 25 eigene Ansagen stehen allen Nutzern der Anlage zur Verfügung.
 - Gespeicherte Ansagen behalten ihre Stimme. Zur Umstellung bearbeite die Ansage, wähle die neue Stimme und speichere erneut. **Gerätestimme · ohne PC** ist eine Alternative, wenn „Klar“ ausfällt. Nur **Hedda · Originalstimme** benötigt zum Erstellen den eingerichteten Windows-PC mit angemeldetem Benutzer.
-- **Hier anhören** spielt die Vorschau nur auf deinem Handy oder PC ab. **Ansage speichern** teilt die Ansage mit den Nutzern der Anlage. Verzichte auf vertrauliche Texte.
+- **Hier anhören** spielt die Vorschau nur auf deinem Handy oder PC ab. **Ansage speichern** macht die Ansage für alle mit privater Freigabe zugänglich. Verzichte auf vertrauliche Texte.
 - Wähle einzelne Lautsprecher mit laufendem Internetradio aus. Für ruhende Geräte aktiviere **Auch aus Standby wecken**. Prüfe die Lautstärke und starte die Durchsage mit **In … ansagen**.
 
 Gruppen, Stereopaare, stummgeschaltete Geräte und andere Quellen werden übersprungen. Die Räume können leicht zeitversetzt starten. Nach der Ansage versucht die Zentrale, das Radio wiederzugeben oder den vorherigen Standby wiederherzustellen. Prüfe bei einer Warnung Quelle und Lautstärke im jeweiligen Raum.
@@ -88,13 +90,21 @@ Gruppen, Stereopaare, stummgeschaltete Geräte und andere Quellen werden übersp
 
 Wähle zuerst **Speichern** und dann **Klingel testen**. Der Test kann in den ausgewählten Räumen hörbar sein. Er verwendet die gespeicherten Werte und beachtet die Ruhezeit. Bleibt es still, prüfe im **Klingelprotokoll**, ob die Klingel deaktiviert war, die Ruhezeit galt oder eine Wiederholung unterdrückt wurde. Die Rückkehr zu Radio und Standby wurde bei Testauslösungen bestätigt. Ein echter Tastendruck steht als Praxistest noch aus.
 
+**Klingelprotokoll** · Die Liste zeigt bis zu 40 Meldungen beider Türen aus den letzten sieben Tagen. Auch bei ausgeschalteter Ausgabe können Einträge entstehen. **Verlauf löschen** entfernt nach Bestätigung den Verlauf beider Türen. Einstellungen und frühere Sicherungen bleiben erhalten.
+
 **Leise einschalten** · Springt die Lautstärke eines leise eingestellten Lautsprechers beim Aufwachen auf 10 Prozent, versucht die Zentrale einmal, den vorherigen Pegel innerhalb der Raumgrenze wiederherzustellen. Manuelle Änderungen haben Vorrang. Bei Gruppen, Stummschaltung oder laufenden Durchsagen greift die Korrektur nicht ein.
 
 ## Automatik und Hilfe
 
 - **Zeiten** öffnet Wecker und Einschlaftimer. Die NAS führt Zeitpläne auch bei geschlossenem Browser aus.
 - **Profile** speichert Klangeinstellungen. Grenzen für die Lautstärke legst du getrennt unter **Automatik** fest.
-- **Ein Raum fehlt** · Unter **Geräte → Diagnose & Sicherungen → Netzwerk** zeigt Grün erfolgreiche Messungen, Orange mindestens einen Ausfall und Grau fehlende Daten. Mit **Geräte → Geräte suchen** kannst du erneut suchen.
+- **Ein Raum fehlt** · Unter **Geräte → Diagnose & Sicherungen → Netzwerk** zeigt Grün erfolgreiche Messungen, Orange mindestens einen Ausfall und Grau fehlende Daten. Mit **Geräte → Gerät hinzufügen → Im Heimnetz suchen** kannst du erneut suchen.
 - **Ein Titel fehlt** · Manche Sender liefern zeitweise keine aktuellen Titelinformationen. Prüfe, ob der Ton weiterläuft und ob ein anderer Sender Titel anzeigt.
+
+**Lautsprecher hinzufügen** · Löse den Lautsprecher zuerst aus einer Gruppe oder einem Stereopaar und schalte ihn dann in Standby. Öffne **Geräte → Gerät hinzufügen → Im Heimnetz suchen**. Die Suche allein ändert nichts am Lautsprecher. Du kannst ihn einfach aufnehmen oder mit Verwaltungsfreigabe **Gerät hinzufügen und vollständig einrichten** wählen.
+
+Prüfe in der Vorschau alle sechs Tasten. Du kannst die Sender prüfen und reparieren, die Belegung eines anderen Raums kopieren, eine gespeicherte Vorlage nutzen oder alle Plätze leeren. Auch freie Plätze können vorhandene Belegungen ersetzen. Bestätige erst nach der Prüfung. Die Zentrale sichert die Belegung. Ein Serverwechsel kann den Lautsprecher neu starten. Lass Strom und Netzwerk angeschlossen.
+
+**Ohne Ton prüfen** kontrolliert die Gerätemeldungen. Ob ein Sender spielt, zeigt erst eine Hörprobe. Die Einrichtung mit unveränderter Belegung wurde am Gerät geprüft. Kopieren, Vorlagen und Leeren wurden simuliert. Die automatische Übernahme neuer Räume in Alexa ist noch nicht bestätigt.
 
 [Änderungen und Ausblick](CHANGELOG.md) · [Frage stellen oder Fehler melden](FEEDBACK.md#deutsch)

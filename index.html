@@ -230,9 +230,10 @@ h3{margin:24px 0 10px;font-size:clamp(21px,1.8vw,26px);line-height:1.16;letter-s
 <div class="shots"><a class="view player" href="player.png"><img src="player.png" width="390" height="805" loading="lazy" alt="Player mit Lautstärke und Stationstasten"></a><a class="view group" href="group.png"><img src="group.png" width="390" height="805" loading="lazy" alt="Raumauswahl für eine Gruppe"></a><a class="view fullscreen" href="fullscreen.png"><img src="fullscreen.png" width="390" height="805" loading="lazy" alt="Vollbild mit Schallplatte"></a>
 <p>Beispieldaten · Bild zum Vergrößern antippen</p></div></div></section>
 <section id="guide" class="wrap manual">
-<div class="cap">Handbuch · 3.7.0</div><h2>Schritt für Schritt.</h2>
+<div class="cap">Handbuch · 3.9.0</div><h2>Schritt für Schritt.</h2>
 <p>Die Musikzentrale läuft lokal in einem Docker-Container auf einem Netzwerkspeicher (NAS). Du öffnest sie im Browser auf Handy, Tablet oder PC. Die NAS verwaltet Räume, Zeitpläne und Mediathek. In der beschriebenen Anlage übernimmt AfterTouch den lokalen SoundTouch-Dienst. Internetradio, neue Podcastfolgen, Amazon Music und Alexa benötigen Internet. Welche Funktionen verfügbar sind, hängt vom Modell und den eingerichteten Diensten ab.</p>
-<details open><summary><small>01</small>Den ersten Sender hören</summary><div class="body" id="radio-guide"><ol>
+<details open><summary><small>01</small>Den ersten Sender hören</summary><div class="body" id="radio-guide"><p><strong>Erster Zugriff</strong> · Öffne die Musikzentrale im Heimnetz über HTTPS. Bei einer Zertifikatswarnung brich ab. Gib dem Browser oder der App einen Namen. Lass das Gerät von der Person freigeben, die die Anlage verwaltet. Für die Wiedergabe reicht die Musikfreigabe. <strong>Auch private Funktionen erlauben</strong> ist unter anderem für Durchsagen, Zeitpläne und Änderungen an den Stationstasten nötig. Unter <strong>Geräte → Freigegebene Geräte</strong> kann die Verwaltung einzelne Zugriffe entziehen. Für die Android-App ist das Update auf 1.5 erforderlich.</p>
+<ol>
 <li>Öffne die Musikzentrale im vertrauten Heimnetz und warte auf <strong>Verbunden</strong>.</li>
 <li>Tippe auf die Raumkarte deines Lautsprechers. Prüfe den Raumnamen im Player und stelle eine niedrige Lautstärke ein.</li>
 <li>Suche unter <strong>Internetradio</strong> nach einem Sender. Ein kurzer Tipp auf den Treffer startet die Wiedergabe.</li>
@@ -308,32 +309,36 @@ h3{margin:24px 0 10px;font-size:clamp(21px,1.8vw,26px);line-height:1.16;letter-s
 <ul>
 <li><strong>Klar · NAS ohne PC</strong> ist bei neuen Ansagen vorausgewählt. Mit eingerichtetem Piper-Dienst erstellt die NAS aus deinem Text bis zu 22 Sekunden Sprache. Lass den Editor geöffnet, bis die Ansage fertig ist. Bis zu 25 eigene Ansagen stehen allen Nutzern der Anlage zur Verfügung.</li>
 <li>Gespeicherte Ansagen behalten ihre Stimme. Zur Umstellung bearbeite die Ansage, wähle die neue Stimme und speichere erneut. <strong>Gerätestimme · ohne PC</strong> ist eine Alternative, wenn „Klar“ ausfällt. Nur <strong>Hedda · Originalstimme</strong> benötigt zum Erstellen den eingerichteten Windows-PC mit angemeldetem Benutzer.</li>
-<li><strong>Hier anhören</strong> spielt die Vorschau nur auf deinem Handy oder PC ab. <strong>Ansage speichern</strong> teilt die Ansage mit den Nutzern der Anlage. Verzichte auf vertrauliche Texte.</li>
+<li><strong>Hier anhören</strong> spielt die Vorschau nur auf deinem Handy oder PC ab. <strong>Ansage speichern</strong> macht die Ansage für alle mit privater Freigabe zugänglich. Verzichte auf vertrauliche Texte.</li>
 <li>Wähle einzelne Lautsprecher mit laufendem Internetradio aus. Für ruhende Geräte aktiviere <strong>Auch aus Standby wecken</strong>. Prüfe die Lautstärke und starte die Durchsage mit <strong>In … ansagen</strong>.</li>
 </ul>
 <p>Gruppen, Stereopaare, stummgeschaltete Geräte und andere Quellen werden übersprungen. Die Räume können leicht zeitversetzt starten. Nach der Ansage versucht die Zentrale, das Radio wiederzugeben oder den vorherigen Standby wiederherzustellen. Prüfe bei einer Warnung Quelle und Lautstärke im jeweiligen Raum.</p>
 <p><strong>Türklingeln</strong> · Öffne <strong>Szenen → Türklingeln</strong> und wähle eine der beiden Klingeln. Lege für jede einzeln Räume, Lautstärke, Klingelton und Durchsage fest. Aktiviere <strong>Auch aus Standby wecken</strong> nur für eine Klingel, die ruhende Lautsprecher einschalten soll.</p>
 <p>Wähle zuerst <strong>Speichern</strong> und dann <strong>Klingel testen</strong>. Der Test kann in den ausgewählten Räumen hörbar sein. Er verwendet die gespeicherten Werte und beachtet die Ruhezeit. Bleibt es still, prüfe im <strong>Klingelprotokoll</strong>, ob die Klingel deaktiviert war, die Ruhezeit galt oder eine Wiederholung unterdrückt wurde. Die Rückkehr zu Radio und Standby wurde bei Testauslösungen bestätigt. Ein echter Tastendruck steht als Praxistest noch aus.</p>
+<p><strong>Klingelprotokoll</strong> · Die Liste zeigt bis zu 40 Meldungen beider Türen aus den letzten sieben Tagen. Auch bei ausgeschalteter Ausgabe können Einträge entstehen. <strong>Verlauf löschen</strong> entfernt nach Bestätigung den Verlauf beider Türen. Einstellungen und frühere Sicherungen bleiben erhalten.</p>
 <p><strong>Leise einschalten</strong> · Springt die Lautstärke eines leise eingestellten Lautsprechers beim Aufwachen auf 10 Prozent, versucht die Zentrale einmal, den vorherigen Pegel innerhalb der Raumgrenze wiederherzustellen. Manuelle Änderungen haben Vorrang. Bei Gruppen, Stummschaltung oder laufenden Durchsagen greift die Korrektur nicht ein.</p>
 </div></details>
 <details><summary><small>08</small>Automatik und Hilfe</summary><div class="body" id="timers"><ul>
 <li><strong>Zeiten</strong> öffnet Wecker und Einschlaftimer. Die NAS führt Zeitpläne auch bei geschlossenem Browser aus.</li>
 <li><strong>Profile</strong> speichert Klangeinstellungen. Grenzen für die Lautstärke legst du getrennt unter <strong>Automatik</strong> fest.</li>
-<li><strong>Ein Raum fehlt</strong> · Unter <strong>Geräte → Diagnose &amp; Sicherungen → Netzwerk</strong> zeigt Grün erfolgreiche Messungen, Orange mindestens einen Ausfall und Grau fehlende Daten. Mit <strong>Geräte → Geräte suchen</strong> kannst du erneut suchen.</li>
+<li><strong>Ein Raum fehlt</strong> · Unter <strong>Geräte → Diagnose &amp; Sicherungen → Netzwerk</strong> zeigt Grün erfolgreiche Messungen, Orange mindestens einen Ausfall und Grau fehlende Daten. Mit <strong>Geräte → Gerät hinzufügen → Im Heimnetz suchen</strong> kannst du erneut suchen.</li>
 <li><strong>Ein Titel fehlt</strong> · Manche Sender liefern zeitweise keine aktuellen Titelinformationen. Prüfe, ob der Ton weiterläuft und ob ein anderer Sender Titel anzeigt.</li>
 </ul>
+<p><strong>Lautsprecher hinzufügen</strong> · Löse den Lautsprecher zuerst aus einer Gruppe oder einem Stereopaar und schalte ihn dann in Standby. Öffne <strong>Geräte → Gerät hinzufügen → Im Heimnetz suchen</strong>. Die Suche allein ändert nichts am Lautsprecher. Du kannst ihn einfach aufnehmen oder mit Verwaltungsfreigabe <strong>Gerät hinzufügen und vollständig einrichten</strong> wählen.</p>
+<p>Prüfe in der Vorschau alle sechs Tasten. Du kannst die Sender prüfen und reparieren, die Belegung eines anderen Raums kopieren, eine gespeicherte Vorlage nutzen oder alle Plätze leeren. Auch freie Plätze können vorhandene Belegungen ersetzen. Bestätige erst nach der Prüfung. Die Zentrale sichert die Belegung. Ein Serverwechsel kann den Lautsprecher neu starten. Lass Strom und Netzwerk angeschlossen.</p>
+<p><strong>Ohne Ton prüfen</strong> kontrolliert die Gerätemeldungen. Ob ein Sender spielt, zeigt erst eine Hörprobe. Die Einrichtung mit unveränderter Belegung wurde am Gerät geprüft. Kopieren, Vorlagen und Leeren wurden simuliert. Die automatische Übernahme neuer Räume in Alexa ist noch nicht bestätigt.</p>
 </div></details>
 <a class="more" href="https://github.com/Smogo85/Musikzentrale-Docs/blob/main/CHANGELOG.md">Versionsverlauf und Ausblick<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18 18 6M6 6h12v12"/></svg></a></section>
 <section id="profile" itemscope itemtype="https://schema.org/SoftwareApplication"><div class="wrap manual">
 <meta itemprop="name" content="Musikzentrale">
 <meta itemprop="applicationCategory" content="MultimediaApplication">
-<meta itemprop="softwareVersion" content="3.7.0">
+<meta itemprop="softwareVersion" content="3.9.0">
 <meta itemprop="url" content="https://smogo85.github.io/Musikzentrale-Docs/">
-<div class="cap">Projektprofil · 3.7.0</div>
+<div class="cap">Projektprofil · 3.9.0</div>
 <h2>Lokal in Docker.</h2>
 <p>Die Musikzentrale läuft auf der NAS im Heimnetz. Sie bündelt die tägliche Bedienung im Browser. In dieser Installation übernimmt AfterTouch den lokalen Dienst für die Lautsprecher, Sonn verbindet die Musiksuche mit Amazon Music.</p>
-<table><caption>Musikzentrale im Vergleich</caption><thead><tr><th scope="col">Kriterium</th><th scope="col">Musikzentrale 3.7.0</th></tr></thead><tbody><tr><th scope="row">Projekt</th><td itemprop="description">Musikzentrale 3.7.0 für Bose SoundTouch, unabhängige Weboberfläche zur Musiksteuerung</td></tr>
-<tr><th scope="row">Betrieb</th><td itemprop="softwareRequirements">Lokaler Docker-Container auf einer NAS im Heimnetz. Bedienung im Browser auf Handy, Tablet oder PC.</td></tr>
+<table><caption>Musikzentrale im Vergleich</caption><thead><tr><th scope="col">Kriterium</th><th scope="col">Musikzentrale 3.9.0</th></tr></thead><tbody><tr><th scope="row">Projekt</th><td itemprop="description">Musikzentrale 3.9.0 für Bose SoundTouch, unabhängige Weboberfläche zur Musiksteuerung</td></tr>
+<tr><th scope="row">Betrieb</th><td itemprop="softwareRequirements">Lokaler Docker-Container auf einer NAS im Heimnetz. HTTPS mit Freigabe je Browser oder App. Geführte Lautsprechereinrichtung mit Preset-Vorschau.</td></tr>
 <tr><th scope="row">AfterTouch</th><td>Separater Dienst für die Lautsprecher. Die Musikzentrale ergänzt AfterTouch in dieser Installation um die gemeinsame Bedienung.</td></tr>
 <tr><th scope="row">Audio</th><td itemprop="featureList">Internetradio, sechs Stationstasten, Favoriten, Mediathek, Podcasts, Warteschlangen, Spotify Connect mit Link-Favoriten und AirPlay-Gerätesuche</td></tr>
 <tr><th scope="row">Räume</th><td itemprop="featureList">Gruppen, Szenen, Raumwechsel, Wecker und Einschlaftimer</td></tr>

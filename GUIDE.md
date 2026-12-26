@@ -8,6 +8,8 @@ The screenshots show the German interface. This guide keeps the German button la
 
 ## Play your first station
 
+**First connection** · Open Musikzentrale over HTTPS on your home network. Stop if a certificate warning appears. Name the browser or app and ask the person managing the system to approve it. Music access is enough for playback. **Auch private Funktionen erlauben** (allow private features too) is needed for announcements, schedules and changing presets, among other tasks. The administrator can revoke individual approvals under **Geräte → Freigegebene Geräte** (devices → approved devices). The Android app requires an update to 1.5.
+
 1. Open Musikzentrale on your trusted home network. Wait for **Verbunden** (connected).
 2. Select the speaker's room card. Check the room name in the player and start with the volume low.
 3. Find a station under **Internetradio**. Tap the result once to play it.
@@ -81,7 +83,7 @@ Open **Szenen → Durchsage an Räume** or **Gruppe → Durchsage an Räume**. C
 
 - **Klar · NAS ohne PC** is the default for new messages. With Piper set up, the NAS generates up to 22 seconds of speech. Leave the editor open until the message is ready. Everyone using the system can access up to 25 custom announcements.
 - Saved announcements keep their voice. To change it, edit the message, select a new voice and save again. **Gerätestimme · ohne PC** is an alternative if Klar is unavailable. Only **Hedda · Originalstimme** requires a configured Windows PC with a signed-in user to generate speech.
-- **Hier anhören** previews the message only on your phone or computer. **Ansage speichern** saves it for everyone using the system. Keep private details out of announcements.
+- **Hier anhören** previews the message only on your phone or computer. **Ansage speichern** saves it for users with private access. Keep private details out of announcements.
 - Select individual speakers playing internet radio. To include speakers in standby, enable **Auch aus Standby wecken**. Check the volume and select **In … ansagen** to play the message.
 
 Groups, stereo pairs, muted speakers and other sources are skipped. Rooms may start slightly apart. Afterwards, Musikzentrale tries to resume live radio or restore standby. If you see a warning, check the source and volume in that room.
@@ -90,13 +92,21 @@ Groups, stereo pairs, muted speakers and other sources are skipped. Rooms may st
 
 Select **Speichern** (save) before **Klingel testen** (test doorbell). The test can play through the selected speakers. It uses saved settings and respects quiet hours. If you hear nothing, check **Klingelprotokoll** (doorbell log) to see if the doorbell was disabled, quiet hours were active or a repeat was suppressed. Tests confirmed a return to radio playback and standby. A physical button press still needs testing.
 
+**Klingelprotokoll** (doorbell history) shows up to 40 events from both doors over the past seven days. Events can still be recorded when sound is disabled. After confirmation, **Verlauf löschen** (clear history) removes the history for both doors. Settings and older backups are preserved.
+
 **Quiet startup** · If a quiet speaker jumps up to 10 percent on waking, Musikzentrale tries once to restore the previous volume within the room limit. Manual changes take priority. The adjustment skips groups, muted speakers and active announcements.
 
 ## Schedules and troubleshooting
 
 - **Zeiten** opens alarms and sleep timers. The NAS runs schedules even when the browser is closed.
 - **Profile** saves sound settings. Set volume limits separately under **Automatik**.
-- **Missing room** · Go to **Geräte → Diagnose & Sicherungen → Netzwerk**. Green indicates successful checks, orange means at least one check failed and grey means no data. Select **Geräte → Geräte suchen** to search again.
+- **Missing room** · Go to **Geräte → Diagnose & Sicherungen → Netzwerk**. Green indicates successful checks, orange means at least one check failed and grey means no data. Select **Geräte → Gerät hinzufügen → Im Heimnetz suchen** to search again.
 - **Missing track title** · Stations sometimes stop supplying current track details. Check whether audio continues and whether another station displays titles.
+
+**Add a speaker** · Remove the speaker from any group or stereo pair, then put it in standby. Open **Geräte → Gerät hinzufügen → Im Heimnetz suchen** (devices → add device → search the home network). Scanning leaves the speaker unchanged. You can simply add it or, with administrator approval, choose **Gerät hinzufügen und vollständig einrichten** (add device and complete setup).
+
+Review all six buttons in the preview. You can check and repair station presets, copy another room’s presets, apply a saved template or clear all slots. Empty slots can replace existing presets too. Confirm only after reviewing the changes. Musikzentrale backs up the presets. Switching servers may restart the speaker. Leave power and network connected.
+
+**Ohne Ton prüfen** (check without audio) checks what the device reports. Play a station to find out whether its stream works. Setup with unchanged presets was verified on a speaker. Copying, applying templates and clearing slots were tested in simulation. Automatic discovery of new rooms in Alexa remains unconfirmed.
 
 [Changes and roadmap](CHANGELOG.md) · [Ask a question or report a problem](FEEDBACK.md#english)
