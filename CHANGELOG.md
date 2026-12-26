@@ -2,7 +2,7 @@
 
 # Versionsverlauf · Changes
 
-**Dokumentierter Stand · Documented version 4.0.8**
+**Dokumentierter Stand · Documented version 4.1.1**
 
 Die Übersicht beschreibt Änderungen an der Musikzentrale. Hier werden keine Softwarepakete angeboten.
 
@@ -10,6 +10,8 @@ These notes describe changes to Musikzentrale. Software downloads are not availa
 
 | Version | Deutsch | English |
 | --- | --- | --- |
+| 4.1.1 | Betriebsprotokoll, alternative Radiostreams bei Ausfällen, lokale Android-Meldungen und geplante Updates im Standby. | Event log, alternative streams during radio outages, local Android alerts and scheduled updates in standby. |
+| 4.1.0 | Mein Zuhause mit Grundriss, Empfehlungen und gemerkten Radiotiteln sowie ein Widget ab Android-App 4.1. | Mein Zuhause adds a floor plan, recommendations and bookmarked radio tracks. Android app 4.1 adds a home screen widget. |
 | 4.0.8 | 18 zusätzliche Favoriten pro Raum, Kopieren zwischen Räumen, Sperren und Suchvorschläge während der Eingabe am Handy. | 18 extra favourites per room, copying between rooms, slot locks and search suggestions while typing on a phone. |
 | 4.0.7 | Radio- und Amazon-Music-Treffer auf Tasten ziehen, am Handy sortieren und Änderungen zwölf Sekunden lang rückgängig machen. | Drag radio stations and Amazon Music results onto presets, reorder them on a phone and undo changes within twelve seconds. |
 | 4.0.6 | Stationstasten am PC mit Maus oder Tastatur sortieren. | Reorder presets on a computer with a mouse or keyboard. |

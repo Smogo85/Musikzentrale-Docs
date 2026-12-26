@@ -14,7 +14,7 @@ The screenshots show the German interface. This guide keeps the German button la
 
 **New household** · Use the separate Windows setup wizard only for a first installation. The introduction is available in German and English. The main interface is in German.
 
-**Pair Android app 4.0** · This update is optional. Install it over the existing app. Upgrading from 1.5 also requires a one-time scan.
+**Pair Android app 4.1.1** · This update is optional. Install it over the existing app. Upgrading from 1.5 also requires a one-time scan.
 
 1. On a PC on your home network, open **Geräte → Mobilgerät hinzufügen** (devices → add mobile device). Use the phone camera to scan the download code under **Android-App installieren**. Only use an installer you trust.
 2. Name the phone. **Nur Musik** (music only) is enough for playback. **Private Funktionen** (private features) adds announcements, doorbell history and schedules. Choose **Verwaltung** (administration) only on your own phone with a screen lock. Anyone holding that unlocked, QR-paired phone can approve other devices without re-entering the code. **Anzeige übernehmen** (copy display settings) is off by default. It copies your room, theme and full-screen view once. Existing settings for the same system take priority.
@@ -31,6 +31,14 @@ The screenshots show the German interface. This guide keeps the German button la
 2. Select the speaker's room card. Check the room name in the player and start with the volume low.
 3. Find a station under **Internetradio**. Tap the result once to play it.
 4. Use **Klang** for sound settings. The icon to its right opens the full-screen player.
+
+**Mein Zuhause** (my home) · Tap the greeting or room name between the player and presets. **Für dich** (for you) suggests items for the room and time of day. With no listening history, it starts with the Bose buttons. **Im Haus** (around the house) lists rooms playing audio first. Tap a room to open its player.
+
+**Grundriss** (floor plan) · Select **Anordnen** (arrange) to move speakers. Use **Eigenes Bild** (custom image) to select a PNG, JPG or WebP file up to 10 MB. The image and positions stay in this browser or app and are excluded from NAS backups. **Raster** (grid) resets positions. **Bild entfernen** (remove image) deletes the local copy. Select **Fertig** (done) to finish.
+
+**Move playback** · Swipe from the playing room to the destination on the floor plan or select **Mitnehmen**. Check the room and volume before confirming. For internet radio with a known station ID and tracks from the NAS library, the destination speaker must be ungrouped, in standby, unmuted and set above zero volume. A track may restart from the beginning.
+
+**Android widget** · Install the optional update from **Updates** over the existing app and open it once. Press and hold an empty area on the Android home screen and choose **Widgets → Musikzentrale → Mein Zuhause**. Tap the room name to cycle through reachable rooms. **−** and **+** adjust volume in steps of five. Tap the circular arrow to refresh. Anyone who can see your home screen may see room names and track titles.
 
 **Favourites** · Tap the star to add the station to shared favourites.
 
@@ -54,7 +62,7 @@ The screenshots show the German interface. This guide keeps the German button la
 
 ## Track display and history
 
-**What’s playing?** For supported radio stations, **Läuft jetzt** (now playing) shows the artist, track and artwork when available. Open **Verlauf** (history) for up to ten previous tracks from the station. Tap the magnifying glass beside a song to look it up on Amazon Music. The radio keeps playing while you search.
+**What’s playing?** For supported radio stations, **Läuft jetzt** (now playing) shows the artist, track and artwork when available. Open **Verlauf** (history) for up to ten previous tracks from the station. Tap the magnifying glass beside a song to look it up on Amazon Music. The radio keeps playing while you search. Tap the star on an identified track or in the history. Open **Mein Zuhause → Radio-Titel** to find your bookmarks and use the magnifying glass to search by title and artist.
 
 **On the speaker itself** · Select a single SoundTouch speaker with a display. Start a supported station from **Internetradio** or a preset configured for track information. The speaker can show **artist – track** below the station name again. Check **Gerätedisplay** to see whether the speaker has confirmed the text or a track change.
 
@@ -135,6 +143,12 @@ Select **Speichern** (save) before **Klingel testen** (test doorbell). The test 
 - **Profile** saves sound settings. Set volume limits separately under **Automatik**.
 - **Missing room** · Go to **Geräte → Diagnose & Sicherungen → Netzwerk**. Green indicates successful checks, orange means at least one check failed and grey means no data. Select **Geräte → Gerät hinzufügen → Im Heimnetz suchen** to search again.
 - **Missing track title** · Stations sometimes stop supplying current track details. Check whether audio continues and whether another station displays titles.
+
+**Check for problems** · With private features or administrator access, open **Geräte → Diagnose & Sicherungen → Betrieb** (devices → diagnostics and backups → operations). **Störungen** shows warnings. **Alle** includes retries and recovery. If radio playback drops out, the system tries to reconnect. For some stations in a single room, it can try another stream for the same programme. Speaker presets stay unchanged.
+
+**Android alerts** · In app 4.1.1, open **Betrieb**, select **Meldungen auf diesem Handy einrichten** (set up alerts on this phone) and allow notifications. This optional connection needs a reachable NAS and uses no external push service. It consumes battery power. Android may delay alerts in battery saver mode. Select **Beenden** (stop) in the persistent notification to switch alerts off.
+
+**Update im Standby** (update in standby) · Under **Betrieb**, administrators can schedule an available package for a specific time in Berlin. Starting then, the system checks for 30 minutes whether all visible managed speakers report standby. The update requires a successful backup and a final check. If no suitable window opens, the request expires. Select **Planung aufheben** to cancel. Future packages need separate approval.
 
 **Add a speaker** · Remove the speaker from any group or stereo pair, then put it in standby. Open **Geräte → Gerät hinzufügen → Im Heimnetz suchen** (devices → add device → search the home network). Scanning leaves the speaker unchanged. You can simply add it or, with administrator approval, choose **Gerät hinzufügen und vollständig einrichten** (add device and complete setup).
 

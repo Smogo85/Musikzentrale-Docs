@@ -12,7 +12,7 @@ Die Musikzentrale läuft lokal in einem Docker-Container auf einem Netzwerkspeic
 
 **Neuer Haushalt** · Der separate Windows-Assistent ist nur für die Erstinstallation vorgesehen. Die Einführung ist auf Deutsch und Englisch verfügbar, die Bedienoberfläche auf Deutsch.
 
-**Android-App 4.0 koppeln** · Das Update ist freiwillig. Installiere es über die vorhandene App. Auch beim Wechsel von 1.5 ist ein einmaliger Scan nötig.
+**Android-App 4.1.1 koppeln** · Das Update ist freiwillig. Installiere es über die vorhandene App. Auch beim Wechsel von 1.5 ist ein einmaliger Scan nötig.
 
 1. Öffne am PC im eigenen Heimnetz **Geräte → Mobilgerät hinzufügen**. Der Code unter **Android-App installieren** dient dem Download mit der Handykamera. Verwende nur eine vertrauenswürdige Installationsdatei.
 2. Gib dem Handy einen Namen. **Nur Musik** reicht für die Wiedergabe. **Private Funktionen** erlaubt zusätzlich Ansagen, Klingelverlauf und Zeitpläne. Wähle **Verwaltung** nur auf einem eigenen Handy mit Bildschirmsperre. Wer das per QR-Code gekoppelte Handy im entsperrten Zustand nutzt, kann weitere Geräte ohne erneute Codeeingabe freigeben. **Anzeige übernehmen** ist standardmäßig aus. Auf Wunsch kopierst du Raumwahl, Design und Vollbildansicht einmalig. Bereits gespeicherte Einstellungen für dieselbe Anlage haben Vorrang.
@@ -29,6 +29,14 @@ Die Musikzentrale läuft lokal in einem Docker-Container auf einem Netzwerkspeic
 2. Tippe auf die Raumkarte deines Lautsprechers. Prüfe den Raumnamen im Player und stelle eine niedrige Lautstärke ein.
 3. Suche unter **Internetradio** nach einem Sender. Ein kurzer Tipp auf den Treffer startet die Wiedergabe.
 4. Über **Klang** erreichst du die Einstellungen für den Lautsprecher. Das Symbol rechts daneben öffnet das Vollbild.
+
+**Mein Zuhause** · Tippe zwischen Player und Presets auf die Begrüßung oder den Raumnamen. Unter **Für dich** findest du Vorschläge passend zu Raum und Tageszeit. Ohne Verlauf dienen die Bose-Tasten als Ausgangspunkt. **Im Haus** zeigt spielende Räume zuerst. Tippe auf einen Raum, um seinen Player zu öffnen.
+
+**Grundriss** · Verschiebe die Lautsprecher unter **Anordnen**. Mit **Eigenes Bild** kannst du eine PNG-, JPG- oder WebP-Datei bis 10 MB auswählen. Bild und Positionen werden nur in diesem Browser oder dieser App gespeichert. Die NAS-Sicherung enthält sie nicht. **Raster** setzt die Positionen zurück. **Bild entfernen** löscht die lokale Bildkopie. Schließe mit **Fertig** ab.
+
+**Musik mitnehmen** · Wische auf dem Grundriss vom spielenden Raum zum Ziel oder wähle **Mitnehmen**. Prüfe vor dem Bestätigen Raum und Lautstärke. Das funktioniert mit Internetradio bei bekannter Senderkennung und mit Musik aus der NAS-Mediathek. Wähle einen einzelnen Lautsprecher im Standby. Er muss ungestummt und lauter als null eingestellt sein. Ein Titel kann im Ziel von vorn beginnen.
+
+**Android-Widget** · Installiere das freiwillige Update unter **Updates** über die vorhandene App und öffne sie einmal. Halte auf dem Android-Startbildschirm eine freie Stelle gedrückt und wähle **Widgets → Musikzentrale → Mein Zuhause**. Der Raumname wechselt zum nächsten erreichbaren Raum. Mit **−** und **+** regelst du die Lautstärke in Fünferschritten. Der Kreispfeil aktualisiert die Anzeige. Bedenke, dass andere auf dem Startbildschirm Raumnamen und Titel sehen können.
 
 **Favoriten** · Der Stern fügt den Sender zu den gemeinsamen Favoriten hinzu.
 
@@ -52,7 +60,7 @@ Die Musikzentrale läuft lokal in einem Docker-Container auf einem Netzwerkspeic
 
 ## Titelanzeige und Verlauf
 
-**Welches Lied läuft gerade?** Bei unterstützten Radiosendern zeigt **Läuft jetzt** Interpret, Titel und, falls verfügbar, das Cover. Unter **Verlauf** findest du bis zu zehn vorherige Titel des Senders. Tippe auf die Lupe neben einem Lied, um es in Amazon Music zu suchen. Das Radio läuft während der Suche weiter.
+**Welches Lied läuft gerade?** Bei unterstützten Radiosendern zeigt **Läuft jetzt** Interpret, Titel und, falls verfügbar, das Cover. Unter **Verlauf** findest du bis zu zehn vorherige Titel des Senders. Tippe auf die Lupe neben einem Lied, um es in Amazon Music zu suchen. Das Radio läuft während der Suche weiter. Tippe beim erkannten Titel oder im Verlauf auf den Stern. Unter **Mein Zuhause → Radio-Titel** findest du deine Merkliste und kannst mit der Lupe nach Titel und Interpret suchen.
 
 **Direkt am Lautsprecher** · Wähle einen einzelnen SoundTouch mit Display und starte einen unterstützten Sender über **Internetradio** oder eine passend eingerichtete Stationstaste. Unter dem Sendernamen kann wieder **Interpret – Titel** erscheinen. Die Zeile **Gerätedisplay** zeigt, ob der Lautsprecher den Text oder einen Titelwechsel bestätigt hat.
 
@@ -133,6 +141,12 @@ Wähle zuerst **Speichern** und dann **Klingel testen**. Der Test kann in den au
 - **Profile** speichert Klangeinstellungen. Grenzen für die Lautstärke legst du getrennt unter **Automatik** fest.
 - **Ein Raum fehlt** · Unter **Geräte → Diagnose & Sicherungen → Netzwerk** zeigt Grün erfolgreiche Messungen, Orange mindestens einen Ausfall und Grau fehlende Daten. Mit **Geräte → Gerät hinzufügen → Im Heimnetz suchen** kannst du erneut suchen.
 - **Ein Titel fehlt** · Manche Sender liefern zeitweise keine aktuellen Titelinformationen. Prüfe, ob der Ton weiterläuft und ob ein anderer Sender Titel anzeigt.
+
+**Störungen prüfen** · Öffne mit privaten Funktionen oder Verwaltungsrechten **Geräte → Diagnose & Sicherungen → Betrieb**. **Störungen** zeigt Warnungen, **Alle** auch erneute Startversuche und die Rückkehr zum Normalbetrieb. Bei einem Radioabbruch versucht die Zentrale, die Verbindung wiederherzustellen. Bei einigen Sendern kann sie in einem Einzelraum einen anderen Übertragungsweg für dasselbe Programm nutzen. Die Stationstasten bleiben unverändert.
+
+**Android-Meldungen** · Wähle in der App 4.1.1 unter **Betrieb** die Option **Meldungen auf diesem Handy einrichten** und erlaube Benachrichtigungen. Die freiwillige Verbindung braucht eine erreichbare NAS und arbeitet ohne externen Push-Dienst. Sie verbraucht Akku. Android kann Meldungen im Energiesparmodus verzögern. Über **Beenden** im dauerhaften Hinweis schaltest du sie aus.
+
+**Update im Standby** · Mit Verwaltungsrechten kannst du unter **Betrieb** ein bereitgestelltes Paket für eine Uhrzeit in Berlin einplanen. Die Zentrale prüft ab dann 30 Minuten lang, ob alle sichtbaren verwalteten Lautsprecher Standby melden. Sie startet das Update erst nach erfolgreicher Sicherung und erneuter Prüfung. Fehlt ein geeignetes Zeitfenster, verfällt der Auftrag. **Planung aufheben** bricht die Planung ab. Spätere Pakete brauchen eine eigene Freigabe.
 
 **Lautsprecher hinzufügen** · Löse den Lautsprecher zuerst aus einer Gruppe oder einem Stereopaar und schalte ihn dann in Standby. Öffne **Geräte → Gerät hinzufügen → Im Heimnetz suchen**. Die Suche allein ändert nichts am Lautsprecher. Du kannst ihn einfach aufnehmen oder mit Verwaltungsfreigabe **Gerät hinzufügen und vollständig einrichten** wählen.
 
