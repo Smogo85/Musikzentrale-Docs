@@ -230,7 +230,7 @@ h3{margin:24px 0 10px;font-size:clamp(21px,1.8vw,26px);line-height:1.16;letter-s
 <div class="shots"><a class="view player" href="player.png"><img src="player.png" width="390" height="805" loading="lazy" alt="Player with volume and station presets"></a><a class="view group" href="group.png"><img src="group.png" width="390" height="805" loading="lazy" alt="Room selection for a speaker group"></a><a class="view fullscreen" href="fullscreen.png"><img src="fullscreen.png" width="390" height="805" loading="lazy" alt="Full-screen record player view"></a>
 <p>Demo data · Tap the image to enlarge</p></div></div></section>
 <section id="guide" class="wrap manual">
-<div class="cap">User guide · 4.0.2</div><h2>Step by step.</h2>
+<div class="cap">User guide · 4.0.7</div><h2>Step by step.</h2>
 <p>Musikzentrale runs locally in a Docker container on a network-attached storage device (NAS). Open it in a browser on a phone, tablet or computer. The NAS manages rooms, schedules and the media library. AfterTouch provides the local SoundTouch service in this setup. Internet radio, new podcast episodes, Amazon Music and Alexa need internet access. Available features depend on the speaker model and configured services.
 
 The screenshots show the German interface. This guide keeps the German button labels so you can find them on screen.</p>
@@ -240,10 +240,12 @@ The screenshots show the German interface. This guide keeps the German button la
 <p><strong>Pair Android app 4.0</strong> · This update is optional. Install it over the existing app. Upgrading from 1.5 also requires a one-time scan.</p>
 <ol>
 <li>On a PC on your home network, open <strong>Geräte → Mobilgerät hinzufügen</strong> (devices → add mobile device). Use the phone camera to scan the download code under <strong>Android-App installieren</strong>. Only use an installer you trust.</li>
-<li>Name the phone. <strong>Nur Musik</strong> (music only) is enough for playback. <strong>Private Funktionen</strong> (private features) adds announcements, doorbell history and schedules. Reserve <strong>Verwaltung</strong> (administration) for the person managing the system.</li>
+<li>Name the phone. <strong>Nur Musik</strong> (music only) is enough for playback. <strong>Private Funktionen</strong> (private features) adds announcements, doorbell history and schedules. Choose <strong>Verwaltung</strong> (administration) only on your own phone with a screen lock. Anyone holding that unlocked, QR-paired phone can approve other devices without re-entering the code. <strong>Anzeige übernehmen</strong> (copy display settings) is off by default. It copies your room, theme and full-screen view once. Existing settings for the same system take priority.</li>
 <li>Select <strong>Verbindungscode erstellen</strong> (create pairing code) and leave the dialog open. In the app, select <strong>QR-Code scannen</strong> to scan this second code. It works once and expires after five minutes. Keep it private.</li>
 <li>Select <strong>Fertig</strong> (done) on the PC. As of 4.0.2, this opens <strong>Geräte → Gekoppelte Geräte</strong> (devices → paired devices). The list shows approved phones and browsers, even when offline. If you lose a phone, select <strong>Freigabe entziehen</strong> (revoke access) for that entry.</li>
 </ol>
+<p><strong>Check access</strong> · <strong>Online</strong> means the app or browser contacted the system in the last 50 seconds. A phone can still be on Wi-Fi but appear <strong>Offline</strong> when the app is in the background. <strong>Zuletzt verbunden</strong> shows the last contact.</p>
+<p><strong>Change permissions</strong> · From an administrator device, open <strong>Geräte → Gekoppelte Geräte</strong>, select the entry and choose <strong>Bearbeiten</strong> (edit). Change the name or role, select <strong>Speichern</strong> (save) and confirm any role change. Pairing and the expiry date stay the same. To change your own role, use a second administrator device.</p>
 <p><strong>Start the radio</strong></p>
 <ol>
 <li>Open Musikzentrale on your trusted home network. Wait for <strong>Verbunden</strong> (connected).</li>
@@ -251,7 +253,10 @@ The screenshots show the German interface. This guide keeps the German button la
 <li>Find a station under <strong>Internetradio</strong>. Tap the result once to play it.</li>
 <li>Use <strong>Klang</strong> for sound settings. The icon to its right opens the full-screen player.</li>
 </ol>
-<p><strong>Save a station</strong> · Tap the star to add the station to shared favourites. To assign it to one of the selected speaker&#39;s six preset buttons, press and hold the search result or right-click it on a computer. Check the current assignment before choosing <strong>Speichern</strong> (save) or <strong>Ersetzen</strong> (replace).</p>
+<p><strong>Favourites</strong> · Tap the star to add the station to shared favourites.</p>
+<p><strong>Assign a station or track</strong> · Select the room first. In Musikzentrale, drag a radio station or Amazon Music result by the dotted handle next to the play button onto one of the six presets. If the presets are off screen, a bar with all six slots appears. Tap the handle to choose a slot manually. An empty slot fills immediately. The app asks before replacing an entry or moving a track that is already saved.</p>
+<p><strong>Reorder presets</strong> · On a phone, briefly hold a filled preset and drag it to the target. On a computer, drag with the mouse or focus a preset and press <strong>Alt + Left/Right Arrow</strong>. Two filled slots swap contents. Moving to an empty slot frees the original one. Release outside the presets to cancel.</p>
+<p><strong>Rückgängig</strong> (undo) is available for twelve seconds after saving or reordering. If someone else has changed the presets since then, the newer assignment stays in place. Changes require private features or administrator access and affect everyone using that speaker. Check any schedules that refer to a preset number afterwards.</p>
 <p><strong>Full-screen controls</strong> · Swipe the station name to switch stations. Hold an arrow to preview a station before switching. Swiping the cover changes only the view. The room selector shows the source and volume. The sleep timer shows how much time is left.</p>
 </div></details>
 <details><summary><small>02</small>Track display and history</summary><div class="body" id="display"><p><strong>What’s playing?</strong> For supported radio stations, <strong>Läuft jetzt</strong> (now playing) shows the artist, track and artwork when available. Open <strong>Verlauf</strong> (history) for up to ten previous tracks from the station. Tap the magnifying glass beside a song to look it up on Amazon Music. The radio keeps playing while you search.</p>
@@ -260,7 +265,7 @@ The screenshots show the German interface. This guide keeps the German button la
 </div></details>
 <details><summary><small>03</small>Amazon Music</summary><div class="body" id="amazon"><p><strong>From radio to a specific song</strong> · Select Amazon Music under <strong>Läuft jetzt</strong> or tap the magnifying glass in <strong>Verlauf</strong>. The search already includes the artist and track. Check the selected room and tap a result to request playback.</p>
 <p><strong>Search by name</strong> · Type at least two characters and pause for up to eight suggestions with artwork. Only <strong>Suchen</strong> (search) or the Enter key updates the results shared in Sonn. <strong>Aktualisieren</strong> reloads that list.</p>
-<p><strong>Save a track for later</strong> · Press and hold a result and check the existing assignment before saving the track to one of six preset buttons. For albums and playlists, choose <strong>In Sonn öffnen</strong> (open in Sonn).</p>
+<p><strong>Save a track for later</strong> · Drag a result onto a preset by its dotted handle. Tap the handle if you prefer to select a slot from a list. For albums and playlists, choose <strong>In Sonn öffnen</strong> (open in Sonn).</p>
 <p>The experimental integration requires a configured Sonn connection and an Amazon Music account with access to the track. A preset stores a reference to the track, not a copy of the music.</p>
 </div></details>
 <details><summary><small>04</small>Alexa</summary><div class="body" id="alexa"><p><strong>How loud is it?</strong> A separately configured German Alexa skill can read and change the volume of an active speaker. Open the skill and name the room you want to control.</p>
@@ -325,7 +330,7 @@ The screenshots show the German interface. This guide keeps the German button la
 <li>Select individual speakers playing internet radio. To include speakers in standby, enable <strong>Auch aus Standby wecken</strong>. Check the volume and select <strong>In … ansagen</strong> to play the message.</li>
 </ul>
 <p>Groups, stereo pairs, muted speakers and other sources are skipped. Rooms may start slightly apart. Afterwards, Musikzentrale tries to resume live radio or restore standby. If you see a warning, check the source and volume in that room.</p>
-<p><strong>Doorbells</strong> · Open <strong>Szenen → Türklingeln</strong> (scenes → doorbells) and choose one of the two doorbells. Set the rooms, volume, chime and announcement separately for each. As of 4.0.1, <strong>Klingellautstärke</strong> (doorbell volume) ranges from 1 to 45% and applies to all rooms selected for that door. Lower room limits take priority. Regular announcements remain capped at 30%. Enable <strong>Auch aus Standby wecken</strong> only if you want that doorbell to wake sleeping speakers.</p>
+<p><strong>Doorbells</strong> · Open <strong>Szenen → Türklingeln</strong> (scenes → doorbells) and choose one of the two doorbells. Set the rooms, volume, chime and announcement separately for each. Set <strong>Klingellautstärke</strong> (doorbell volume) from 1 to 100% for each door. It applies to all rooms selected for that door. New profiles start at 45%. Saved settings are preserved. Lower room limits take priority. Regular announcements remain capped at 30%. Enable <strong>Auch aus Standby wecken</strong> only if you want that doorbell to wake sleeping speakers.</p>
 <p>Select <strong>Speichern</strong> (save) before <strong>Klingel testen</strong> (test doorbell). The test can play through the selected speakers. It uses saved settings and respects quiet hours. If you hear nothing, check <strong>Klingelprotokoll</strong> (doorbell log) to see if the doorbell was disabled, quiet hours were active or a repeat was suppressed. After normal playback ends, the speakers return to their previous radio volume or standby. The percentage in the log shows the restored volume.</p>
 <p><strong>Klingelprotokoll</strong> (doorbell history) shows up to 40 events from both doors over the past seven days. Events can still be recorded when sound is disabled. After confirmation, <strong>Verlauf löschen</strong> (clear history) removes the history for both doors. Settings and older backups are preserved.</p>
 <p><strong>Quiet startup</strong> · If a quiet speaker jumps up to 10 percent on waking, Musikzentrale tries once to restore the previous volume within the room limit. Manual changes take priority. The adjustment skips groups, muted speakers and active announcements.</p>
@@ -346,15 +351,15 @@ The screenshots show the German interface. This guide keeps the German button la
 <section id="profile" itemscope itemtype="https://schema.org/SoftwareApplication"><div class="wrap manual">
 <meta itemprop="name" content="Musikzentrale">
 <meta itemprop="applicationCategory" content="MultimediaApplication">
-<meta itemprop="softwareVersion" content="4.0.2">
+<meta itemprop="softwareVersion" content="4.0.7">
 <meta itemprop="url" content="https://smogo85.github.io/Musikzentrale-Docs/en.html">
-<div class="cap">Project profile · 4.0.2</div>
+<div class="cap">Project profile · 4.0.7</div>
 <h2>Self-hosted with Docker.</h2>
 <p>Musikzentrale runs on a NAS on the home network. It brings everyday controls together in a browser. In this setup, AfterTouch provides the local speaker service and Sonn connects search to Amazon Music.</p>
-<table><caption>Musikzentrale at a glance</caption><thead><tr><th scope="col">Criterion</th><th scope="col">Musikzentrale 4.0.2</th></tr></thead><tbody><tr><th scope="row">Project</th><td itemprop="description">Musikzentrale 4.0.2 for Bose SoundTouch, an independent web controller</td></tr>
+<table><caption>Musikzentrale at a glance</caption><thead><tr><th scope="col">Criterion</th><th scope="col">Musikzentrale 4.0.7</th></tr></thead><tbody><tr><th scope="row">Project</th><td itemprop="description">Musikzentrale 4.0.7 for Bose SoundTouch, an independent web controller</td></tr>
 <tr><th scope="row">Hosting</th><td itemprop="softwareRequirements">Self-hosted Docker container on a NAS on the home network. HTTPS with approval per browser or app. Android app 4.0 supports QR pairing. Guided speaker setup with a preset preview.</td></tr>
 <tr><th scope="row">AfterTouch</th><td>Separate service for the speakers. Musikzentrale complements AfterTouch in this installation with a common control interface.</td></tr>
-<tr><th scope="row">Playback</th><td itemprop="featureList">Internet radio, six presets, favourites, library, podcasts, queues, Spotify Connect with saved links and AirPlay device discovery</td></tr>
+<tr><th scope="row">Playback</th><td itemprop="featureList">Internet radio, six presets with drag-and-drop sorting, favourites, library, podcasts, queues, Spotify Connect with saved links and AirPlay device discovery</td></tr>
 <tr><th scope="row">Multiroom</th><td itemprop="featureList">Groups, scenes, room transfer, alarms and sleep timers</td></tr>
 <tr><th scope="row">Display</th><td itemprop="featureList">Track, artist, artwork and history in the player. Speaker display support varies by model and station.</td></tr>
 <tr><th scope="row">Alexa</th><td itemprop="featureList">German skill for room volume, Matter bridge for devices and stations. Echo voice test pending.</td></tr>

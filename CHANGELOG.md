@@ -2,7 +2,7 @@
 
 # Versionsverlauf · Changes
 
-**Dokumentierter Stand · Documented version 4.0.2**
+**Dokumentierter Stand · Documented version 4.0.7**
 
 Die Übersicht beschreibt Änderungen an der Musikzentrale. Hier werden keine Softwarepakete angeboten.
 
@@ -10,6 +10,11 @@ These notes describe changes to Musikzentrale. Software downloads are not availa
 
 | Version | Deutsch | English |
 | --- | --- | --- |
+| 4.0.7 | Radio- und Amazon-Music-Treffer auf Tasten ziehen, am Handy sortieren und Änderungen zwölf Sekunden lang rückgängig machen. | Drag radio stations and Amazon Music results onto presets, reorder them on a phone and undo changes within twelve seconds. |
+| 4.0.6 | Stationstasten am PC mit Maus oder Tastatur sortieren. | Reorder presets on a computer with a mouse or keyboard. |
+| 4.0.5 | Name und Berechtigung lassen sich ohne erneute Kopplung ändern. | Change a device name or role without pairing again. |
+| 4.0.4 | Letzter Gerätekontakt, Verwaltung ohne erneute Codeeingabe auf berechtigten QR-Handys und Klingellautstärke bis 100 %. | Last device contact, administration without re-entering the code on authorised QR-paired phones and doorbell volume up to 100%. |
+| 4.0.3 | Anzeigeeinstellungen werden beim Koppeln nur auf Wunsch kopiert. | Copying display preferences during pairing is now opt-in. |
 | 4.0.2 | Die Liste „Gekoppelte Geräte“ zeigt gültige Zugriffe und öffnet sich nach der Kopplung mit „Fertig“. | The paired devices list shows valid approvals and opens when you select “Fertig” after pairing. |
 | 4.0.1 | Jede Türklingel hat einen eigenen Lautstärkeregler von 1 bis 45 %. Niedrigere Raumgrenzen gelten weiterhin. | Each doorbell has its own volume control from 1 to 45%. Lower room limits still apply. |
 | 4.0.0 | Neue Haushalte erhalten eine zweisprachige Einführung. Bestehende Anlagen behalten Freigaben und Alexa-Kopplung. Die optionale Android-App 4.0 lässt sich per QR-Code verbinden. | New households get a bilingual introduction. Existing installations retain approvals and Alexa pairing. The optional Android app 4.0 pairs via QR code. |

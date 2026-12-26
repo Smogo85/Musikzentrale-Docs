@@ -17,9 +17,13 @@ The screenshots show the German interface. This guide keeps the German button la
 **Pair Android app 4.0** · This update is optional. Install it over the existing app. Upgrading from 1.5 also requires a one-time scan.
 
 1. On a PC on your home network, open **Geräte → Mobilgerät hinzufügen** (devices → add mobile device). Use the phone camera to scan the download code under **Android-App installieren**. Only use an installer you trust.
-2. Name the phone. **Nur Musik** (music only) is enough for playback. **Private Funktionen** (private features) adds announcements, doorbell history and schedules. Reserve **Verwaltung** (administration) for the person managing the system.
+2. Name the phone. **Nur Musik** (music only) is enough for playback. **Private Funktionen** (private features) adds announcements, doorbell history and schedules. Choose **Verwaltung** (administration) only on your own phone with a screen lock. Anyone holding that unlocked, QR-paired phone can approve other devices without re-entering the code. **Anzeige übernehmen** (copy display settings) is off by default. It copies your room, theme and full-screen view once. Existing settings for the same system take priority.
 3. Select **Verbindungscode erstellen** (create pairing code) and leave the dialog open. In the app, select **QR-Code scannen** to scan this second code. It works once and expires after five minutes. Keep it private.
 4. Select **Fertig** (done) on the PC. As of 4.0.2, this opens **Geräte → Gekoppelte Geräte** (devices → paired devices). The list shows approved phones and browsers, even when offline. If you lose a phone, select **Freigabe entziehen** (revoke access) for that entry.
+
+**Check access** · **Online** means the app or browser contacted the system in the last 50 seconds. A phone can still be on Wi-Fi but appear **Offline** when the app is in the background. **Zuletzt verbunden** shows the last contact.
+
+**Change permissions** · From an administrator device, open **Geräte → Gekoppelte Geräte**, select the entry and choose **Bearbeiten** (edit). Change the name or role, select **Speichern** (save) and confirm any role change. Pairing and the expiry date stay the same. To change your own role, use a second administrator device.
 
 **Start the radio**
 
@@ -28,7 +32,13 @@ The screenshots show the German interface. This guide keeps the German button la
 3. Find a station under **Internetradio**. Tap the result once to play it.
 4. Use **Klang** for sound settings. The icon to its right opens the full-screen player.
 
-**Save a station** · Tap the star to add the station to shared favourites. To assign it to one of the selected speaker's six preset buttons, press and hold the search result or right-click it on a computer. Check the current assignment before choosing **Speichern** (save) or **Ersetzen** (replace).
+**Favourites** · Tap the star to add the station to shared favourites.
+
+**Assign a station or track** · Select the room first. In Musikzentrale, drag a radio station or Amazon Music result by the dotted handle next to the play button onto one of the six presets. If the presets are off screen, a bar with all six slots appears. Tap the handle to choose a slot manually. An empty slot fills immediately. The app asks before replacing an entry or moving a track that is already saved.
+
+**Reorder presets** · On a phone, briefly hold a filled preset and drag it to the target. On a computer, drag with the mouse or focus a preset and press **Alt + Left/Right Arrow**. Two filled slots swap contents. Moving to an empty slot frees the original one. Release outside the presets to cancel.
+
+**Rückgängig** (undo) is available for twelve seconds after saving or reordering. If someone else has changed the presets since then, the newer assignment stays in place. Changes require private features or administrator access and affect everyone using that speaker. Check any schedules that refer to a preset number afterwards.
 
 **Full-screen controls** · Swipe the station name to switch stations. Hold an arrow to preview a station before switching. Swiping the cover changes only the view. The room selector shows the source and volume. The sleep timer shows how much time is left.
 
@@ -46,7 +56,7 @@ The player and the speaker may show different information depending on the model
 
 **Search by name** · Type at least two characters and pause for up to eight suggestions with artwork. Only **Suchen** (search) or the Enter key updates the results shared in Sonn. **Aktualisieren** reloads that list.
 
-**Save a track for later** · Press and hold a result and check the existing assignment before saving the track to one of six preset buttons. For albums and playlists, choose **In Sonn öffnen** (open in Sonn).
+**Save a track for later** · Drag a result onto a preset by its dotted handle. Tap the handle if you prefer to select a slot from a list. For albums and playlists, choose **In Sonn öffnen** (open in Sonn).
 
 The experimental integration requires a configured Sonn connection and an Amazon Music account with access to the track. A preset stores a reference to the track, not a copy of the music.
 
@@ -101,7 +111,7 @@ Open **Szenen → Durchsage an Räume** or **Gruppe → Durchsage an Räume**. C
 
 Groups, stereo pairs, muted speakers and other sources are skipped. Rooms may start slightly apart. Afterwards, Musikzentrale tries to resume live radio or restore standby. If you see a warning, check the source and volume in that room.
 
-**Doorbells** · Open **Szenen → Türklingeln** (scenes → doorbells) and choose one of the two doorbells. Set the rooms, volume, chime and announcement separately for each. As of 4.0.1, **Klingellautstärke** (doorbell volume) ranges from 1 to 45% and applies to all rooms selected for that door. Lower room limits take priority. Regular announcements remain capped at 30%. Enable **Auch aus Standby wecken** only if you want that doorbell to wake sleeping speakers.
+**Doorbells** · Open **Szenen → Türklingeln** (scenes → doorbells) and choose one of the two doorbells. Set the rooms, volume, chime and announcement separately for each. Set **Klingellautstärke** (doorbell volume) from 1 to 100% for each door. It applies to all rooms selected for that door. New profiles start at 45%. Saved settings are preserved. Lower room limits take priority. Regular announcements remain capped at 30%. Enable **Auch aus Standby wecken** only if you want that doorbell to wake sleeping speakers.
 
 Select **Speichern** (save) before **Klingel testen** (test doorbell). The test can play through the selected speakers. It uses saved settings and respects quiet hours. If you hear nothing, check **Klingelprotokoll** (doorbell log) to see if the doorbell was disabled, quiet hours were active or a repeat was suppressed. After normal playback ends, the speakers return to their previous radio volume or standby. The percentage in the log shows the restored volume.
 

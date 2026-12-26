@@ -15,9 +15,13 @@ Die Musikzentrale läuft lokal in einem Docker-Container auf einem Netzwerkspeic
 **Android-App 4.0 koppeln** · Das Update ist freiwillig. Installiere es über die vorhandene App. Auch beim Wechsel von 1.5 ist ein einmaliger Scan nötig.
 
 1. Öffne am PC im eigenen Heimnetz **Geräte → Mobilgerät hinzufügen**. Der Code unter **Android-App installieren** dient dem Download mit der Handykamera. Verwende nur eine vertrauenswürdige Installationsdatei.
-2. Gib dem Handy einen Namen. **Nur Musik** reicht für die Wiedergabe. **Private Funktionen** erlaubt zusätzlich Ansagen, Klingelverlauf und Zeitpläne. **Verwaltung** ist für die Person gedacht, die die Anlage betreut.
+2. Gib dem Handy einen Namen. **Nur Musik** reicht für die Wiedergabe. **Private Funktionen** erlaubt zusätzlich Ansagen, Klingelverlauf und Zeitpläne. Wähle **Verwaltung** nur auf einem eigenen Handy mit Bildschirmsperre. Wer das per QR-Code gekoppelte Handy im entsperrten Zustand nutzt, kann weitere Geräte ohne erneute Codeeingabe freigeben. **Anzeige übernehmen** ist standardmäßig aus. Auf Wunsch kopierst du Raumwahl, Design und Vollbildansicht einmalig. Bereits gespeicherte Einstellungen für dieselbe Anlage haben Vorrang.
 3. Wähle **Verbindungscode erstellen** und lass den Dialog offen. Scanne diesen zweiten Code in der App über **QR-Code scannen**. Er gilt fünf Minuten und nur einmal. Teile ihn mit niemandem.
 4. Wähle am PC **Fertig**. Ab 4.0.2 öffnet sich **Geräte → Gekoppelte Geräte**. Die Liste zeigt gültige Zugriffe für Handys und Browser, auch wenn sie gerade offline sind. Bei Verlust eines Handys wähle für den passenden Eintrag **Freigabe entziehen**.
+
+**Zugriff prüfen** · **Online** bedeutet, dass die App oder der Browser in den letzten 50 Sekunden Kontakt zur Anlage hatte. Ein Handy kann im WLAN bleiben und trotzdem **Offline** anzeigen, wenn die App im Hintergrund ist. Unter **Zuletzt verbunden** siehst du den letzten Kontakt.
+
+**Berechtigung ändern** · Wähle mit Verwaltungsrechten unter **Geräte → Gekoppelte Geräte** den Eintrag und dann **Bearbeiten**. Ändere den Namen oder die Rolle, wähle **Speichern** und bestätige einen Rollenwechsel. Kopplung und Ablaufdatum bleiben erhalten. Die eigene Rolle kannst du nur von einem zweiten Gerät mit Verwaltungsrechten ändern.
 
 **Radio starten**
 
@@ -26,7 +30,13 @@ Die Musikzentrale läuft lokal in einem Docker-Container auf einem Netzwerkspeic
 3. Suche unter **Internetradio** nach einem Sender. Ein kurzer Tipp auf den Treffer startet die Wiedergabe.
 4. Über **Klang** erreichst du die Einstellungen für den Lautsprecher. Das Symbol rechts daneben öffnet das Vollbild.
 
-**Sender merken** · Der Stern fügt den Sender zu den gemeinsamen Favoriten hinzu. Um eine der sechs Tasten des gewählten Lautsprechers zu belegen, halte den Treffer gedrückt oder klicke am PC mit der rechten Maustaste darauf. Prüfe den bisherigen Eintrag und bestätige **Speichern** oder **Ersetzen**.
+**Favoriten** · Der Stern fügt den Sender zu den gemeinsamen Favoriten hinzu.
+
+**Sender oder Titel auf eine Taste legen** · Wähle zuerst den Raum. Ziehe einen Radiosender oder einen Amazon-Music-Treffer in der Musikzentrale am Punktegriff neben dem Abspielpfeil auf eine der sechs Tasten. Sind die Tasten außerhalb des Bildes, erscheint eine Leiste mit allen sechs Plätzen. Ein Tipp auf den Griff öffnet die Platzwahl. Ein freier Platz wird direkt belegt. Vor dem Ersetzen oder Verschieben eines schon gespeicherten Titels fragt die App nach.
+
+**Tasten sortieren** · Halte am Handy eine belegte Taste kurz fest und ziehe sie auf das Ziel. Am PC ziehst du mit der Maus oder drückst auf einer fokussierten Taste **Alt + Pfeil links/rechts**. Zwei belegte Tasten tauschen ihre Inhalte. Bei einem freien Ziel wird der bisherige Platz frei. Lass außerhalb der Tasten los, um abzubrechen.
+
+**Rückgängig** ist nach dem Speichern oder Sortieren zwölf Sekunden verfügbar. Hat inzwischen jemand die Belegung geändert, bleibt der neuere Stand erhalten. Änderungen erfordern private Funktionen oder Verwaltungsrechte und gelten für alle, die diesen Lautsprecher nutzen. Prüfe danach Zeitpläne, die eine Tastennummer verwenden.
 
 **Im Vollbild** · Wische auf dem Sendernamen, um den Sender zu wechseln. Halte einen Pfeil gedrückt, um den nächsten Eintrag vorab zu sehen. Wenn du stattdessen auf dem Cover wischst, ändert sich nur die Ansicht. Über die Raumwahl siehst du Quelle und Lautstärke. Der Einschlaftimer zeigt die verbleibende Zeit an.
 
@@ -44,7 +54,7 @@ Die Anzeige im Player und die am Gerät können voneinander abweichen. Sie häng
 
 **Selbst suchen** · Gib mindestens zwei Zeichen ein. Nach einer kurzen Pause erscheinen bis zu acht Vorschläge mit Cover. Erst **Suchen** oder die Eingabetaste aktualisiert die gemeinsame Trefferliste in Sonn. **Aktualisieren** lädt diese Liste neu.
 
-**Für später merken** · Halte einen Treffer gedrückt und prüfe die bisherige Belegung, bevor du den Titel auf einer der sechs Stationstasten speicherst. Für Alben und Playlists wähle **In Sonn öffnen**.
+**Für später merken** · Ziehe einen Treffer am Punktegriff auf eine Stationstaste. Tippe auf den Griff, wenn du den Platz lieber aus einer Liste wählen möchtest. Für Alben und Playlists wähle **In Sonn öffnen**.
 
 Die Anbindung über Sonn ist experimentell. Sie setzt eine eingerichtete Sonn-Verbindung und einen Amazon-Music-Zugang voraus, der den gewünschten Titel abspielen darf. Eine gespeicherte Taste verweist auf den Titel und enthält keine Kopie der Musik.
 
@@ -99,7 +109,7 @@ Die Musik geht direkt an die Lautsprecher. Die Musikzentrale braucht dafür kein
 
 Gruppen, Stereopaare, stummgeschaltete Geräte und andere Quellen werden übersprungen. Die Räume können leicht zeitversetzt starten. Nach der Ansage versucht die Zentrale, das Radio wiederzugeben oder den vorherigen Standby wiederherzustellen. Prüfe bei einer Warnung Quelle und Lautstärke im jeweiligen Raum.
 
-**Türklingeln** · Öffne **Szenen → Türklingeln** und wähle eine der beiden Klingeln. Lege für jede einzeln Räume, Lautstärke, Klingelton und Durchsage fest. Ab 4.0.1 gilt die **Klingellautstärke** von 1 bis 45 % für alle gewählten Räume dieser Tür. Niedrigere Raumgrenzen haben Vorrang. Gewöhnliche Durchsagen bleiben auf 30 % begrenzt. Aktiviere **Auch aus Standby wecken** nur für eine Klingel, die ruhende Lautsprecher einschalten soll.
+**Türklingeln** · Öffne **Szenen → Türklingeln** und wähle eine der beiden Klingeln. Lege für jede einzeln Räume, Lautstärke, Klingelton und Durchsage fest. Die **Klingellautstärke** lässt sich für jede Tür von 1 bis 100 % einstellen und gilt für alle dort ausgewählten Räume. Neue Profile starten bei 45 %. Gespeicherte Werte bleiben erhalten. Niedrigere Raumgrenzen haben Vorrang. Gewöhnliche Durchsagen bleiben auf 30 % begrenzt. Aktiviere **Auch aus Standby wecken** nur für eine Klingel, die ruhende Lautsprecher einschalten soll.
 
 Wähle zuerst **Speichern** und dann **Klingel testen**. Der Test kann in den ausgewählten Räumen hörbar sein. Er verwendet die gespeicherten Werte und beachtet die Ruhezeit. Bleibt es still, prüfe im **Klingelprotokoll**, ob die Klingel deaktiviert war, die Ruhezeit galt oder eine Wiederholung unterdrückt wurde. Nach regulärem Abschluss kehren die Lautsprecher zum vorherigen Radiopegel oder in den Standby zurück. Der Prozentwert im Protokoll zeigt den wiederhergestellten Pegel.
 
