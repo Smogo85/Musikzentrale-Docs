@@ -8,7 +8,20 @@ The screenshots show the German interface. This guide keeps the German button la
 
 ## Play your first station
 
-**First connection** · Open Musikzentrale over HTTPS on your home network. Stop if a certificate warning appears. Name the browser or app and ask the person managing the system to approve it. Music access is enough for playback. **Auch private Funktionen erlauben** (allow private features too) is needed for announcements, schedules and changing presets, among other tasks. The administrator can revoke individual approvals under **Geräte → Freigegebene Geräte** (devices → approved devices). The Android app requires an update to 1.5.
+**First browser connection** · Open Musikzentrale over HTTPS on your home network. Stop if a certificate warning appears. Name the browser and ask the person managing the system to approve it. Music access is enough for playback. **Auch private Funktionen erlauben** (allow private features too) is needed for announcements, schedules and changing presets, among other tasks.
+
+**Existing system** · When moving from 3.9 to 4.0, use the update feature and reload the page. Rooms, presets, schedules, device approvals and Alexa pairing carry over. An existing Android app 1.5 installation continues to work with valid approval at the same address with the same certificate.
+
+**New household** · Use the separate Windows setup wizard only for a first installation. The introduction is available in German and English. The main interface is in German.
+
+**Pair Android app 4.0** · This update is optional. Install it over the existing app. Upgrading from 1.5 also requires a one-time scan.
+
+1. On a PC on your home network, open **Geräte → Mobilgerät hinzufügen** (devices → add mobile device). Use the phone camera to scan the download code under **Android-App installieren**. Only use an installer you trust.
+2. Name the phone. **Nur Musik** (music only) is enough for playback. **Private Funktionen** (private features) adds announcements, doorbell history and schedules. Reserve **Verwaltung** (administration) for the person managing the system.
+3. Select **Verbindungscode erstellen** (create pairing code) and leave the dialog open. In the app, select **QR-Code scannen** to scan this second code. It works once and expires after five minutes. Keep it private.
+4. Select **Fertig** (done) on the PC. As of 4.0.2, this opens **Geräte → Gekoppelte Geräte** (devices → paired devices). The list shows approved phones and browsers, even when offline. If you lose a phone, select **Freigabe entziehen** (revoke access) for that entry.
+
+**Start the radio**
 
 1. Open Musikzentrale on your trusted home network. Wait for **Verbunden** (connected).
 2. Select the speaker's room card. Check the room name in the player and start with the volume low.
@@ -88,9 +101,9 @@ Open **Szenen → Durchsage an Räume** or **Gruppe → Durchsage an Räume**. C
 
 Groups, stereo pairs, muted speakers and other sources are skipped. Rooms may start slightly apart. Afterwards, Musikzentrale tries to resume live radio or restore standby. If you see a warning, check the source and volume in that room.
 
-**Doorbells** · Open **Szenen → Türklingeln** (scenes → doorbells) and choose one of the two doorbells. Set the rooms, volume, chime and announcement separately for each. Enable **Auch aus Standby wecken** only if you want that doorbell to wake sleeping speakers.
+**Doorbells** · Open **Szenen → Türklingeln** (scenes → doorbells) and choose one of the two doorbells. Set the rooms, volume, chime and announcement separately for each. As of 4.0.1, **Klingellautstärke** (doorbell volume) ranges from 1 to 45% and applies to all rooms selected for that door. Lower room limits take priority. Regular announcements remain capped at 30%. Enable **Auch aus Standby wecken** only if you want that doorbell to wake sleeping speakers.
 
-Select **Speichern** (save) before **Klingel testen** (test doorbell). The test can play through the selected speakers. It uses saved settings and respects quiet hours. If you hear nothing, check **Klingelprotokoll** (doorbell log) to see if the doorbell was disabled, quiet hours were active or a repeat was suppressed. Tests confirmed a return to radio playback and standby. A physical button press still needs testing.
+Select **Speichern** (save) before **Klingel testen** (test doorbell). The test can play through the selected speakers. It uses saved settings and respects quiet hours. If you hear nothing, check **Klingelprotokoll** (doorbell log) to see if the doorbell was disabled, quiet hours were active or a repeat was suppressed. After normal playback ends, the speakers return to their previous radio volume or standby. The percentage in the log shows the restored volume.
 
 **Klingelprotokoll** (doorbell history) shows up to 40 events from both doors over the past seven days. Events can still be recorded when sound is disabled. After confirmation, **Verlauf löschen** (clear history) removes the history for both doors. Settings and older backups are preserved.
 

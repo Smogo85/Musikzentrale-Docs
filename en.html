@@ -230,11 +230,21 @@ h3{margin:24px 0 10px;font-size:clamp(21px,1.8vw,26px);line-height:1.16;letter-s
 <div class="shots"><a class="view player" href="player.png"><img src="player.png" width="390" height="805" loading="lazy" alt="Player with volume and station presets"></a><a class="view group" href="group.png"><img src="group.png" width="390" height="805" loading="lazy" alt="Room selection for a speaker group"></a><a class="view fullscreen" href="fullscreen.png"><img src="fullscreen.png" width="390" height="805" loading="lazy" alt="Full-screen record player view"></a>
 <p>Demo data · Tap the image to enlarge</p></div></div></section>
 <section id="guide" class="wrap manual">
-<div class="cap">User guide · 3.9.0</div><h2>Step by step.</h2>
+<div class="cap">User guide · 4.0.2</div><h2>Step by step.</h2>
 <p>Musikzentrale runs locally in a Docker container on a network-attached storage device (NAS). Open it in a browser on a phone, tablet or computer. The NAS manages rooms, schedules and the media library. AfterTouch provides the local SoundTouch service in this setup. Internet radio, new podcast episodes, Amazon Music and Alexa need internet access. Available features depend on the speaker model and configured services.
 
 The screenshots show the German interface. This guide keeps the German button labels so you can find them on screen.</p>
-<details open><summary><small>01</small>Play your first station</summary><div class="body" id="radio-guide"><p><strong>First connection</strong> · Open Musikzentrale over HTTPS on your home network. Stop if a certificate warning appears. Name the browser or app and ask the person managing the system to approve it. Music access is enough for playback. <strong>Auch private Funktionen erlauben</strong> (allow private features too) is needed for announcements, schedules and changing presets, among other tasks. The administrator can revoke individual approvals under <strong>Geräte → Freigegebene Geräte</strong> (devices → approved devices). The Android app requires an update to 1.5.</p>
+<details open><summary><small>01</small>Play your first station</summary><div class="body" id="radio-guide"><p><strong>First browser connection</strong> · Open Musikzentrale over HTTPS on your home network. Stop if a certificate warning appears. Name the browser and ask the person managing the system to approve it. Music access is enough for playback. <strong>Auch private Funktionen erlauben</strong> (allow private features too) is needed for announcements, schedules and changing presets, among other tasks.</p>
+<p><strong>Existing system</strong> · When moving from 3.9 to 4.0, use the update feature and reload the page. Rooms, presets, schedules, device approvals and Alexa pairing carry over. An existing Android app 1.5 installation continues to work with valid approval at the same address with the same certificate.</p>
+<p><strong>New household</strong> · Use the separate Windows setup wizard only for a first installation. The introduction is available in German and English. The main interface is in German.</p>
+<p><strong>Pair Android app 4.0</strong> · This update is optional. Install it over the existing app. Upgrading from 1.5 also requires a one-time scan.</p>
+<ol>
+<li>On a PC on your home network, open <strong>Geräte → Mobilgerät hinzufügen</strong> (devices → add mobile device). Use the phone camera to scan the download code under <strong>Android-App installieren</strong>. Only use an installer you trust.</li>
+<li>Name the phone. <strong>Nur Musik</strong> (music only) is enough for playback. <strong>Private Funktionen</strong> (private features) adds announcements, doorbell history and schedules. Reserve <strong>Verwaltung</strong> (administration) for the person managing the system.</li>
+<li>Select <strong>Verbindungscode erstellen</strong> (create pairing code) and leave the dialog open. In the app, select <strong>QR-Code scannen</strong> to scan this second code. It works once and expires after five minutes. Keep it private.</li>
+<li>Select <strong>Fertig</strong> (done) on the PC. As of 4.0.2, this opens <strong>Geräte → Gekoppelte Geräte</strong> (devices → paired devices). The list shows approved phones and browsers, even when offline. If you lose a phone, select <strong>Freigabe entziehen</strong> (revoke access) for that entry.</li>
+</ol>
+<p><strong>Start the radio</strong></p>
 <ol>
 <li>Open Musikzentrale on your trusted home network. Wait for <strong>Verbunden</strong> (connected).</li>
 <li>Select the speaker&#39;s room card. Check the room name in the player and start with the volume low.</li>
@@ -315,8 +325,8 @@ The screenshots show the German interface. This guide keeps the German button la
 <li>Select individual speakers playing internet radio. To include speakers in standby, enable <strong>Auch aus Standby wecken</strong>. Check the volume and select <strong>In … ansagen</strong> to play the message.</li>
 </ul>
 <p>Groups, stereo pairs, muted speakers and other sources are skipped. Rooms may start slightly apart. Afterwards, Musikzentrale tries to resume live radio or restore standby. If you see a warning, check the source and volume in that room.</p>
-<p><strong>Doorbells</strong> · Open <strong>Szenen → Türklingeln</strong> (scenes → doorbells) and choose one of the two doorbells. Set the rooms, volume, chime and announcement separately for each. Enable <strong>Auch aus Standby wecken</strong> only if you want that doorbell to wake sleeping speakers.</p>
-<p>Select <strong>Speichern</strong> (save) before <strong>Klingel testen</strong> (test doorbell). The test can play through the selected speakers. It uses saved settings and respects quiet hours. If you hear nothing, check <strong>Klingelprotokoll</strong> (doorbell log) to see if the doorbell was disabled, quiet hours were active or a repeat was suppressed. Tests confirmed a return to radio playback and standby. A physical button press still needs testing.</p>
+<p><strong>Doorbells</strong> · Open <strong>Szenen → Türklingeln</strong> (scenes → doorbells) and choose one of the two doorbells. Set the rooms, volume, chime and announcement separately for each. As of 4.0.1, <strong>Klingellautstärke</strong> (doorbell volume) ranges from 1 to 45% and applies to all rooms selected for that door. Lower room limits take priority. Regular announcements remain capped at 30%. Enable <strong>Auch aus Standby wecken</strong> only if you want that doorbell to wake sleeping speakers.</p>
+<p>Select <strong>Speichern</strong> (save) before <strong>Klingel testen</strong> (test doorbell). The test can play through the selected speakers. It uses saved settings and respects quiet hours. If you hear nothing, check <strong>Klingelprotokoll</strong> (doorbell log) to see if the doorbell was disabled, quiet hours were active or a repeat was suppressed. After normal playback ends, the speakers return to their previous radio volume or standby. The percentage in the log shows the restored volume.</p>
 <p><strong>Klingelprotokoll</strong> (doorbell history) shows up to 40 events from both doors over the past seven days. Events can still be recorded when sound is disabled. After confirmation, <strong>Verlauf löschen</strong> (clear history) removes the history for both doors. Settings and older backups are preserved.</p>
 <p><strong>Quiet startup</strong> · If a quiet speaker jumps up to 10 percent on waking, Musikzentrale tries once to restore the previous volume within the room limit. Manual changes take priority. The adjustment skips groups, muted speakers and active announcements.</p>
 </div></details>
@@ -336,13 +346,13 @@ The screenshots show the German interface. This guide keeps the German button la
 <section id="profile" itemscope itemtype="https://schema.org/SoftwareApplication"><div class="wrap manual">
 <meta itemprop="name" content="Musikzentrale">
 <meta itemprop="applicationCategory" content="MultimediaApplication">
-<meta itemprop="softwareVersion" content="3.9.0">
+<meta itemprop="softwareVersion" content="4.0.2">
 <meta itemprop="url" content="https://smogo85.github.io/Musikzentrale-Docs/en.html">
-<div class="cap">Project profile · 3.9.0</div>
+<div class="cap">Project profile · 4.0.2</div>
 <h2>Self-hosted with Docker.</h2>
 <p>Musikzentrale runs on a NAS on the home network. It brings everyday controls together in a browser. In this setup, AfterTouch provides the local speaker service and Sonn connects search to Amazon Music.</p>
-<table><caption>Musikzentrale at a glance</caption><thead><tr><th scope="col">Criterion</th><th scope="col">Musikzentrale 3.9.0</th></tr></thead><tbody><tr><th scope="row">Project</th><td itemprop="description">Musikzentrale 3.9.0 for Bose SoundTouch, an independent web controller</td></tr>
-<tr><th scope="row">Hosting</th><td itemprop="softwareRequirements">Self-hosted Docker container on a NAS on the home network. HTTPS with approval per browser or app. Guided speaker setup with a preset preview.</td></tr>
+<table><caption>Musikzentrale at a glance</caption><thead><tr><th scope="col">Criterion</th><th scope="col">Musikzentrale 4.0.2</th></tr></thead><tbody><tr><th scope="row">Project</th><td itemprop="description">Musikzentrale 4.0.2 for Bose SoundTouch, an independent web controller</td></tr>
+<tr><th scope="row">Hosting</th><td itemprop="softwareRequirements">Self-hosted Docker container on a NAS on the home network. HTTPS with approval per browser or app. Android app 4.0 supports QR pairing. Guided speaker setup with a preset preview.</td></tr>
 <tr><th scope="row">AfterTouch</th><td>Separate service for the speakers. Musikzentrale complements AfterTouch in this installation with a common control interface.</td></tr>
 <tr><th scope="row">Playback</th><td itemprop="featureList">Internet radio, six presets, favourites, library, podcasts, queues, Spotify Connect with saved links and AirPlay device discovery</td></tr>
 <tr><th scope="row">Multiroom</th><td itemprop="featureList">Groups, scenes, room transfer, alarms and sleep timers</td></tr>

@@ -2,7 +2,7 @@
 
 # Versionsverlauf · Changes
 
-**Dokumentierter Stand · Documented version 3.9.0**
+**Dokumentierter Stand · Documented version 4.0.2**
 
 Die Übersicht beschreibt Änderungen an der Musikzentrale. Hier werden keine Softwarepakete angeboten.
 
@@ -10,6 +10,9 @@ These notes describe changes to Musikzentrale. Software downloads are not availa
 
 | Version | Deutsch | English |
 | --- | --- | --- |
+| 4.0.2 | Die Liste „Gekoppelte Geräte“ zeigt gültige Zugriffe und öffnet sich nach der Kopplung mit „Fertig“. | The paired devices list shows valid approvals and opens when you select “Fertig” after pairing. |
+| 4.0.1 | Jede Türklingel hat einen eigenen Lautstärkeregler von 1 bis 45 %. Niedrigere Raumgrenzen gelten weiterhin. | Each doorbell has its own volume control from 1 to 45%. Lower room limits still apply. |
+| 4.0.0 | Neue Haushalte erhalten eine zweisprachige Einführung. Bestehende Anlagen behalten Freigaben und Alexa-Kopplung. Die optionale Android-App 4.0 lässt sich per QR-Code verbinden. | New households get a bilingual introduction. Existing installations retain approvals and Alexa pairing. The optional Android app 4.0 pairs via QR code. |
 | 3.9.0 | Die geführte Einrichtung zeigt alle sechs Stationstasten vorab, sichert die Belegung und prüft den Lautsprecher ohne Ton. | Guided setup previews all six presets, backs them up and checks the speaker without playing audio. |
 | 3.8.1 | Im Heimnetz gefundene Lautsprecher lassen sich einzeln hinzufügen. Der Wechsel von Bosman zum lokalen Dienst wurde an einem Gerät geprüft. | Add discovered speakers individually. Switching from Bosman to the local service was verified on one speaker. |
 | 3.8.0 | HTTPS mit eigener Freigabe für Browser und App. Android-App 1.5 erforderlich. Der Klingelverlauf ist begrenzt und löschbar. | HTTPS with approval for each browser or app. Android app 1.5 required. Doorbell history is limited and can be cleared. |

@@ -6,7 +6,20 @@ Die Musikzentrale läuft lokal in einem Docker-Container auf einem Netzwerkspeic
 
 ## Den ersten Sender hören
 
-**Erster Zugriff** · Öffne die Musikzentrale im Heimnetz über HTTPS. Bei einer Zertifikatswarnung brich ab. Gib dem Browser oder der App einen Namen. Lass das Gerät von der Person freigeben, die die Anlage verwaltet. Für die Wiedergabe reicht die Musikfreigabe. **Auch private Funktionen erlauben** ist unter anderem für Durchsagen, Zeitpläne und Änderungen an den Stationstasten nötig. Unter **Geräte → Freigegebene Geräte** kann die Verwaltung einzelne Zugriffe entziehen. Für die Android-App ist das Update auf 1.5 erforderlich.
+**Erster Zugriff im Browser** · Öffne die Musikzentrale im Heimnetz über HTTPS. Bei einer Zertifikatswarnung brich ab. Gib dem Browser einen Namen. Lass das Gerät von der Person freigeben, die die Anlage verwaltet. Für die Wiedergabe reicht die Musikfreigabe. **Auch private Funktionen erlauben** ist unter anderem für Durchsagen, Zeitpläne und Änderungen an den Stationstasten nötig.
+
+**Bestehende Anlage** · Nutze beim Wechsel von 3.9 auf 4.0 die Update-Funktion und lade die Seite neu. Räume, Stationstasten, Zeitpläne, Freigaben und die Alexa-Kopplung bleiben erhalten. Die eingerichtete Android-App 1.5 funktioniert mit gültiger Freigabe an derselben Adresse und mit demselben Zertifikat weiter.
+
+**Neuer Haushalt** · Der separate Windows-Assistent ist nur für die Erstinstallation vorgesehen. Die Einführung ist auf Deutsch und Englisch verfügbar, die Bedienoberfläche auf Deutsch.
+
+**Android-App 4.0 koppeln** · Das Update ist freiwillig. Installiere es über die vorhandene App. Auch beim Wechsel von 1.5 ist ein einmaliger Scan nötig.
+
+1. Öffne am PC im eigenen Heimnetz **Geräte → Mobilgerät hinzufügen**. Der Code unter **Android-App installieren** dient dem Download mit der Handykamera. Verwende nur eine vertrauenswürdige Installationsdatei.
+2. Gib dem Handy einen Namen. **Nur Musik** reicht für die Wiedergabe. **Private Funktionen** erlaubt zusätzlich Ansagen, Klingelverlauf und Zeitpläne. **Verwaltung** ist für die Person gedacht, die die Anlage betreut.
+3. Wähle **Verbindungscode erstellen** und lass den Dialog offen. Scanne diesen zweiten Code in der App über **QR-Code scannen**. Er gilt fünf Minuten und nur einmal. Teile ihn mit niemandem.
+4. Wähle am PC **Fertig**. Ab 4.0.2 öffnet sich **Geräte → Gekoppelte Geräte**. Die Liste zeigt gültige Zugriffe für Handys und Browser, auch wenn sie gerade offline sind. Bei Verlust eines Handys wähle für den passenden Eintrag **Freigabe entziehen**.
+
+**Radio starten**
 
 1. Öffne die Musikzentrale im vertrauten Heimnetz und warte auf **Verbunden**.
 2. Tippe auf die Raumkarte deines Lautsprechers. Prüfe den Raumnamen im Player und stelle eine niedrige Lautstärke ein.
@@ -86,9 +99,9 @@ Die Musik geht direkt an die Lautsprecher. Die Musikzentrale braucht dafür kein
 
 Gruppen, Stereopaare, stummgeschaltete Geräte und andere Quellen werden übersprungen. Die Räume können leicht zeitversetzt starten. Nach der Ansage versucht die Zentrale, das Radio wiederzugeben oder den vorherigen Standby wiederherzustellen. Prüfe bei einer Warnung Quelle und Lautstärke im jeweiligen Raum.
 
-**Türklingeln** · Öffne **Szenen → Türklingeln** und wähle eine der beiden Klingeln. Lege für jede einzeln Räume, Lautstärke, Klingelton und Durchsage fest. Aktiviere **Auch aus Standby wecken** nur für eine Klingel, die ruhende Lautsprecher einschalten soll.
+**Türklingeln** · Öffne **Szenen → Türklingeln** und wähle eine der beiden Klingeln. Lege für jede einzeln Räume, Lautstärke, Klingelton und Durchsage fest. Ab 4.0.1 gilt die **Klingellautstärke** von 1 bis 45 % für alle gewählten Räume dieser Tür. Niedrigere Raumgrenzen haben Vorrang. Gewöhnliche Durchsagen bleiben auf 30 % begrenzt. Aktiviere **Auch aus Standby wecken** nur für eine Klingel, die ruhende Lautsprecher einschalten soll.
 
-Wähle zuerst **Speichern** und dann **Klingel testen**. Der Test kann in den ausgewählten Räumen hörbar sein. Er verwendet die gespeicherten Werte und beachtet die Ruhezeit. Bleibt es still, prüfe im **Klingelprotokoll**, ob die Klingel deaktiviert war, die Ruhezeit galt oder eine Wiederholung unterdrückt wurde. Die Rückkehr zu Radio und Standby wurde bei Testauslösungen bestätigt. Ein echter Tastendruck steht als Praxistest noch aus.
+Wähle zuerst **Speichern** und dann **Klingel testen**. Der Test kann in den ausgewählten Räumen hörbar sein. Er verwendet die gespeicherten Werte und beachtet die Ruhezeit. Bleibt es still, prüfe im **Klingelprotokoll**, ob die Klingel deaktiviert war, die Ruhezeit galt oder eine Wiederholung unterdrückt wurde. Nach regulärem Abschluss kehren die Lautsprecher zum vorherigen Radiopegel oder in den Standby zurück. Der Prozentwert im Protokoll zeigt den wiederhergestellten Pegel.
 
 **Klingelprotokoll** · Die Liste zeigt bis zu 40 Meldungen beider Türen aus den letzten sieben Tagen. Auch bei ausgeschalteter Ausgabe können Einträge entstehen. **Verlauf löschen** entfernt nach Bestätigung den Verlauf beider Türen. Einstellungen und frühere Sicherungen bleiben erhalten.
 
