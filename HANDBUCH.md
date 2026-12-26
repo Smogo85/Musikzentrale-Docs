@@ -66,6 +66,8 @@ Die Musikzentrale läuft lokal in einem Docker-Container auf einem Netzwerkspeic
 
 Die Anzeige im Player und die am Gerät können voneinander abweichen. Sie hängen von den Senderdaten und vom Modell ab. Bei fehlenden Daten bleibt der Sendername sichtbar. Scheitert der Verbindungsaufbau, kannst du **Ohne Titel starten** wählen, falls angeboten.
 
+**Zweite Radiozeile** · Auf SoundTouch 20, 30 und Portable kannst du unter **Geräte → Bose Audio → Display** die Reihenfolge von Interpret und Titel ändern, nur den Titel anzeigen oder **Nur Sender** wählen. Die Änderung greift bei unterstützten Radiosendern über die NAS ab der nächsten Titelabfrage.
+
 ## Amazon Music
 
 **Vom Radio zum Wunschtitel** · Öffne bei **Läuft jetzt** die Amazon-Music-Suche oder nutze die Lupe im **Verlauf**. Interpret und Titel sind bereits eingetragen. Prüfe den ausgewählten Raum und tippe auf den passenden Treffer, um die Wiedergabe anzufordern.
@@ -99,6 +101,16 @@ Ersetze „Studio“ durch deinen eingerichteten Raumnamen. Die Befehle gelten e
 **Mitnehmen** funktioniert mit Internetradio, eigenen Titeln der Mediathek und Podcasts. Die Zentrale wartet auf den bestätigten Start im Ziel, bevor sie den bisherigen Raum in Standby schaltet. Bei Podcasts versucht sie, die Abspielposition zu übernehmen. Die übrige Warteschlange bleibt im ersten Raum. Bei aktiven Gruppen, Bluetooth, TV und externen Musikdiensten steht die Übergabe nicht zur Verfügung.
 
 **TV-Eingang erneut wählen** · Wenn eine SoundTouch 300 allein TV-Ton wiedergibt, kannst du unter **Fernsehton teilen** den TV-Eingang erneut wählen. Die Soundbar schaltet kurz auf HDMI 1 und zurück. Die Anzeige bestätigt den Eingang. Ob der Ton nach einem Ausfall wiederkommt, ist noch offen.
+
+**Bose Audio** · Öffne mit privater Freigabe oder Verwaltungsrechten **Geräte → Bose Audio** und wähle den Raum. Welche Regler erscheinen, hängt vom Lautsprecher und seinem Zubehör ab. Beim Wireless Link stellst du den Klang am Verstärker ein.
+
+1. Wähle **Klang**, ändere einen Regler und tippe auf **Klang übernehmen**. Warte auf die Bestätigung des Geräts.
+2. Wähle **Aktuellen Klang speichern** und vergib einen Namen. Auf der NAS ist Platz für zwölf Profile je Einzelgerät oder Stereopaar. Wenn du ein Profil löschst, bleibt der aktuelle Klang erhalten.
+3. Für leise Musik kannst du **Loudness · Leise hören** wählen. Das Profil hebt verfügbare Bässe und Höhen manuell an. Es passt sich späteren Lautstärkeänderungen nicht automatisch an.
+
+**Abgleich** · Wähle am einzelnen Lautsprecher im Standby **Räume synchronisieren**, wenn der Ton überall gleichzeitig ankommen soll. Für Fernsehton kann **Hauptraum bevorzugen** besser zum Bild passen. Andere Räume können dann etwas später zu hören sein.
+
+**Gruppenschutz** · Starte Internetradio im Hauptraum und füge einzelne Räume hinzu. Mit **Gruppenschutz aktivieren** darf die Zentrale nach einem kurzen Netzausfall versuchen, einen zurückgekehrten Lautsprecher aus dem Standby wieder einzubinden. Der Schutz gilt nur für diese Sitzung und höchstens sechs Stunden. Beende ihn vor einem geplanten Abschalten.
 
 ## Musik und Podcasts
 
@@ -134,6 +146,8 @@ Wähle zuerst **Speichern** und dann **Klingel testen**. Der Test kann in den au
 **Klingelprotokoll** · Die Liste zeigt bis zu 40 Meldungen beider Türen aus den letzten sieben Tagen. Auch bei ausgeschalteter Ausgabe können Einträge entstehen. **Verlauf löschen** entfernt nach Bestätigung den Verlauf beider Türen. Einstellungen und frühere Sicherungen bleiben erhalten.
 
 **Leise einschalten** · Springt die Lautstärke eines leise eingestellten Lautsprechers beim Aufwachen auf 10 Prozent, versucht die Zentrale einmal, den vorherigen Pegel innerhalb der Raumgrenze wiederherzustellen. Manuelle Änderungen haben Vorrang. Bei Gruppen, Stummschaltung oder laufenden Durchsagen greift die Korrektur nicht ein.
+
+**Sanfter Übergang** · Unter **Geräte → Bose Audio → Klang** kannst du das Radio in einem Einzelraum vor einer normalen Durchsage leiser werden lassen. Beim Quellenwechsel gibt es eine kurze Pause. Sobald der Sender wieder stabil läuft, steigt die Lautstärke schrittweise. Nach einem manuellen Eingriff prüfe den Pegel. Türklingeln bleiben unverändert.
 
 ## Automatik und Hilfe
 

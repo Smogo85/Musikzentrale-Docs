@@ -18,11 +18,11 @@
 
 | Kriterium · Criterion | Deutsch | English |
 | --- | --- | --- |
-| Projekt · Project | Musikzentrale 4.1.1 für Bose SoundTouch, unabhängige Weboberfläche zur Musiksteuerung | Musikzentrale 4.1.1 for Bose SoundTouch, an independent web controller |
+| Projekt · Project | Musikzentrale 4.2.0 für Bose SoundTouch, unabhängige Weboberfläche zur Musiksteuerung | Musikzentrale 4.2.0 for Bose SoundTouch, an independent web controller |
 | Betrieb · Hosting | Lokaler Docker-Container auf einer NAS im Heimnetz. HTTPS mit Freigabe je Browser oder App. Android-App 4.1.1 mit QR-Kopplung, Widget und lokalen Meldungen. Geführte Lautsprechereinrichtung mit Preset-Vorschau. | Self-hosted Docker container on a NAS on the home network. HTTPS with approval per browser or app. Android app 4.1.1 supports QR pairing, a widget and local alerts. Guided speaker setup with a preset preview. |
 | AfterTouch | Separater Dienst für die Lautsprecher. Die Musikzentrale ergänzt AfterTouch in dieser Installation um die gemeinsame Bedienung. | Separate service for the speakers. Musikzentrale complements AfterTouch in this installation with a common control interface. |
 | Audio · Playback | Internetradio, sechs per Ziehen sortierbare Stationstasten, 18 zusätzliche Favoriten pro Raum, Mediathek, Podcasts, Warteschlangen, Spotify Connect mit Link-Favoriten und AirPlay-Gerätesuche | Internet radio, six presets with drag-and-drop sorting, 18 extra favourites per room, library, podcasts, queues, Spotify Connect with saved links and AirPlay device discovery |
-| Räume · Multiroom | Raumübersicht mit Grundriss, Gruppen, Szenen, Raumwechsel, Wecker und Einschlaftimer | Room overview with floor plan, groups, scenes, room transfer, alarms and sleep timers |
+| Räume · Multiroom | Raumübersicht mit Grundriss, Klangprofile, Gruppen mit optionalem Schutz, Szenen, Raumwechsel, Wecker und Einschlaftimer | Room overview with floor plan, sound profiles, groups with optional reconnection, scenes, room transfer, alarms and sleep timers |
 | Anzeige · Display | Titel, Interpret, Cover und Verlauf im Player. Titel am Gerät je nach Modell und Sender. | Track, artist, artwork and history in the player. Speaker display support varies by model and station. |
 | Alexa | Deutscher Skill für Raumlautstärke, Matter-Brücke für Geräte und Sender. Sprachtest am Echo offen. | German skill for room volume, Matter bridge for devices and stations. Echo voice test pending. |
 | Amazon Music | Experimentell über Sonn. Suche und Titel-Presets erfordern Zugriff auf den jeweiligen Titel. | Experimental via Sonn. Search and track presets require access to the track. |

@@ -68,6 +68,8 @@ The screenshots show the German interface. This guide keeps the German button la
 
 The player and the speaker may show different information depending on the model and the station’s data. If details are missing, the station name remains visible. If the connection fails, try **Ohne Titel starten** (start without track information) when offered.
 
+**Second radio line** · On SoundTouch 20, 30 and Portable, use **Geräte → Bose Audio → Display** to swap the artist and track order, show the track alone or choose **Nur Sender** (station only). For supported stations streamed through the NAS, the change takes effect on the next track information request.
+
 ## Amazon Music
 
 **From radio to a specific song** · Select Amazon Music under **Läuft jetzt** or tap the magnifying glass in **Verlauf**. The search already includes the artist and track. Check the selected room and tap a result to request playback.
@@ -101,6 +103,16 @@ Replace “Studio” with your configured room name. Voice commands are in Germa
 **Mitnehmen** works with internet radio, tracks from your own library and podcasts. The first speaker switches to standby once the destination confirms playback. For podcasts, Musikzentrale tries to resume at the same position. The rest of the queue stays in the first room. This feature is unavailable for active groups, Bluetooth, TV and external music services.
 
 **Reselect the TV input** · When a SoundTouch 300 is playing TV audio on its own, use **Fernsehton teilen** (share TV audio) to reselect the TV input. The soundbar briefly switches to HDMI 1 and back. The display confirms the input. Recovery from an actual audio dropout still needs testing.
+
+**Bose Audio** · With private or administrator access, open **Geräte → Bose Audio** and select a room. The available controls depend on the speaker and its accessories. For a Wireless Link, adjust the sound on the amplifier.
+
+1. Open **Klang** (sound), adjust a control and choose **Klang übernehmen** (apply). Wait for the speaker to confirm the settings.
+2. Choose **Aktuellen Klang speichern** (save current sound) and enter a name. The NAS stores up to twelve profiles per speaker or stereo pair. Deleting a profile leaves the current sound unchanged.
+3. For quiet listening, try **Loudness · Leise hören**. It manually boosts bass and treble where available. It does not adapt to later volume changes.
+
+**Abgleich** (timing) · On a single speaker in standby, choose **Räume synchronisieren** to keep rooms in sync. For TV, **Hauptraum bevorzugen** may improve lip sync in the main room. Other rooms may hear the sound slightly later.
+
+**Gruppenschutz** (group protection) · Start internet radio in the main room and add individual rooms. Choose **Gruppenschutz aktivieren** to let the controller try to reconnect a speaker that returns in standby after a brief network outage. Protection lasts for this session only, up to six hours. Turn it off before deliberately powering down a speaker.
 
 ## Music and podcasts
 
@@ -136,6 +148,8 @@ Select **Speichern** (save) before **Klingel testen** (test doorbell). The test 
 **Klingelprotokoll** (doorbell history) shows up to 40 events from both doors over the past seven days. Events can still be recorded when sound is disabled. After confirmation, **Verlauf löschen** (clear history) removes the history for both doors. Settings and older backups are preserved.
 
 **Quiet startup** · If a quiet speaker jumps up to 10 percent on waking, Musikzentrale tries once to restore the previous volume within the room limit. Manual changes take priority. The adjustment skips groups, muted speakers and active announcements.
+
+**Sanfter Übergang** (radio fade) · Under **Geräte → Bose Audio → Klang**, you can fade down the radio in a single room before a regular announcement. Switching sources causes a brief pause. Once the station is playing steadily again, the volume gradually returns. Check the level after any manual intervention. Doorbells are unaffected.
 
 ## Schedules and troubleshooting
 
