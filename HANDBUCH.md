@@ -105,6 +105,10 @@ Wähle zuerst **Speichern** und dann **Klingel testen**. Der Test kann in den au
 
 Prüfe in der Vorschau alle sechs Tasten. Du kannst die Sender prüfen und reparieren, die Belegung eines anderen Raums kopieren, eine gespeicherte Vorlage nutzen oder alle Plätze leeren. Auch freie Plätze können vorhandene Belegungen ersetzen. Bestätige erst nach der Prüfung. Die Zentrale sichert die Belegung. Ein Serverwechsel kann den Lautsprecher neu starten. Lass Strom und Netzwerk angeschlossen.
 
-**Ohne Ton prüfen** kontrolliert die Gerätemeldungen. Ob ein Sender spielt, zeigt erst eine Hörprobe. Die Einrichtung mit unveränderter Belegung wurde am Gerät geprüft. Kopieren, Vorlagen und Leeren wurden simuliert. Die automatische Übernahme neuer Räume in Alexa ist noch nicht bestätigt.
+**Ohne Ton prüfen** kontrolliert die Gerätemeldungen. Ob ein Sender spielt, zeigt erst eine Hörprobe. Die Einrichtung mit unveränderter Belegung wurde am Gerät geprüft. Kopieren, Vorlagen und Leeren wurden simuliert.
+
+**Weitere Räume für Alexa** · Wähle bei der Einrichtung optional **Raumnamen und Radiotasten für Alexa freigeben**. Bei einem bereits eingerichteten Lautsprecher findest du **Nur für Alexa freigeben** unter **Einrichtung und Preset-Vorlagen**. Dort kannst du die zusätzliche Freigabe wieder entfernen. Falls neue Schalter fehlen, starte in Alexa die Gerätesuche.
+
+Die Matter-Brücke meldet „Automatische Aufnahme aktiv“. Das bestätigt die Bereitschaft der Brücke. Das Hinzufügen und Entfernen eines weiteren Raums wurde bisher nur simuliert. Der separate Sprach-Skill bleibt unverändert.
 
 [Änderungen und Ausblick](CHANGELOG.md) · [Frage stellen oder Fehler melden](FEEDBACK.md#deutsch)

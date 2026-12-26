@@ -107,6 +107,10 @@ Select **Speichern** (save) before **Klingel testen** (test doorbell). The test 
 
 Review all six buttons in the preview. You can check and repair station presets, copy another room’s presets, apply a saved template or clear all slots. Empty slots can replace existing presets too. Confirm only after reviewing the changes. Musikzentrale backs up the presets. Switching servers may restart the speaker. Leave power and network connected.
 
-**Ohne Ton prüfen** (check without audio) checks what the device reports. Play a station to find out whether its stream works. Setup with unchanged presets was verified on a speaker. Copying, applying templates and clearing slots were tested in simulation. Automatic discovery of new rooms in Alexa remains unconfirmed.
+**Ohne Ton prüfen** (check without audio) checks what the device reports. Play a station to find out whether its stream works. Setup with unchanged presets was verified on a speaker. Copying, applying templates and clearing slots were tested in simulation.
+
+**Additional rooms in Alexa** · During setup, you can select **Raumnamen und Radiotasten für Alexa freigeben** (share the room name and radio presets with Alexa). For an existing speaker, choose **Nur für Alexa freigeben** (share with Alexa only) under **Einrichtung und Preset-Vorlagen** (setup and preset templates). You can revoke this additional access in the same menu. If new switches are missing, run device discovery in Alexa.
+
+The Matter bridge reports “Automatische Aufnahme aktiv” (automatic onboarding active). This confirms that the bridge is ready. Adding and removing an additional room has only been tested in simulation. The separate voice skill is unchanged.
 
 [Changes and roadmap](CHANGELOG.md) · [Ask a question or report a problem](FEEDBACK.md#english)
