@@ -69,6 +69,12 @@ Tap **+** to add an item to the queue. Tap **▶** in the catalogue to play it i
 
 Use **+ Link** to name and save a copied Spotify link. Everyone using the system can see these favourites. Each room has six shortcuts that open links in Spotify and leave the speaker’s preset buttons unchanged. Announcements and doorbells skip rooms playing Spotify. Device discovery has been verified. Track information and playback controls still need testing with a signed-in Spotify account, as does opening links on an Android device.
 
+**AirPlay** · Open **Mediathek → AirPlay** (library → AirPlay) and tap **Neu prüfen** (scan again). Tapping a room only changes the view. Start music on an iPhone, iPad or Mac on the same home network. In the Apple device’s AirPlay menu, select one speaker or several compatible AirPlay 2 speakers. To end streaming, switch back to the Apple device’s own speakers in that menu.
+
+Audio goes directly to the speakers. Musikzentrale needs no Apple sign-in. Available track details, artwork and controls depend on the music app and speaker. Device discovery has been verified. The AirPlay version shown is an estimate. Listening tests and synchronised playback across rooms are still pending.
+
+**Doorbells and announcements** · Rooms reporting AirPlay as their source are skipped even when playback is paused. Include another room playing internet radio so you can hear the chime or announcement.
+
 ## Announcements
 
 Open **Szenen → Durchsage an Räume** or **Gruppe → Durchsage an Räume**. Choose one of eight German announcements or select **+ Eigener Text** to write up to 200 characters, about 24 seconds of speech.

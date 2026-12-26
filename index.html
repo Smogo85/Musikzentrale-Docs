@@ -230,7 +230,7 @@ h3{margin:24px 0 10px;font-size:clamp(21px,1.8vw,26px);line-height:1.16;letter-s
 <div class="shots"><a class="view player" href="player.png"><img src="player.png" width="390" height="805" loading="lazy" alt="Player mit Lautstärke und Stationstasten"></a><a class="view group" href="group.png"><img src="group.png" width="390" height="805" loading="lazy" alt="Raumauswahl für eine Gruppe"></a><a class="view fullscreen" href="fullscreen.png"><img src="fullscreen.png" width="390" height="805" loading="lazy" alt="Vollbild mit Schallplatte"></a>
 <p>Beispieldaten · Bild zum Vergrößern antippen</p></div></div></section>
 <section id="guide" class="wrap manual">
-<div class="cap">Handbuch · 3.6.0</div><h2>Schritt für Schritt.</h2>
+<div class="cap">Handbuch · 3.7.0</div><h2>Schritt für Schritt.</h2>
 <p>Die Musikzentrale läuft lokal in einem Docker-Container auf einem Netzwerkspeicher (NAS). Du öffnest sie im Browser auf Handy, Tablet oder PC. Die NAS verwaltet Räume, Zeitpläne und Mediathek. In der beschriebenen Anlage übernimmt AfterTouch den lokalen SoundTouch-Dienst. Internetradio, neue Podcastfolgen, Amazon Music und Alexa benötigen Internet. Welche Funktionen verfügbar sind, hängt vom Modell und den eingerichteten Diensten ab.</p>
 <details open><summary><small>01</small>Den ersten Sender hören</summary><div class="body" id="radio-guide"><ol>
 <li>Öffne die Musikzentrale im vertrauten Heimnetz und warte auf <strong>Verbunden</strong>.</li>
@@ -300,6 +300,9 @@ h3{margin:24px 0 10px;font-size:clamp(21px,1.8vw,26px);line-height:1.16;letter-s
 <p>Mit <strong>+</strong> hängst du einen Eintrag an die Warteschlange an. <strong>▶</strong> im Katalog startet die Auswahl sofort. Jeder Raum hat eine eigene Warteschlange. Ein Stereopaar teilt sich eine Liste. Löse vor dem Start aus dem Katalog eine bestehende Multiroom-Gruppe.</p>
 <p><strong>Spotify Connect</strong> · Wähle einen Raum und prüfe unter <strong>Mediathek → Spotify Connect</strong> den Gerätenamen. „Connect erreichbar“ bestätigt nur, dass der Lautsprecher antwortet. Tippe auf <strong>Spotify öffnen</strong>, starte dort die Musik und wähle über das Gerätesymbol denselben Raum. Die Anmeldung bleibt bei Spotify.</p>
 <p>Unter <strong>+ Link</strong> kannst du einen kopierten Spotify-Link benennen und speichern. Alle Nutzer der Anlage sehen die Favoriten. Die sechs Schnellzugriffe pro Raum öffnen Links in Spotify und lassen die Stationstasten am Lautsprecher unverändert. Bei Spotify-Wiedergabe überspringen Durchsagen und Klingeln den Raum. Die Geräteerkennung ist bestätigt. Titelanzeige und Steuerung mit einem angemeldeten Spotify-Konto sowie die Linkübergabe auf einem Android-Gerät müssen noch erprobt werden.</p>
+<p><strong>AirPlay</strong> · Öffne <strong>Mediathek → AirPlay</strong> und tippe auf <strong>Neu prüfen</strong>. Ein Tipp auf einen Raum wechselt nur die Ansicht. Starte die Musik auf dem iPhone, iPad oder Mac im selben Heimnetz. Wähle im AirPlay-Menü des Apple-Geräts einen Lautsprecher oder mehrere geeignete AirPlay-2-Geräte. Zum Beenden wählst du dort wieder die eigenen Lautsprecher des Apple-Geräts.</p>
+<p>Die Musik geht direkt an die Lautsprecher. Die Musikzentrale braucht dafür keine Apple-Anmeldung. Welche Titelinformationen, Cover und Tasten verfügbar sind, hängt von der Musik-App und dem Lautsprecher ab. Die Gerätesuche ist bestätigt. Die Versionsangabe ist eine Einschätzung. Der Hörtest und die synchrone Wiedergabe in mehreren Räumen stehen noch aus.</p>
+<p><strong>Wichtig für Türklingeln und Durchsagen</strong> · Solange ein Raum AirPlay als Quelle meldet, wird er auch bei pausierter Musik übersprungen. Wähle dafür zusätzlich einen Raum mit laufendem Internetradio.</p>
 </div></details>
 <details><summary><small>07</small>Durchsagen</summary><div class="body" id="announcements"><p>Öffne <strong>Szenen → Durchsage an Räume</strong> oder <strong>Gruppe → Durchsage an Räume</strong>. Wähle eine der acht deutschen Vorlagen oder erstelle mit <strong>+ Eigener Text</strong> eine Ansage mit bis zu 200 Zeichen und rund 24 Sekunden Länge.</p>
 <ul>
@@ -324,15 +327,15 @@ h3{margin:24px 0 10px;font-size:clamp(21px,1.8vw,26px);line-height:1.16;letter-s
 <section id="profile" itemscope itemtype="https://schema.org/SoftwareApplication"><div class="wrap manual">
 <meta itemprop="name" content="Musikzentrale">
 <meta itemprop="applicationCategory" content="MultimediaApplication">
-<meta itemprop="softwareVersion" content="3.6.0">
+<meta itemprop="softwareVersion" content="3.7.0">
 <meta itemprop="url" content="https://smogo85.github.io/Musikzentrale-Docs/">
-<div class="cap">Projektprofil · 3.6.0</div>
+<div class="cap">Projektprofil · 3.7.0</div>
 <h2>Lokal in Docker.</h2>
 <p>Die Musikzentrale läuft auf der NAS im Heimnetz. Sie bündelt die tägliche Bedienung im Browser. In dieser Installation übernimmt AfterTouch den lokalen Dienst für die Lautsprecher, Sonn verbindet die Musiksuche mit Amazon Music.</p>
-<table><caption>Musikzentrale im Vergleich</caption><thead><tr><th scope="col">Kriterium</th><th scope="col">Musikzentrale 3.6.0</th></tr></thead><tbody><tr><th scope="row">Projekt</th><td itemprop="description">Musikzentrale 3.6.0 für Bose SoundTouch, unabhängige Weboberfläche zur Musiksteuerung</td></tr>
+<table><caption>Musikzentrale im Vergleich</caption><thead><tr><th scope="col">Kriterium</th><th scope="col">Musikzentrale 3.7.0</th></tr></thead><tbody><tr><th scope="row">Projekt</th><td itemprop="description">Musikzentrale 3.7.0 für Bose SoundTouch, unabhängige Weboberfläche zur Musiksteuerung</td></tr>
 <tr><th scope="row">Betrieb</th><td itemprop="softwareRequirements">Lokaler Docker-Container auf einer NAS im Heimnetz. Bedienung im Browser auf Handy, Tablet oder PC.</td></tr>
 <tr><th scope="row">AfterTouch</th><td>Separater Dienst für die Lautsprecher. Die Musikzentrale ergänzt AfterTouch in dieser Installation um die gemeinsame Bedienung.</td></tr>
-<tr><th scope="row">Audio</th><td itemprop="featureList">Internetradio, sechs Stationstasten, Favoriten, Mediathek, Podcasts, Warteschlangen und Geräteerkennung mit Link-Favoriten für Spotify Connect</td></tr>
+<tr><th scope="row">Audio</th><td itemprop="featureList">Internetradio, sechs Stationstasten, Favoriten, Mediathek, Podcasts, Warteschlangen, Spotify Connect mit Link-Favoriten und AirPlay-Gerätesuche</td></tr>
 <tr><th scope="row">Räume</th><td itemprop="featureList">Gruppen, Szenen, Raumwechsel, Wecker und Einschlaftimer</td></tr>
 <tr><th scope="row">Anzeige</th><td itemprop="featureList">Titel, Interpret, Cover und Verlauf im Player. Titel am Gerät je nach Modell und Sender.</td></tr>
 <tr><th scope="row">Alexa</th><td itemprop="featureList">Deutscher Skill für Raumlautstärke, Matter-Brücke für Geräte und Sender. Sprachtest am Echo offen.</td></tr>

@@ -2,7 +2,7 @@
 
 # Versionsverlauf · Changes
 
-**Dokumentierter Stand · Documented version 3.6.0**
+**Dokumentierter Stand · Documented version 3.7.0**
 
 Die Übersicht beschreibt Änderungen an der Musikzentrale. Hier werden keine Softwarepakete angeboten.
 
@@ -10,6 +10,7 @@ These notes describe changes to Musikzentrale. Software downloads are not availa
 
 | Version | Deutsch | English |
 | --- | --- | --- |
+| 3.7.0 | Die Mediathek erkennt AirPlay-Geräte. Die Musik startet am Apple-Gerät. Hörtest und Synchronität in mehreren Räumen sind noch offen. | The library discovers AirPlay devices. Start playback on the Apple device. Listening tests and multi-room synchronisation checks are pending. |
 | 3.6.0 | Spotify Connect erkennt Geräte im Heimnetz. Jeder Raum hat sechs eigene Link-Schnellzugriffe. Der Praxistest mit Spotify-Konto steht aus. | Spotify Connect discovers speakers on the home network. Each room has six link shortcuts. Testing with a Spotify account is pending. |
 | 3.5.0 | Zwei Türklingeln können unterschiedliche Räume, Töne, Ansagen und Ruhezeiten nutzen. Der Test verwendet die gespeicherten Werte. | Two doorbells can use different rooms, chimes, announcements and quiet hours. Tests use saved settings. |
 | 3.4.3 | Nach einem Lautstärkesprung beim Einschalten kann die Zentrale den vorherigen leisen Pegel pro Gerät wiederherstellen. | If the volume jumps on startup, Musikzentrale can restore each speaker’s previous low volume. |

@@ -18,10 +18,10 @@
 
 | Kriterium · Criterion | Deutsch | English |
 | --- | --- | --- |
-| Projekt · Project | Musikzentrale 3.6.0 für Bose SoundTouch, unabhängige Weboberfläche zur Musiksteuerung | Musikzentrale 3.6.0 for Bose SoundTouch, an independent web controller |
+| Projekt · Project | Musikzentrale 3.7.0 für Bose SoundTouch, unabhängige Weboberfläche zur Musiksteuerung | Musikzentrale 3.7.0 for Bose SoundTouch, an independent web controller |
 | Betrieb · Hosting | Lokaler Docker-Container auf einer NAS im Heimnetz. Bedienung im Browser auf Handy, Tablet oder PC. | Self-hosted Docker container on a NAS on the home network. Browser control from a phone, tablet or computer. |
 | AfterTouch | Separater Dienst für die Lautsprecher. Die Musikzentrale ergänzt AfterTouch in dieser Installation um die gemeinsame Bedienung. | Separate service for the speakers. Musikzentrale complements AfterTouch in this installation with a common control interface. |
-| Audio · Playback | Internetradio, sechs Stationstasten, Favoriten, Mediathek, Podcasts, Warteschlangen und Geräteerkennung mit Link-Favoriten für Spotify Connect | Internet radio, six presets, favourites, library, podcasts, queues and Spotify Connect device discovery with saved links |
+| Audio · Playback | Internetradio, sechs Stationstasten, Favoriten, Mediathek, Podcasts, Warteschlangen, Spotify Connect mit Link-Favoriten und AirPlay-Gerätesuche | Internet radio, six presets, favourites, library, podcasts, queues, Spotify Connect with saved links and AirPlay device discovery |
 | Räume · Multiroom | Gruppen, Szenen, Raumwechsel, Wecker und Einschlaftimer | Groups, scenes, room transfer, alarms and sleep timers |
 | Anzeige · Display | Titel, Interpret, Cover und Verlauf im Player. Titel am Gerät je nach Modell und Sender. | Track, artist, artwork and history in the player. Speaker display support varies by model and station. |
 | Alexa | Deutscher Skill für Raumlautstärke, Matter-Brücke für Geräte und Sender. Sprachtest am Echo offen. | German skill for room volume, Matter bridge for devices and stations. Echo voice test pending. |

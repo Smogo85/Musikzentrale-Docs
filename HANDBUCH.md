@@ -67,6 +67,12 @@ Mit **+** hängst du einen Eintrag an die Warteschlange an. **▶** im Katalog s
 
 Unter **+ Link** kannst du einen kopierten Spotify-Link benennen und speichern. Alle Nutzer der Anlage sehen die Favoriten. Die sechs Schnellzugriffe pro Raum öffnen Links in Spotify und lassen die Stationstasten am Lautsprecher unverändert. Bei Spotify-Wiedergabe überspringen Durchsagen und Klingeln den Raum. Die Geräteerkennung ist bestätigt. Titelanzeige und Steuerung mit einem angemeldeten Spotify-Konto sowie die Linkübergabe auf einem Android-Gerät müssen noch erprobt werden.
 
+**AirPlay** · Öffne **Mediathek → AirPlay** und tippe auf **Neu prüfen**. Ein Tipp auf einen Raum wechselt nur die Ansicht. Starte die Musik auf dem iPhone, iPad oder Mac im selben Heimnetz. Wähle im AirPlay-Menü des Apple-Geräts einen Lautsprecher oder mehrere geeignete AirPlay-2-Geräte. Zum Beenden wählst du dort wieder die eigenen Lautsprecher des Apple-Geräts.
+
+Die Musik geht direkt an die Lautsprecher. Die Musikzentrale braucht dafür keine Apple-Anmeldung. Welche Titelinformationen, Cover und Tasten verfügbar sind, hängt von der Musik-App und dem Lautsprecher ab. Die Gerätesuche ist bestätigt. Die Versionsangabe ist eine Einschätzung. Der Hörtest und die synchrone Wiedergabe in mehreren Räumen stehen noch aus.
+
+**Wichtig für Türklingeln und Durchsagen** · Solange ein Raum AirPlay als Quelle meldet, wird er auch bei pausierter Musik übersprungen. Wähle dafür zusätzlich einen Raum mit laufendem Internetradio.
+
 ## Durchsagen
 
 Öffne **Szenen → Durchsage an Räume** oder **Gruppe → Durchsage an Räume**. Wähle eine der acht deutschen Vorlagen oder erstelle mit **+ Eigener Text** eine Ansage mit bis zu 200 Zeichen und rund 24 Sekunden Länge.

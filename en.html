@@ -230,7 +230,7 @@ h3{margin:24px 0 10px;font-size:clamp(21px,1.8vw,26px);line-height:1.16;letter-s
 <div class="shots"><a class="view player" href="player.png"><img src="player.png" width="390" height="805" loading="lazy" alt="Player with volume and station presets"></a><a class="view group" href="group.png"><img src="group.png" width="390" height="805" loading="lazy" alt="Room selection for a speaker group"></a><a class="view fullscreen" href="fullscreen.png"><img src="fullscreen.png" width="390" height="805" loading="lazy" alt="Full-screen record player view"></a>
 <p>Demo data · Tap the image to enlarge</p></div></div></section>
 <section id="guide" class="wrap manual">
-<div class="cap">User guide · 3.6.0</div><h2>Step by step.</h2>
+<div class="cap">User guide · 3.7.0</div><h2>Step by step.</h2>
 <p>Musikzentrale runs locally in a Docker container on a network-attached storage device (NAS). Open it in a browser on a phone, tablet or computer. The NAS manages rooms, schedules and the media library. AfterTouch provides the local SoundTouch service in this setup. Internet radio, new podcast episodes, Amazon Music and Alexa need internet access. Available features depend on the speaker model and configured services.
 
 The screenshots show the German interface. This guide keeps the German button labels so you can find them on screen.</p>
@@ -302,6 +302,9 @@ The screenshots show the German interface. This guide keeps the German button la
 <p>Tap <strong>+</strong> to add an item to the queue. Tap <strong>▶</strong> in the catalogue to play it immediately. Each room has its own queue. A stereo pair shares one queue. Disconnect an active multiroom group before playing from the catalogue.</p>
 <p><strong>Spotify Connect</strong> · Select a room and check the device name under <strong>Mediathek → Spotify Connect</strong> (library → Spotify Connect). “Connect erreichbar” only confirms that the speaker responded. Tap <strong>Spotify öffnen</strong> (open Spotify), start playback there and select the same room using the device icon. Sign in through Spotify.</p>
 <p>Use <strong>+ Link</strong> to name and save a copied Spotify link. Everyone using the system can see these favourites. Each room has six shortcuts that open links in Spotify and leave the speaker’s preset buttons unchanged. Announcements and doorbells skip rooms playing Spotify. Device discovery has been verified. Track information and playback controls still need testing with a signed-in Spotify account, as does opening links on an Android device.</p>
+<p><strong>AirPlay</strong> · Open <strong>Mediathek → AirPlay</strong> (library → AirPlay) and tap <strong>Neu prüfen</strong> (scan again). Tapping a room only changes the view. Start music on an iPhone, iPad or Mac on the same home network. In the Apple device’s AirPlay menu, select one speaker or several compatible AirPlay 2 speakers. To end streaming, switch back to the Apple device’s own speakers in that menu.</p>
+<p>Audio goes directly to the speakers. Musikzentrale needs no Apple sign-in. Available track details, artwork and controls depend on the music app and speaker. Device discovery has been verified. The AirPlay version shown is an estimate. Listening tests and synchronised playback across rooms are still pending.</p>
+<p><strong>Doorbells and announcements</strong> · Rooms reporting AirPlay as their source are skipped even when playback is paused. Include another room playing internet radio so you can hear the chime or announcement.</p>
 </div></details>
 <details><summary><small>07</small>Announcements</summary><div class="body" id="announcements"><p>Open <strong>Szenen → Durchsage an Räume</strong> or <strong>Gruppe → Durchsage an Räume</strong>. Choose one of eight German announcements or select <strong>+ Eigener Text</strong> to write up to 200 characters, about 24 seconds of speech.</p>
 <ul>
@@ -326,15 +329,15 @@ The screenshots show the German interface. This guide keeps the German button la
 <section id="profile" itemscope itemtype="https://schema.org/SoftwareApplication"><div class="wrap manual">
 <meta itemprop="name" content="Musikzentrale">
 <meta itemprop="applicationCategory" content="MultimediaApplication">
-<meta itemprop="softwareVersion" content="3.6.0">
+<meta itemprop="softwareVersion" content="3.7.0">
 <meta itemprop="url" content="https://smogo85.github.io/Musikzentrale-Docs/en.html">
-<div class="cap">Project profile · 3.6.0</div>
+<div class="cap">Project profile · 3.7.0</div>
 <h2>Self-hosted with Docker.</h2>
 <p>Musikzentrale runs on a NAS on the home network. It brings everyday controls together in a browser. In this setup, AfterTouch provides the local speaker service and Sonn connects search to Amazon Music.</p>
-<table><caption>Musikzentrale at a glance</caption><thead><tr><th scope="col">Criterion</th><th scope="col">Musikzentrale 3.6.0</th></tr></thead><tbody><tr><th scope="row">Project</th><td itemprop="description">Musikzentrale 3.6.0 for Bose SoundTouch, an independent web controller</td></tr>
+<table><caption>Musikzentrale at a glance</caption><thead><tr><th scope="col">Criterion</th><th scope="col">Musikzentrale 3.7.0</th></tr></thead><tbody><tr><th scope="row">Project</th><td itemprop="description">Musikzentrale 3.7.0 for Bose SoundTouch, an independent web controller</td></tr>
 <tr><th scope="row">Hosting</th><td itemprop="softwareRequirements">Self-hosted Docker container on a NAS on the home network. Browser control from a phone, tablet or computer.</td></tr>
 <tr><th scope="row">AfterTouch</th><td>Separate service for the speakers. Musikzentrale complements AfterTouch in this installation with a common control interface.</td></tr>
-<tr><th scope="row">Playback</th><td itemprop="featureList">Internet radio, six presets, favourites, library, podcasts, queues and Spotify Connect device discovery with saved links</td></tr>
+<tr><th scope="row">Playback</th><td itemprop="featureList">Internet radio, six presets, favourites, library, podcasts, queues, Spotify Connect with saved links and AirPlay device discovery</td></tr>
 <tr><th scope="row">Multiroom</th><td itemprop="featureList">Groups, scenes, room transfer, alarms and sleep timers</td></tr>
 <tr><th scope="row">Display</th><td itemprop="featureList">Track, artist, artwork and history in the player. Speaker display support varies by model and station.</td></tr>
 <tr><th scope="row">Alexa</th><td itemprop="featureList">German skill for room volume, Matter bridge for devices and stations. Echo voice test pending.</td></tr>
